@@ -527,25 +527,25 @@
    "PVRINOX": 1520
   },
   "high": {
-   "CUPID": 389.5,
+   "CUPID": 419.95,
    "SHREEJISPG": 923.7,
    "SBC": 70.37,
    "TFCILTD": 174.94,
    "RATNAVEER": 405,
-   "CPPLUS": 4307.2,
-   "ATHERENERG": 1979.2,
-   "RAYMOND": 1278.6,
-   "DIVISLAB": 11716.5,
+   "CPPLUS": 4312,
+   "ATHERENERG": 2002.8,
+   "RAYMOND": 1279.5,
+   "DIVISLAB": 12158.5,
    "SONACOMS": 926,
-   "ACUTAAS": 4079.9,
-   "SYRMA": 1519.4,
+   "ACUTAAS": 4085,
+   "SYRMA": 1610.9,
    "COFORGE": 2142.3,
    "NYKAA": 365.2,
    "ZYDUSLIFE": 1244.7,
-   "AUROPHARMA": 1855.3,
-   "FEDERALBNK": 373.5,
-   "MOTHERSON": 169.69,
-   "BOSCHLTD": 52475,
+   "AUROPHARMA": 1858,
+   "FEDERALBNK": 377.6,
+   "MOTHERSON": 172.93,
+   "BOSCHLTD": 53100,
    "PVRINOX": 1714.4
   },
   "startedFill": "2026-11-03"
@@ -669,12 +669,16 @@
   {
    "d": "2026-11-27",
    "v": 101.4169
+  },
+  {
+   "d": "2026-11-30",
+   "v": 103.5355
   }
  ],
  "monthly": {
   "2026-11": {
-   "d": "2026-11-27",
-   "v": 101.4169
+   "d": "2026-11-30",
+   "v": 103.5355
   }
  },
  "stops": [
@@ -760,6 +764,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-11-27",
+ "stopChecked": "2026-11-30",
  "gone": []
 }

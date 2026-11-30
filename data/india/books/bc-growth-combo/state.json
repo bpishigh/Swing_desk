@@ -4,7 +4,122 @@
  "cash": 100,
  "pos": {},
  "lastValue": {},
- "pending": null,
+ "pending": {
+  "signalDate": "2026-11-30",
+  "buys": [
+   {
+    "sym": "FILATEX",
+    "value": 356393812.0404999,
+    "stop": 0.35
+   },
+   {
+    "sym": "SHALPAINTS",
+    "value": 253247657.3905,
+    "stop": 0.35
+   },
+   {
+    "sym": "BLUSPRING",
+    "value": 62122210.559500016,
+    "stop": 0.35
+   },
+   {
+    "sym": "INDORAMA",
+    "value": 22256567.399,
+    "stop": 0.35
+   },
+   {
+    "sym": "SUBEXLTD",
+    "value": 114103036.07249999,
+    "stop": 0.35
+   },
+   {
+    "sym": "HMAAGRO",
+    "value": 1208285733.464,
+    "stop": 0.35
+   },
+   {
+    "sym": "SBC",
+    "value": 867523424.3799999,
+    "stop": 0.35
+   },
+   {
+    "sym": "AHCL",
+    "value": 93891164.75749998,
+    "stop": 0.35
+   },
+   {
+    "sym": "NECCLTD",
+    "value": 30946663.851999998,
+    "stop": 0.35
+   },
+   {
+    "sym": "UNITEDPOLY",
+    "value": 28657795.610999994,
+    "stop": 0.35
+   },
+   {
+    "sym": "SYNCOMF",
+    "value": 392179157.28599995,
+    "stop": 0.35
+   },
+   {
+    "sym": "PCJEWELLER",
+    "value": 5121129401.714999,
+    "stop": 0.35
+   },
+   {
+    "sym": "SALSTEEL",
+    "value": 49354701.94200002,
+    "stop": 0.35
+   },
+   {
+    "sym": "ZIMLAB",
+    "value": 49440747.251,
+    "stop": 0.35
+   },
+   {
+    "sym": "ESAFSFB",
+    "value": 49611154.7355,
+    "stop": 0.35
+   },
+   {
+    "sym": "AVTNPL",
+    "value": 93379972.955,
+    "stop": 0.35
+   },
+   {
+    "sym": "STLNETWORK",
+    "value": 344956151.78000003,
+    "stop": 0.35
+   },
+   {
+    "sym": "PNB",
+    "value": 5581632135.865999,
+    "stop": 0.35
+   },
+   {
+    "sym": "SMCGLOBAL",
+    "value": 249072521.89300004,
+    "stop": 0.35
+   },
+   {
+    "sym": "THOMASCOOK",
+    "value": 1450678578.0184999,
+    "stop": 0.35
+   },
+   {
+    "sym": "TEXINFRA",
+    "value": 90267918.563,
+    "stop": 0.35
+   },
+   {
+    "sym": "AEROENTER",
+    "value": 86038374.48300001,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [],
@@ -15,9 +130,196 @@
   "missing": 0
  },
  "started": null,
- "lastSignal": null,
- "lastStep": "2026-11-27",
+ "lastSignal": "2026-11-30",
+ "lastStep": "2026-11-30",
  "weight": 0.02,
- "lastNavDate": "2026-11-26",
- "gcCounts": []
+ "lastNavDate": "2026-11-29",
+ "gcCounts": [
+  {
+   "date": "2026-11-30",
+   "universe": 1249,
+   "cheap": 250,
+   "mom": 249,
+   "liq": 249,
+   "all": 22
+  }
+ ],
+ "signalLog": [
+  {
+   "date": "2026-11-30",
+   "sym": "FILATEX",
+   "sessions": 0,
+   "volRatio": 1.412,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SHALPAINTS",
+   "sessions": 0,
+   "volRatio": 1.152,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "BLUSPRING",
+   "sessions": 0,
+   "volRatio": 1.002,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "INDORAMA",
+   "sessions": 0,
+   "volRatio": 0.898,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SUBEXLTD",
+   "sessions": 0,
+   "volRatio": 0.848,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "HMAAGRO",
+   "sessions": 0,
+   "volRatio": 0.784,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SBC",
+   "sessions": 0,
+   "volRatio": 0.757,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "AHCL",
+   "sessions": 0,
+   "volRatio": 0.751,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "NECCLTD",
+   "sessions": 0,
+   "volRatio": 0.742,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "UNITEDPOLY",
+   "sessions": 0,
+   "volRatio": 0.579,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SYNCOMF",
+   "sessions": 0,
+   "volRatio": 0.558,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "PCJEWELLER",
+   "sessions": 0,
+   "volRatio": 0.539,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SALSTEEL",
+   "sessions": 0,
+   "volRatio": 0.518,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ZIMLAB",
+   "sessions": 0,
+   "volRatio": 0.511,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ESAFSFB",
+   "sessions": 0,
+   "volRatio": 0.448,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "AVTNPL",
+   "sessions": 0,
+   "volRatio": 0.429,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "STLNETWORK",
+   "sessions": 0,
+   "volRatio": 0.427,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "PNB",
+   "sessions": 0,
+   "volRatio": 0.402,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SMCGLOBAL",
+   "sessions": 0,
+   "volRatio": 0.355,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "THOMASCOOK",
+   "sessions": 0,
+   "volRatio": 0.346,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "TEXINFRA",
+   "sessions": 0,
+   "volRatio": 0.293,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "AEROENTER",
+   "sessions": 0,
+   "volRatio": 0.278,
+   "taken": true,
+   "why": "bought next open"
+  }
+ ]
 }

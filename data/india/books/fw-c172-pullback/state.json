@@ -1,7 +1,7 @@
 {
  "id": "fw-c172-pullback",
  "startAfter": "2026-11-12",
- "cash": 80.14194032519521,
+ "cash": 80.17981907914849,
  "pos": {
   "TITAN": {
    "sh": 0.001021729340238685,
@@ -14,14 +14,14 @@
    "sh": 0.00111754836048851,
    "entry": 4466.3,
    "entryDate": "2026-11-18",
-   "high": 4610,
+   "high": 4613.9,
    "stop": 0.07945009180063589
   },
   "BOSCHLTD": {
    "sh": 0.00010141150350541096,
    "entry": 49250,
    "entryDate": "2026-11-26",
-   "high": 49250,
+   "high": 53100,
    "stop": 0.076129656014655
   },
   "ZYDUSLIFE": {
@@ -38,7 +38,22 @@
   "BOSCHLTD": 1388265990,
   "ZYDUSLIFE": 1522956220.6
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-11-30",
+  "buys": [
+   {
+    "sym": "AUROPHARMA",
+    "value": 2257323363.5,
+    "stop": 0.06987351991388589
+   },
+   {
+    "sym": "INDHOTEL",
+    "value": 4208438517,
+    "stop": 0.07457229117745726
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -89,6 +104,12 @@
    "v": 99.6124,
    "vs": 99.5924,
    "x": 0.1955
+  },
+  {
+   "d": "2026-11-30",
+   "v": 100.2694,
+   "vs": 100.2494,
+   "x": 0.2004
   }
  ],
  "skipped": [
@@ -196,17 +217,52 @@
    "date": "2026-11-27",
    "sym": "KARURVYSYA",
    "width": 0.1066
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SONACOMS",
+   "width": 0.0825
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "LENSKART",
+   "width": 0.0977
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SYRMA",
+   "width": 0.1194
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "NYKAA",
+   "width": 0.0801
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "PAYTM",
+   "width": 0.1154
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ETERNAL",
+   "width": 0.0801
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "MOTHERSON",
+   "width": 0.1094
   }
  ],
  "slipCum": 0.020006600889289065,
  "cashDays": {
-  "credited": 8,
+  "credited": 9,
   "missing": 0
  },
  "started": "2026-11-17",
- "lastSignal": "2026-11-25",
- "lastStep": "2026-11-27",
- "lastNavDate": "2026-11-26",
+ "lastSignal": "2026-11-30",
+ "lastStep": "2026-11-30",
+ "lastNavDate": "2026-11-29",
  "signalLog": [
   {
    "date": "2026-11-16",
@@ -382,6 +438,69 @@
    "dip": "average",
    "volRatio": 0.8888,
    "tight": 0.0633
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SONACOMS",
+   "dip": "run",
+   "volRatio": 1.6938,
+   "tight": 0.0434
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "LENSKART",
+   "dip": "average",
+   "volRatio": 7.1794,
+   "tight": 0.0407
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "AUROPHARMA",
+   "dip": "average",
+   "volRatio": 1.3112,
+   "tight": 0.0356
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SYRMA",
+   "dip": "average",
+   "volRatio": 1.5065,
+   "tight": 0.1099
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "NYKAA",
+   "dip": "average",
+   "volRatio": 3.4738,
+   "tight": 0.0369
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "PAYTM",
+   "dip": "average",
+   "volRatio": 1.3281,
+   "tight": 0.1003
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ETERNAL",
+   "dip": "average",
+   "volRatio": 1.3853,
+   "tight": 0.0516
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "INDHOTEL",
+   "dip": "run",
+   "volRatio": 1.2371,
+   "tight": 0.0413
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "MOTHERSON",
+   "dip": "average",
+   "volRatio": 1.4045,
+   "tight": 0.0907
   }
  ],
  "costs": {

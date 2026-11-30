@@ -4,7 +4,72 @@
  "cash": 100,
  "pos": {},
  "lastValue": {},
- "pending": null,
+ "pending": {
+  "signalDate": "2026-11-30",
+  "buys": [
+   {
+    "sym": "PAYTM",
+    "value": 5098144444.6,
+    "stop": 0.11544297601566327
+   },
+   {
+    "sym": "WAAREEENER",
+    "value": 1363473247,
+    "stop": 0.09774484006249493
+   },
+   {
+    "sym": "SIEMENS",
+    "value": 865198286.4,
+    "stop": 0.09598391420911531
+   },
+   {
+    "sym": "ALKEM",
+    "value": 662085301,
+    "stop": 0.07408872562870866
+   },
+   {
+    "sym": "COLPAL",
+    "value": 694363020,
+    "stop": 0.0721843566206783
+   },
+   {
+    "sym": "ATHERENERG",
+    "value": 4198703492.1000004,
+    "stop": 0.10683792690233672
+   },
+   {
+    "sym": "PNB",
+    "value": 5004060404.875,
+    "stop": 0.09243812709030098
+   },
+   {
+    "sym": "ABCAPITAL",
+    "value": 1031880368,
+    "stop": 0.09116235514456279
+   },
+   {
+    "sym": "GVT&D",
+    "value": 2816488465,
+    "stop": 0.11920108327691264
+   },
+   {
+    "sym": "ABDL",
+    "value": 441221985.975,
+    "stop": 0.10539743144741409
+   },
+   {
+    "sym": "FEDERALBNK",
+    "value": 2126296105.5,
+    "stop": 0.07613215042372881
+   },
+   {
+    "sym": "BANKBARODA",
+    "value": 3343660227.22,
+    "stop": 0.08097879858657242
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [],
@@ -15,9 +80,9 @@
   "missing": 0
  },
  "started": null,
- "lastSignal": null,
- "lastStep": "2026-11-27",
- "lastNavDate": "2026-11-26",
+ "lastSignal": "2026-11-30",
+ "lastStep": "2026-11-30",
+ "lastNavDate": "2026-11-29",
  "signalLog": [
   {
    "date": "2026-11-27",
@@ -27,6 +92,114 @@
    "tags": [],
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "PAYTM",
+   "ratio": 1.95,
+   "reaction": 0.0556,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "WAAREEENER",
+   "ratio": 1.89,
+   "reaction": 0.0232,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "SIEMENS",
+   "ratio": 1.8,
+   "reaction": 0.0376,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ALKEM",
+   "ratio": 1.8,
+   "reaction": 0.0348,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "COLPAL",
+   "ratio": 1.6,
+   "reaction": 0.0279,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ATHERENERG",
+   "ratio": 1.56,
+   "reaction": 0.0606,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "PNB",
+   "ratio": 1.56,
+   "reaction": 0.0205,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ABCAPITAL",
+   "ratio": 1.56,
+   "reaction": 0.0411,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "GVT&D",
+   "ratio": 1.54,
+   "reaction": 0.0394,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "ABDL",
+   "ratio": 1.54,
+   "reaction": 0.0314,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "FEDERALBNK",
+   "ratio": 1.51,
+   "reaction": 0.0489,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-11-30",
+   "sym": "BANKBARODA",
+   "ratio": 1.5,
+   "reaction": 0.0295,
+   "tags": [],
+   "taken": true,
+   "why": "bought next open"
   }
  ]
 }

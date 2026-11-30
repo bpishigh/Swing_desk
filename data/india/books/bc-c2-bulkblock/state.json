@@ -1,44 +1,54 @@
 {
  "id": "bc-c2-bulkblock",
  "startAfter": "2026-11-15",
- "cash": 100,
- "pos": {},
- "lastValue": {},
- "pending": {
-  "signalDate": "2026-11-27",
-  "buys": [
-   {
-    "sym": "SCHAEFFLER",
-    "value": 265452919.89999998,
-    "stop": 0.07961819125966825
-   },
-   {
-    "sym": "ALKEM",
-    "value": 599518818,
-    "stop": 0.07242690058479531
-   }
-  ],
-  "sells": []
+ "cash": 90.04253812475667,
+ "pos": {
+  "SCHAEFFLER": {
+   "sh": 0.0013664383561643836,
+   "entry": 3650,
+   "entryDate": "2026-11-30",
+   "high": 3659.2,
+   "stop": 0.07961819125966825
+  },
+  "ALKEM": {
+   "sh": 0.0009684466019417475,
+   "entry": 5150,
+   "entryDate": "2026-11-30",
+   "high": 5308.5,
+   "stop": 0.07242690058479531
+  }
  },
+ "lastValue": {
+  "SCHAEFFLER": 265452919.89999998,
+  "ALKEM": 599518818
+ },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
- "daily": [],
+ "daily": [
+  {
+   "d": "2026-11-30",
+   "v": 100.1836,
+   "vs": 100.1736,
+   "x": 0.1012
+  }
+ ],
  "skipped": [],
- "slipCum": 0,
+ "slipCum": 0.01,
  "cashDays": {
-  "credited": 0,
+  "credited": 1,
   "missing": 0
  },
- "started": null,
+ "started": "2026-11-30",
  "lastSignal": "2026-11-27",
- "lastStep": "2026-11-27",
- "lastNavDate": "2026-11-26",
+ "lastStep": "2026-11-30",
+ "lastNavDate": "2026-11-29",
  "dealCounts": {
   "kept": 2,
-  "roundTrip": 75,
+  "roundTrip": 80,
   "keyword": 2,
   "promoter": 2,
-  "small": 28
+  "small": 29
  },
  "signalLog": [
   {
@@ -1297,7 +1307,7 @@
    "buyer": "fund",
    "promoterTag": false,
    "sameDaySells": 2,
-   "gap": null,
+   "gap": 0.0449,
    "taken": true,
    "why": "bought next open"
   },
@@ -1703,7 +1713,7 @@
    "buyer": "fund",
    "promoterTag": false,
    "sameDaySells": 1,
-   "gap": null,
+   "gap": 0.0148,
    "taken": true,
    "why": "bought next open"
   },
@@ -2196,13 +2206,87 @@
    "gap": null,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-11-27",
+   "sym": "SGMART",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 625791819,
+   "price": 919.41,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-11-27",
+   "sym": "RATNAVEER",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 419618418,
+   "price": 416.13,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-11-27",
+   "sym": "PRAJIND",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 301953592,
+   "price": 249.98,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-11-27",
+   "sym": "PRAJIND",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 252677067,
+   "price": 252.95,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-11-27",
+   "sym": "PRAJIND",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 244938181,
+   "price": 254.5,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
   }
  ],
- "dealsMissing": 4,
+ "dealsMissing": 5,
  "dealsMissingDates": [
   "2026-11-19",
   "2026-11-23",
   "2026-11-25",
-  "2026-11-26"
- ]
+  "2026-11-26",
+  "2026-11-30"
+ ],
+ "costs": {
+  "2026-11": 0.025
+ }
 }

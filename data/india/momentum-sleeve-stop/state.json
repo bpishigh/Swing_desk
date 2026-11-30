@@ -543,31 +543,31 @@
    "TDPOWERSYS": 720
   },
   "high": {
-   "CUPID": 389.5,
+   "CUPID": 419.95,
    "SHREEJISPG": 923.7,
-   "LAURUSLABS": 2505,
+   "LAURUSLABS": 2573.7,
    "SBC": 70.37,
    "TFCILTD": 174.94,
    "RATNAVEER": 405,
    "WELCORP": 2400,
-   "CPPLUS": 4307.2,
-   "ATHERENERG": 1979.2,
-   "RAYMOND": 1278.6,
+   "CPPLUS": 4312,
+   "ATHERENERG": 2002.8,
+   "RAYMOND": 1279.5,
    "SKYGOLD": 1050.05,
-   "DIVISLAB": 11716.5,
+   "DIVISLAB": 12158.5,
    "SONACOMS": 926,
    "AEROFLEX": 567.2,
-   "ACUTAAS": 4079.9,
-   "SYRMA": 1519.4,
+   "ACUTAAS": 4085,
+   "SYRMA": 1610.9,
    "FCL": 53.56,
    "COFORGE": 2142.3,
    "NYKAA": 365.2,
    "ZYDUSLIFE": 1244.7,
-   "AUROPHARMA": 1855.3,
-   "FEDERALBNK": 373.5,
-   "MOTHERSON": 169.69,
+   "AUROPHARMA": 1858,
+   "FEDERALBNK": 377.6,
+   "MOTHERSON": 172.93,
    "MTARTECH": 6610,
-   "BOSCHLTD": 52475,
+   "BOSCHLTD": 53100,
    "PVRINOX": 1714.4,
    "CHENNPETRO": 1566.9,
    "TDPOWERSYS": 728.4
@@ -693,12 +693,16 @@
   {
    "d": "2026-11-27",
    "v": 99.7948
+  },
+  {
+   "d": "2026-11-30",
+   "v": 102.5469
   }
  ],
  "monthly": {
   "2026-11": {
-   "d": "2026-11-27",
-   "v": 99.7948
+   "d": "2026-11-30",
+   "v": 102.5469
   }
  },
  "stops": [
@@ -720,6 +724,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-11-27",
+ "stopChecked": "2026-11-30",
  "gone": []
 }
