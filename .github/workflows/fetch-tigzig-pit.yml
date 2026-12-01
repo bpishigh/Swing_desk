@@ -1,0 +1,42 @@
+name: fetch-tigzig-pit
+# One-off: download the free tigzig.com insider-trading CSV (third-party copy of NSE filings) as a cross-check of our own load of the new NSE format. Stored under data/ext/ with a small summary.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p data/ext
+          curl -sS -L -m 120 -o data/ext/tigzig-insider.csv.gz https://api.tigzig.com/vigil/v1/download/insider_trading.csv.gz
+          curl -sS -L -m 60 -o data/ext/tigzig-dictionary.html https://vigil.tigzig.com/data-api/dictionary || true
+          ls -la data/ext
+          python3 - <<'PY'
+          import gzip, csv, json, collections
+          rows = list(csv.DictReader(gzip.open('data/ext/tigzig-insider.csv.gz', 'rt', encoding='utf-8', errors='replace')))
+          cols = list(rows[0].keys()) if rows else []
+          out = {'rows': len(rows), 'columns': cols, 'first': rows[0] if rows else None, 'last': rows[-1] if rows else None}
+          for c in cols:
+              if 'date' in c.lower():
+                  v = [r[c] for r in rows if r[c]]
+                  out['range_' + c] = [min(v), max(v)] if v else None
+              if c.lower() in ('category', 'category_of_person', 'person_category', 'mode', 'transaction_type', 'type', 'acq_mode', 'mode_of_acquisition'):
+                  out['top_' + c] = collections.Counter(r[c] for r in rows).most_common(12)
+          json.dump(out, open('data/ext/tigzig-summary.json', 'w'), indent=1, default=str)
+          print(json.dumps(out, default=str)[:1500])
+          PY
+      - name: Commit files
+        if: always()
+        run: |
+          git config user.name "swing-desk-bot"
+          git config user.email "noreply@github.com"
+          git add data/ext
+          git commit -m "fetch-tigzig-pit: $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 3))
+          done
+          exit 1
