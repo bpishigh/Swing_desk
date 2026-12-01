@@ -1,0 +1,19 @@
+open-market PIT rows 65164, symbol matched to price history 96.0%
+
+##### floor main (Rs 2 crore): 81232 stock-months, base 3x 21.4%
+P1
+  disc: n 2228 median excess 5.6% mean 17.1% ex-top5% 6.4% top-quintile 23.2% 3x 21.6% (n 2228)
+  val: n 2001 median excess 2.5% mean 20.2% ex-top5% 8.8% top-quintile 23.4% 3x 27.6% (n 1558)
+  by year: 2016 -0.2% (227) | 2017 7.6% (452) | 2018 -0.1% (526) | 2019 2.9% (397) | 2020 21.1% (626) | 2021 7.6% (558) | 2022 1.7% (599) | 2023 2.6% (462) | 2024 -3.3% (382)
+L1
+  disc: n 397 median excess 10.9% mean 19.3% ex-top5% 10.0% top-quintile 27.2% 3x 15.4% (n 397)
+  val: n 429 median excess 5.9% mean 24.3% ex-top5% 13.1% top-quintile 26.6% 3x 28.4% (n 320)
+  by year: 2016 2.1% (62) | 2017 13.0% (149) | 2018 8.9% (59) | 2019 10.7% (33) | 2020 16.0% (94) | 2021 5.9% (165) | 2022 1.9% (66) | 2023 8.0% (119) | 2024 1.9% (79)
+L2
+  disc: n 1338 median excess 8.4% mean 18.0% ex-top5% 8.5% top-quintile 25.0% 3x 22.5% (n 1338)
+  val: n 1139 median excess 2.5% mean 21.0% ex-top5% 9.7% top-quintile 24.4% 3x 27.8% (n 908)
+  by year: 2016 13.4% (133) | 2017 8.6% (253) | 2018 4.9% (279) | 2019 3.3% (285) | 2020 23.0% (388) | 2021 7.4% (347) | 2022 4.5% (333) | 2023 2.5% (262) | 2024 -4.6% (197)
+
+PASS CHECK (n>=300 both halves, median excess >=5pts, top-quintile >=26%, ex-top5% >0, >=6 of 9 years positive, median >= P1 + 3 pts in the same half)
+  L1 PASS (years positive 9/9)
+  L2 fail (years positive 8/9)

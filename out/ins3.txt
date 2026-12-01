@@ -1,0 +1,21 @@
+
+M1
+  disc: with buying n 71 mean 9.6% median -17.4% excess 2.0% ex-best-2 -3.8% | without n 1250 mean 1.9% median -15.2% excess -2.5% | diff in excess 4.5%
+  val: with buying n 98 mean 63.3% median 17.9% excess 36.3% ex-best-2 12.7% | without n 1760 mean 61.4% median 26.2% excess 31.5% | diff in excess 4.8%
+
+M3
+  disc: with buying n 51 mean 6.4% median -14.0% excess 2.4% ex-best-2 -5.8% | without n 839 mean 3.5% median -19.4% excess 1.1% | diff in excess 1.3%
+  val: with buying n 103 mean 102.0% median 45.5% excess 76.4% ex-best-2 63.9% | without n 1392 mean 52.9% median 9.6% excess 32.0% | diff in excess 44.4%
+
+M4
+  disc: with buying n 8 mean -4.7% median -5.9% excess -9.5% ex-best-2 -21.1% | without n 122 mean 4.9% median -14.3% excess 1.1% | diff in excess -10.6%
+  val: with buying n 11 mean 63.6% median 25.4% excess 34.0% ex-best-2 5.7% | without n 291 mean 49.3% median 18.4% excess 16.6% | diff in excess 17.4%
+
+pooled
+  disc: with n 130 excess 1.4% median -14.0% | without n 2211 excess -0.9% median -16.8% | diff 2.4%
+  val: with n 212 excess 55.7% median 27.0% | without n 3443 excess 30.4% median 19.2% | diff 25.3%
+
+PASS CHECK:
+  M1 fail
+  M3 fail
+  M4 fail

@@ -70,3 +70,18 @@ test('newHighLeaders M3 buys the strongest new high only in an uptrend and respe
   assert.equal(newHighLeaders({ ...base, up: true, st: { signalLog: [{ date: 'd350', sym: 'LEAD' }] } as never }), null);
   assert.equal(HL.trail, 0.35);
 });
+
+import { promoterBuyers } from '../src/engine/promoter-buying.ts';
+test('promoterBuyers keeps net promoter open-market buyers of at least Rs 25 lakh in 90 days', () => {
+  const rows = [
+    { s: 'AAA', d: '10-Nov-2026 10:00', c: 'Promoters', m: 'Market Purchase', v: 3e6 },
+    { s: 'BBB', d: '10-Nov-2026 10:00', c: 'Promoters', m: 'Market Purchase', v: 3e6 },
+    { s: 'BBB', d: '12-Nov-2026 10:00', c: 'Promoter Group', m: 'Market Sale', v: 2e6 },
+    { s: 'CCC', d: '10-Aug-2026 10:00', c: 'Promoters', m: 'Market Purchase', v: 9e6 },
+    { s: 'DDD', d: '10-Nov-2026 10:00', c: 'Director', m: 'Market Purchase', v: 9e6 },
+    { s: 'EEE', d: '10-Nov-2026 10:00', c: 'Promoters', m: 'Gift', v: 9e6 },
+  ];
+  const r = promoterBuyers(rows, '2026-11-20');
+  assert.equal(r.has('AAA'), true); assert.equal(r.has('BBB'), false); assert.equal(r.has('CCC'), false); assert.equal(r.has('DDD'), false); assert.equal(r.has('EEE'), false);
+  assert.equal(promoterBuyers(rows, '2026-11-05').has('AAA'), false);
+});
