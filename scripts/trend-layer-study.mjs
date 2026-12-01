@@ -27,7 +27,7 @@ function loadIndia() {
 }
 function loadUS() {
   const px = {};
-  for (const s of ['SPY', 'EFA', 'IEF', 'GLD']) { const j = JSON.parse(gunzipSync(readFileSync(`data/us/hist-bench/${s}.json.gz`))); px[s] = Object.fromEntries(j.bars.map((b) => [b[0], b[1]])); }
+  for (const s of ['SPY', 'EFA', 'IEF', 'GLD']) { const j = JSON.parse(gunzipSync(readFileSync(`data/us/hist-tr/${s}.json.gz`))); px[s] = Object.fromEntries(j.bars.map((b) => [b[0], b[2]])); }
   const cr = JSON.parse(readFileSync('data/us/hist-bench/_DGS3MO.json', 'utf8')).series; const cd = Object.keys(cr).sort();
   let ci = 0, last = 0.02; const cmap = {};
   for (const d of Object.keys(px.SPY).sort()) { while (ci < cd.length && cd[ci] <= d) last = cr[cd[ci++]] / 100; cmap[d] = last; }
