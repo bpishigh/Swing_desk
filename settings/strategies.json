@@ -969,6 +969,22 @@
       ],
       "checks": [],
       "stops": {}
+    },
+    {
+      "id": "tl-us-trend",
+      "name": "Multi-asset trend layer (US)",
+      "market": "us",
+      "status": "paper_only",
+      "rule": "C-169",
+      "view": "book_list",
+      "startAfter": "2026-11-30",
+      "dataFile": "data/us/books/tl-us-trend/latest.json",
+      "benchmarks": [
+        "spy",
+        "hold"
+      ],
+      "checks": [],
+      "stops": {}
     }
   ]
 }
