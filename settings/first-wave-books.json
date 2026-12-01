@@ -200,15 +200,6 @@
       "batch": "C"
     },
     {
-      "id": "bc-ins-high",
-      "rule": "INS-1",
-      "name": "Promoter buying near a one-year high (exploratory)",
-      "signal": "insHigh",
-      "startAfter": "2026-12-01",
-      "comparator": "n500",
-      "batch": "C"
-    },
-    {
       "id": "bc-hl-m4",
       "rule": "HL-2",
       "name": "New-high leaders (quiet breakouts)",

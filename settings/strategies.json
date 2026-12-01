@@ -935,24 +935,6 @@
       "stops": {}
     },
     {
-      "id": "bc-ins-high",
-      "name": "Promoter buying near a high (exploratory)",
-      "market": "in",
-      "status": "paper_only",
-      "rule": "INS-1",
-      "view": "book_list",
-      "startAfter": "2026-12-01",
-      "dataFile": "data/india/books/bc-ins-high/latest.json",
-      "benchmarks": [
-        "nifty200",
-        "nifty500",
-        "monthly-twin",
-        "momentum-fund"
-      ],
-      "checks": [],
-      "stops": {}
-    },
-    {
       "id": "bc-hl-m4",
       "name": "New-high leaders (quiet)",
       "market": "in",
