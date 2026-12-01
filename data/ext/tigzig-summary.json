@@ -1,0 +1,244 @@
+{
+ "rows": 42421,
+ "columns": [
+  "did",
+  "pid",
+  "symbol",
+  "company",
+  "regulation",
+  "acq_name",
+  "person_category",
+  "transaction_type",
+  "sec_type",
+  "no_of_securities",
+  "sec_value",
+  "before_shares",
+  "before_pct",
+  "after_shares",
+  "after_pct",
+  "acq_mode",
+  "acq_from_date",
+  "acq_to_date",
+  "intimation_date",
+  "broadcast_datetime",
+  "exchange",
+  "xbrl_url",
+  "deriv_contract_type",
+  "deriv_contract_spec",
+  "deriv_buy_value",
+  "deriv_buy_units",
+  "deriv_sell_value",
+  "deriv_sell_units",
+  "submission_type",
+  "dup_status",
+  "dup_of"
+ ],
+ "first": {
+  "did": "549776",
+  "pid": "1186861",
+  "symbol": "SMLMAH",
+  "company": "SML Mahindra Limited",
+  "regulation": "7(2)",
+  "acq_name": "Mahindra & Mahindra Limited",
+  "person_category": "Promoters",
+  "transaction_type": "Buy",
+  "sec_type": "Equity Shares",
+  "no_of_securities": "673",
+  "sec_value": "1046245",
+  "before_shares": "8533053",
+  "before_pct": "58.96",
+  "after_shares": "8533726",
+  "after_pct": "58.97",
+  "acq_mode": "Market Purchase",
+  "acq_from_date": "2025-08-29",
+  "acq_to_date": "2025-08-29",
+  "intimation_date": "2025-08-29",
+  "broadcast_datetime": "2025-08-30 18:37:00",
+  "exchange": "NSE",
+  "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/IT_1186861_1520151_30082025063732_WEB.xml",
+  "deriv_contract_type": "",
+  "deriv_contract_spec": "",
+  "deriv_buy_value": "",
+  "deriv_buy_units": "",
+  "deriv_sell_value": "",
+  "deriv_sell_units": "",
+  "submission_type": "",
+  "dup_status": "",
+  "dup_of": ""
+ },
+ "last": {
+  "did": "pit_8d55efa4b007_1",
+  "pid": "1",
+  "symbol": "HEROMOTORS",
+  "company": "HERO MOTORS LIMITED",
+  "regulation": "Regulation 7 (2)",
+  "acq_name": "Keshav Misra",
+  "person_category": "Director",
+  "transaction_type": "Sell",
+  "sec_type": "Equity",
+  "no_of_securities": "261011",
+  "sec_value": "29584860",
+  "before_shares": "2954809",
+  "before_pct": "0.64",
+  "after_shares": "2693798",
+  "after_pct": "0.58",
+  "acq_mode": "Market Sale",
+  "acq_from_date": "2026-11-27",
+  "acq_to_date": "2026-11-27",
+  "intimation_date": "2026-11-28",
+  "broadcast_datetime": "2026-11-30 09:57:43",
+  "exchange": "NSE",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/IT_24331_WebXMLFile_20261130_095743015.xml",
+  "deriv_contract_type": "",
+  "deriv_contract_spec": "",
+  "deriv_buy_value": "",
+  "deriv_buy_units": "",
+  "deriv_sell_value": "",
+  "deriv_sell_units": "",
+  "submission_type": "Original",
+  "dup_status": "",
+  "dup_of": ""
+ },
+ "top_person_category": [
+  [
+   "Promoter Group",
+   8757
+  ],
+  [
+   "Promoters",
+   7371
+  ],
+  [
+   "Employees/Designated Employees",
+   6777
+  ],
+  [
+   "",
+   6157
+  ],
+  [
+   "Other",
+   4213
+  ],
+  [
+   "Designated Person",
+   2256
+  ],
+  [
+   "Director",
+   1885
+  ],
+  [
+   "Promoter",
+   1225
+  ],
+  [
+   "Immediate relative",
+   863
+  ],
+  [
+   "Key Managerial Personnel",
+   827
+  ],
+  [
+   "Promoter and Director",
+   771
+  ],
+  [
+   "Trust",
+   449
+  ]
+ ],
+ "top_transaction_type": [
+  [
+   "Sell",
+   20051
+  ],
+  [
+   "Buy",
+   19171
+  ],
+  [
+   "Pledge",
+   1668
+  ],
+  [
+   "Pledge Revoke",
+   1116
+  ],
+  [
+   "Pledge Invoke",
+   260
+  ],
+  [
+   "",
+   155
+  ]
+ ],
+ "top_acq_mode": [
+  [
+   "Market Sale",
+   15052
+  ],
+  [
+   "Market Purchase",
+   10439
+  ],
+  [
+   "ESOP",
+   7161
+  ],
+  [
+   "Off Market",
+   1820
+  ],
+  [
+   "Pledge Creation",
+   1484
+  ],
+  [
+   "Gift",
+   1239
+  ],
+  [
+   "Inter-se-Transfer",
+   952
+  ],
+  [
+   "Revokation of Pledge",
+   826
+  ],
+  [
+   "Others",
+   719
+  ],
+  [
+   "",
+   697
+  ],
+  [
+   "Preferential Offer",
+   496
+  ],
+  [
+   "Conversion of security",
+   389
+  ]
+ ],
+ "range_acq_from_date": [
+  "1925-01-23",
+  "3034-03-05"
+ ],
+ "range_acq_to_date": [
+  "1925-01-23",
+  "2028-07-28"
+ ],
+ "range_intimation_date": [
+  "1925-01-23",
+  "2036-02-03"
+ ],
+ "range_broadcast_datetime": [
+  "2024-02-01 12:44:00",
+  "2026-11-30 21:14:12"
+ ]
+}
