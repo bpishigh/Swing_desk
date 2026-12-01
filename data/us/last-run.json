@@ -1,77 +1,82 @@
 {
- "ts": "2026-11-28T00:08:14.402Z",
- "date": "2026-11-27",
+ "ts": "2026-12-01T00:08:08.704Z",
+ "date": "2026-11-30",
  "status": "written",
  "fetched": {
   "SPY": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "QQQ": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLK": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLF": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLE": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLV": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLI": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLY": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLP": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLU": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLB": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLRE": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "XLC": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "SMH": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "IGV": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   },
   "ITA": {
-   "rows": 7,
+   "rows": 6,
    "added": 1
   }
  },
  "conflicts": [],
  "flags": [
-  "VIX: Cboe has no row for 2026-11-27 yet",
-  "14 of 14 sectors, SPY and QQQ written for 2026-11-27"
+  "XLF: Tiingo close 56.87 and StockAnalysis 57.04 differ by more than 0.1%; 2026-11-30 not written for it",
+  "XLB: Tiingo close 51.84 and StockAnalysis 52.13 differ by more than 0.1%; 2026-11-30 not written for it",
+  "XLRE: Tiingo close 43.69 and StockAnalysis 44.23 differ by more than 0.1%; 2026-11-30 not written for it",
+  "ITA: Tiingo close 71.19 and StockAnalysis 71.09 differ by more than 0.1%; 2026-11-30 not written for it",
+  "VIX: Cboe has no row for 2026-11-30 yet",
+  "4 sector ETF(s) not updated for 2026-11-30 (XLF, XLB and 2 more): previous values kept with their own dates",
+  "14 of 14 sectors, SPY and QQQ written for 2026-11-30"
  ],
  "backfilled": 0
 }
