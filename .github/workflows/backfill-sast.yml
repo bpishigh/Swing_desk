@@ -5,7 +5,7 @@ on:
     inputs:
       from: { description: "First month (YYYY-MM)", default: "2016-01" }
       to: { description: "Last month (YYYY-MM)", default: "2026-12" }
-concurrency: backfill-sast
+concurrency: backfill-sast-${{ inputs.from }}
 permissions:
   contents: write
 jobs:
