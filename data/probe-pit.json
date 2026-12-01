@@ -1,0 +1,74 @@
+{
+ "may_week1": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=01-05-2026&to_date=07-05-2026",
+  "status": 200,
+  "len": 2546,
+  "head": "{\"acqNameList\":[\"Shantanu Lath\",\"VIPIN PRAKASH MANGAL\",\"Dr. Lal PathLabs Employees Welfare Trust\"],\"data\":[{\"acqMode\":\"ESOP\",\"acqName\":\"Shantanu Lath\",\"acqfromDt\":\"29-Apr-2026\",\"acqtoDt\":\"29-Apr-2026\",\"afterAcqSharesNo\":\"120000\",\"afterAcqSharesPer\":\"0.07\",\"anex\":\"7(2)\",\"befAcqSharesNo\":\"50000\",\"befA"
+ },
+ "may_week2": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=08-05-2026&to_date=15-05-2026",
+  "status": 200,
+  "len": 28,
+  "head": "{\"acqNameList\":[],\"data\":[]}"
+ },
+ "jun": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=01-06-2026&to_date=30-06-2026",
+  "status": 200,
+  "len": 28,
+  "head": "{\"acqNameList\":[],\"data\":[]}"
+ },
+ "oct_day": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=15-10-2026&to_date=15-10-2026",
+  "status": 200,
+  "len": 28,
+  "head": "{\"acqNameList\":[],\"data\":[]}"
+ },
+ "nov_30d": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=20-10-2026&to_date=20-11-2026",
+  "status": 200,
+  "len": 28,
+  "head": "{\"acqNameList\":[],\"data\":[]}"
+ },
+ "apr_day": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=15-04-2026&to_date=15-04-2026",
+  "status": 200,
+  "len": 1738,
+  "head": "{\"acqNameList\":[\"RONAK RAMESH SHETH\",\"JUGAL KISHORE BHAGAT\"],\"data\":[{\"acqMode\":\"Pledge Creation\",\"acqName\":\"RONAK RAMESH SHETH\",\"acqfromDt\":\"08-Apr-2026\",\"acqtoDt\":\"08-Apr-2026\",\"afterAcqSharesNo\":\"119766\",\"afterAcqSharesPer\":\"0.03\",\"anex\":\"7(2)\",\"befAcqSharesNo\":\"119766\",\"befAcqSharesPer\":\"0.03\",\""
+ },
+ "rel_2026": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&symbol=RELIANCE&from_date=01-01-2026&to_date=30-11-2026",
+  "status": 200,
+  "len": 3340,
+  "head": "{\"acqNameList\":[\"BALANADU NARAYAN\",\"Shaila Narayan\",\"ASHWINI DARSHAN NAPHADE\",\"Poornima Dileep Choksi\"],\"data\":[{\"acqMode\":\"Off Market\",\"acqName\":\"BALANADU NARAYAN\",\"acqfromDt\":\"13-Feb-2026\",\"acqtoDt\":\"13-Feb-2026\",\"afterAcqSharesNo\":\"1600\",\"afterAcqSharesPer\":\"0\",\"anex\":\"7(2)\",\"befAcqSharesNo\":\"392"
+ },
+ "tcs_recent": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&symbol=TCS&from_date=01-05-2026&to_date=30-11-2026",
+  "status": 200,
+  "len": 28,
+  "head": "{\"acqNameList\":[],\"data\":[]}"
+ },
+ "no_dates": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities",
+  "status": 200,
+  "len": 28,
+  "head": "{\"acqNameList\":[],\"data\":[]}"
+ },
+ "csv_oct": {
+  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=01-10-2026&to_date=31-10-2026&csv=true",
+  "status": 200,
+  "len": 816,
+  "head": "\"SYMBOL \n\",\"COMPANY \n\",\"REGULATION \n\",\"NAME OF THE ACQUIRER/DISPOSER \n\",\"CATEGORY OF PERSON \n\",\"TYPE OF SECURITY (PRIOR) \n\",\"NO. OF SECURITY (PRIOR) \n\",\"% SHAREHOLDING (PRIOR) \n\",\"TYPE OF SECURITY (ACQUIRED/DISPLOSED) \n\",\"NO. OF SECURITIES (ACQUIRED/DISPLOSED) \n\",\"VALUE OF SECURITY (ACQUIRED/DISPLOS"
+ },
+ "no_index": {
+  "url": "https://www.nseindia.com/api/corporates-pit?from_date=01-10-2026&to_date=31-10-2026",
+  "status": 200,
+  "len": 28,
+  "head": "{\"acqNameList\":[],\"data\":[]}"
+ },
+ "pit_v2": {
+  "url": "https://www.nseindia.com/api/corporates-pit-v2?index=equities&from_date=01-10-2026&to_date=31-10-2026",
+  "status": 404,
+  "len": 301041,
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" />\n<title>\n    NSE - P"
+ }
+}
