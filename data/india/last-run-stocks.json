@@ -1,19 +1,19 @@
 {
- "ts": "2026-11-30T14:08:18.083Z",
- "date": "2026-11-30",
+ "ts": "2026-12-01T14:08:14.077Z",
+ "date": "2026-12-01",
  "status": "written",
  "fetched": [
-  "2026-11-30"
+  "2026-12-01"
  ],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 275,
- "stocks": 2969,
+ "sessionsStored": 276,
+ "stocks": 2962,
  "flags": [
   "corporate-actions list not refreshed: fetch failed (using the stored list)",
   "circular list not refreshed: fetch failed (using the stored circulars)",
-  "2445 of 2969 stocks have a 200 SMA; 2668 have a warm EMA",
-  "corporate actions: 102 breaks adjusted (5 approximate, 5 derived from a published average), 3 accepted as real moves, 3 unresolved (averages omitted), 2 older than the averages now reach",
+  "2444 of 2962 stocks have a 200 SMA; 2666 have a warm EMA",
+  "corporate actions: 103 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 2 unresolved (averages omitted), 1 older than the averages now reach",
   "NSE circulars: 51 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
  ],
  "circulars": {
@@ -24,19 +24,16 @@
   "problem": "circular list not refreshed: fetch failed (using the stored circulars)"
  },
  "derivation": {
-  "tried": 5,
-  "derived": [],
+  "tried": 4,
+  "derived": [
+   "TECHM 2026-11-30 0.5003 (EMA worst 0.39%)"
+  ],
   "failed": [
-   "ALLCARGO 2025-11-12: break is outside the 200-close window",
    "DCMSRIND 2025-12-26: Dhan page not found",
    "VGL 2026-11-27: Dhan page not found",
-   "INTERARCH 2026-11-30: Dhan page not found",
-   "TECHM 2026-11-30: break is outside the 200-close window"
+   "INTERARCH 2026-11-30: Dhan page not found"
   ]
  },
  "circularProblems": [],
- "newUnresolved": [
-  "INTERARCH|2026-11-30",
-  "TECHM|2026-11-30"
- ]
+ "newUnresolved": []
 }
