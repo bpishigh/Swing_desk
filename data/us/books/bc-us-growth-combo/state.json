@@ -16,10 +16,20 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-11-25",
+ "lastStep": "2026-11-30",
  "weight": 0.02,
  "blocks": {},
  "gaps": [],
  "cashCarried": 0,
- "gcCounts": []
+ "gcCounts": [],
+ "signalLog": [
+  {
+   "date": "2026-11-30",
+   "sym": "(all)",
+   "sessions": 0,
+   "volRatio": null,
+   "taken": false,
+   "why": "market light red"
+  }
+ ]
 }
