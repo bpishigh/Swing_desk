@@ -1,74 +1,196 @@
 {
- "may_week1": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=01-05-2026&to_date=07-05-2026",
+ "day": {
+  "q": "from_date=13-11-2026&to_date=13-11-2026",
   "status": 200,
-  "len": 2546,
-  "head": "{\"acqNameList\":[\"Shantanu Lath\",\"VIPIN PRAKASH MANGAL\",\"Dr. Lal PathLabs Employees Welfare Trust\"],\"data\":[{\"acqMode\":\"ESOP\",\"acqName\":\"Shantanu Lath\",\"acqfromDt\":\"29-Apr-2026\",\"acqtoDt\":\"29-Apr-2026\",\"afterAcqSharesNo\":\"120000\",\"afterAcqSharesPer\":\"0.07\",\"anex\":\"7(2)\",\"befAcqSharesNo\":\"50000\",\"befA"
+  "len": 16085,
+  "n": 30,
+  "keys": [
+   "appId",
+   "broadcastDateTime",
+   "companyName",
+   "diff",
+   "exchdisstime",
+   "ixbrl",
+   "ixbrlFileSize",
+   "prevAppId",
+   "regulation",
+   "revisionRemark",
+   "symbol",
+   "typeOfSubmission",
+   "xbrlFileSize",
+   "xmlFileName"
+  ],
+  "first": {
+   "appId": "4353",
+   "broadcastDateTime": "13-Nov-2026 23:28:54",
+   "companyName": "UNICOMMERCE ESOLUTIONS LIMITED",
+   "diff": "00:00:02",
+   "exchdisstime": "13-Nov-2026 23:28:56",
+   "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/IT_23091_20261113_232854731_WEB.html",
+   "ixbrlFileSize": "39.44 KB",
+   "prevAppId": null,
+   "regulation": "Regulation 7 (2)",
+   "revisionRemark": null,
+   "symbol": "UNIECOM",
+   "typeOfSubmission": "Original",
+   "xbrlFileSize": "12.72 KB",
+   "xmlFileName": "https://nsearchives.nseindia.in/corporate/xbrl/IT_23091_WebXMLFile_20261113_232854688.xml"
+  }
  },
- "may_week2": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=08-05-2026&to_date=15-05-2026",
+ "may": {
+  "q": "from_date=03-05-2026&to_date=31-05-2026",
   "status": 200,
-  "len": 28,
-  "head": "{\"acqNameList\":[],\"data\":[]}"
+  "len": 186650,
+  "n": 347,
+  "keys": [
+   "appId",
+   "broadcastDateTime",
+   "companyName",
+   "diff",
+   "exchdisstime",
+   "ixbrl",
+   "ixbrlFileSize",
+   "prevAppId",
+   "regulation",
+   "revisionRemark",
+   "symbol",
+   "typeOfSubmission",
+   "xbrlFileSize",
+   "xmlFileName"
+  ],
+  "first": {
+   "appId": "486",
+   "broadcastDateTime": "29-May-2026 20:21:45",
+   "companyName": "Prataap Snacks Limited",
+   "diff": "00:00:00",
+   "exchdisstime": "29-May-2026 20:21:46",
+   "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/IT_20260529_202145_WEB.html",
+   "ixbrlFileSize": "52.91 KB",
+   "prevAppId": null,
+   "regulation": "Regulation 7 (2)",
+   "revisionRemark": null,
+   "symbol": "DIAMONDYD",
+   "typeOfSubmission": "Original",
+   "xbrlFileSize": "19.38 KB",
+   "xmlFileName": "https://nsearchives.nseindia.in/corporate/xbrl/PIT_540724_2952026202132_IT_WebXMLFile_20260529_202145103.xml"
+  }
  },
- "jun": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=01-06-2026&to_date=30-06-2026",
+ "week": {
+  "q": "from_date=23-11-2026&to_date=30-11-2026",
   "status": 200,
-  "len": 28,
-  "head": "{\"acqNameList\":[],\"data\":[]}"
+  "len": 90183,
+  "n": 169,
+  "keys": [
+   "appId",
+   "broadcastDateTime",
+   "companyName",
+   "diff",
+   "exchdisstime",
+   "ixbrl",
+   "ixbrlFileSize",
+   "prevAppId",
+   "regulation",
+   "revisionRemark",
+   "symbol",
+   "typeOfSubmission",
+   "xbrlFileSize",
+   "xmlFileName"
+  ],
+  "first": {
+   "appId": "4816",
+   "broadcastDateTime": "30-Nov-2026 21:14:12",
+   "companyName": "Ravindra Energy Limited",
+   "diff": "00:00:02",
+   "exchdisstime": "30-Nov-2026 21:14:14",
+   "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/IT_23918_20261130_211412204_WEB.html",
+   "ixbrlFileSize": "28.21 KB",
+   "prevAppId": null,
+   "regulation": "Regulation 7 (2)",
+   "revisionRemark": null,
+   "symbol": "RELTD",
+   "typeOfSubmission": "Original",
+   "xbrlFileSize": "8.14 KB",
+   "xmlFileName": "https://nsearchives.nseindia.in/corporate/xbrl/IT_23918_WebXMLFile_20261130_211412112.xml"
+  }
  },
- "oct_day": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=15-10-2026&to_date=15-10-2026",
+ "all": {
+  "q": "from_date=01-05-2026&to_date=30-11-2026",
   "status": 200,
-  "len": 28,
-  "head": "{\"acqNameList\":[],\"data\":[]}"
+  "len": 2068217,
+  "n": 3852,
+  "keys": [
+   "appId",
+   "broadcastDateTime",
+   "companyName",
+   "diff",
+   "exchdisstime",
+   "ixbrl",
+   "ixbrlFileSize",
+   "prevAppId",
+   "regulation",
+   "revisionRemark",
+   "symbol",
+   "typeOfSubmission",
+   "xbrlFileSize",
+   "xmlFileName"
+  ],
+  "first": {
+   "appId": "4816",
+   "broadcastDateTime": "30-Nov-2026 21:14:12",
+   "companyName": "Ravindra Energy Limited",
+   "diff": "00:00:02",
+   "exchdisstime": "30-Nov-2026 21:14:14",
+   "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/IT_23918_20261130_211412204_WEB.html",
+   "ixbrlFileSize": "28.21 KB",
+   "prevAppId": null,
+   "regulation": "Regulation 7 (2)",
+   "revisionRemark": null,
+   "symbol": "RELTD",
+   "typeOfSubmission": "Original",
+   "xbrlFileSize": "8.14 KB",
+   "xmlFileName": "https://nsearchives.nseindia.in/corporate/xbrl/IT_23918_WebXMLFile_20261130_211412112.xml"
+  }
  },
- "nov_30d": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=20-10-2026&to_date=20-11-2026",
+ "apr": {
+  "q": "from_date=01-04-2026&to_date=30-04-2026",
   "status": 200,
-  "len": 28,
-  "head": "{\"acqNameList\":[],\"data\":[]}"
+  "len": 11,
+  "n": 0,
+  "keys": null,
+  "first": null
  },
- "apr_day": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=15-04-2026&to_date=15-04-2026",
+ "y2025": {
+  "q": "from_date=01-06-2025&to_date=30-06-2025",
   "status": 200,
-  "len": 1738,
-  "head": "{\"acqNameList\":[\"RONAK RAMESH SHETH\",\"JUGAL KISHORE BHAGAT\"],\"data\":[{\"acqMode\":\"Pledge Creation\",\"acqName\":\"RONAK RAMESH SHETH\",\"acqfromDt\":\"08-Apr-2026\",\"acqtoDt\":\"08-Apr-2026\",\"afterAcqSharesNo\":\"119766\",\"afterAcqSharesPer\":\"0.03\",\"anex\":\"7(2)\",\"befAcqSharesNo\":\"119766\",\"befAcqSharesPer\":\"0.03\",\""
+  "len": 11,
+  "n": 0,
+  "keys": null,
+  "first": null
  },
- "rel_2026": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&symbol=RELIANCE&from_date=01-01-2026&to_date=30-11-2026",
-  "status": 200,
-  "len": 3340,
-  "head": "{\"acqNameList\":[\"BALANADU NARAYAN\",\"Shaila Narayan\",\"ASHWINI DARSHAN NAPHADE\",\"Poornima Dileep Choksi\"],\"data\":[{\"acqMode\":\"Off Market\",\"acqName\":\"BALANADU NARAYAN\",\"acqfromDt\":\"13-Feb-2026\",\"acqtoDt\":\"13-Feb-2026\",\"afterAcqSharesNo\":\"1600\",\"afterAcqSharesPer\":\"0\",\"anex\":\"7(2)\",\"befAcqSharesNo\":\"392"
- },
- "tcs_recent": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&symbol=TCS&from_date=01-05-2026&to_date=30-11-2026",
-  "status": 200,
-  "len": 28,
-  "head": "{\"acqNameList\":[],\"data\":[]}"
- },
- "no_dates": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities",
-  "status": 200,
-  "len": 28,
-  "head": "{\"acqNameList\":[],\"data\":[]}"
- },
- "csv_oct": {
-  "url": "https://www.nseindia.com/api/corporates-pit?index=equities&from_date=01-10-2026&to_date=31-10-2026&csv=true",
-  "status": 200,
-  "len": 816,
-  "head": "\"SYMBOL \n\",\"COMPANY \n\",\"REGULATION \n\",\"NAME OF THE ACQUIRER/DISPOSER \n\",\"CATEGORY OF PERSON \n\",\"TYPE OF SECURITY (PRIOR) \n\",\"NO. OF SECURITY (PRIOR) \n\",\"% SHAREHOLDING (PRIOR) \n\",\"TYPE OF SECURITY (ACQUIRED/DISPLOSED) \n\",\"NO. OF SECURITIES (ACQUIRED/DISPLOSED) \n\",\"VALUE OF SECURITY (ACQUIRED/DISPLOS"
- },
- "no_index": {
-  "url": "https://www.nseindia.com/api/corporates-pit?from_date=01-10-2026&to_date=31-10-2026",
-  "status": 200,
-  "len": 28,
-  "head": "{\"acqNameList\":[],\"data\":[]}"
- },
- "pit_v2": {
-  "url": "https://www.nseindia.com/api/corporates-pit-v2?index=equities&from_date=01-10-2026&to_date=31-10-2026",
-  "status": 404,
-  "len": 301041,
-  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" />\n<title>\n    NSE - P"
- }
+ "xml": [
+  {
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/IT_23091_WebXMLFile_20261113_232854688.xml",
+   "symbol": "UNIECOM",
+   "status": 200,
+   "len": 13029,
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!--PIT V2.0 (30-04-2026)-->\n<xbrli:xbrl xmlns:in-bse-co=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co\" xmlns:in-bse-co-roles=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co-roles\" xmlns:xbrldt=\"http://xbrl.org/2005/xbrldt\" xmlns:nonnum=\"http://www.xbrl.org/dtr/type/non-numeric\" xmlns:in-bse-co-type=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co-types\" xmlns:link=\"http://www.xbrl.org/2003/linkbase\" xmlns:net=\"http://www.xbrl.org/2009/role/net\" xmlns:num=\"http://www.xbrl.org/dtr/type/numeric\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:iso4217=\"http://www.xbrl.org/2003/iso4217\" xmlns:negated=\"http://www.xbrl.org/2009/role/negated\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xbrli=\"http://www.xbrl.org/2003/instance\" xmlns:xl=\"http://www.xbrl.org/2003/XLink\"><link:schemaRef xlink:type=\"simple\" xlink:href=\"in-bse-co-2017-09-15.xsd\"/><xbrli:context id=\"MainI\"><xbrli:entity><xbrli:identifier scheme=\"http://www.bseindia.com/bse-cg/ScripCode\">544227</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-11-13</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id=\"Disclosure1\"><xbrli:entity><xbrli:identifier scheme=\"http://www.bseindia.com/bse-cg/ScripCode\">544227</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-11-13</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension=\"in-bse-co:ChangeInHoldingOfSecuritiesOfPromotersAxis\"><in-bse-co:ChangeInHoldingOfSe",
+   "tags": []
+  },
+  {
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/IT_17593_WebXMLFile_20261113_230905015.xml",
+   "symbol": "360ONE",
+   "status": 200,
+   "len": 16453,
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!--PIT V2.0 (30-04-2026)-->\n<xbrli:xbrl xmlns:in-bse-co=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co\" xmlns:in-bse-co-roles=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co-roles\" xmlns:xbrldt=\"http://xbrl.org/2005/xbrldt\" xmlns:nonnum=\"http://www.xbrl.org/dtr/type/non-numeric\" xmlns:in-bse-co-type=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co-types\" xmlns:link=\"http://www.xbrl.org/2003/linkbase\" xmlns:net=\"http://www.xbrl.org/2009/role/net\" xmlns:num=\"http://www.xbrl.org/dtr/type/numeric\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:iso4217=\"http://www.xbrl.org/2003/iso4217\" xmlns:negated=\"http://www.xbrl.org/2009/role/negated\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xbrli=\"http://www.xbrl.org/2003/instance\" xmlns:xl=\"http://www.xbrl.org/2003/XLink\"><link:schemaRef xlink:type=\"simple\" xlink:href=\"in-bse-co-2017-09-15.xsd\"/><xbrli:context id=\"MainI\"><xbrli:entity><xbrli:identifier scheme=\"http://www.bseindia.com/bse-cg/ScripCode\">542772</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-11-13</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id=\"Disclosure1\"><xbrli:entity><xbrli:identifier scheme=\"http://www.bseindia.com/bse-cg/ScripCode\">542772</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-11-13</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension=\"in-bse-co:ChangeInHoldingOfSecuritiesOfPromotersAxis\"><in-bse-co:ChangeInHoldingOfSe",
+   "tags": []
+  },
+  {
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/IT_17593_WebXMLFile_20261113_203311922.xml",
+   "symbol": "360ONE",
+   "status": 200,
+   "len": 7968,
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!--PIT V2.0 (30-04-2026)-->\n<xbrli:xbrl xmlns:in-bse-co=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co\" xmlns:in-bse-co-roles=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co-roles\" xmlns:xbrldt=\"http://xbrl.org/2005/xbrldt\" xmlns:nonnum=\"http://www.xbrl.org/dtr/type/non-numeric\" xmlns:in-bse-co-type=\"http://www.bseindia.com/xbrl/co/2017-09-15/in-bse-co-types\" xmlns:link=\"http://www.xbrl.org/2003/linkbase\" xmlns:net=\"http://www.xbrl.org/2009/role/net\" xmlns:num=\"http://www.xbrl.org/dtr/type/numeric\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:iso4217=\"http://www.xbrl.org/2003/iso4217\" xmlns:negated=\"http://www.xbrl.org/2009/role/negated\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:xbrli=\"http://www.xbrl.org/2003/instance\" xmlns:xl=\"http://www.xbrl.org/2003/XLink\"><link:schemaRef xlink:type=\"simple\" xlink:href=\"in-bse-co-2017-09-15.xsd\"/><xbrli:context id=\"MainI\"><xbrli:entity><xbrli:identifier scheme=\"http://www.bseindia.com/bse-cg/ScripCode\">542772</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-11-13</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id=\"Disclosure1\"><xbrli:entity><xbrli:identifier scheme=\"http://www.bseindia.com/bse-cg/ScripCode\">542772</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-11-13</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension=\"in-bse-co:ChangeInHoldingOfSecuritiesOfPromotersAxis\"><in-bse-co:ChangeInHoldingOfSe",
+   "tags": []
+  }
+ ]
 }
