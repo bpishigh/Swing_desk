@@ -1,0 +1,36 @@
+name: seed-track
+# Compounder Seed forward cohorts (SEED-1): monthly tracking of every frozen cohort, India and US. Paper log only.
+on:
+  schedule:
+    - cron: '30 15 3 * *'
+  workflow_dispatch:
+concurrency: seed-track
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - name: Track India cohorts
+        continue-on-error: true
+        run: for f in data/india/seed/seed-*.json; do [ -e "$f" ] && node --max-old-space-size=6000 scripts/seed-cohort.mjs in track --id=$(basename "$f" .json); done; true
+      - name: Track US cohorts
+        continue-on-error: true
+        run: for f in data/us/seed/seed-*.json; do [ -e "$f" ] && node --max-old-space-size=6000 scripts/seed-cohort.mjs us track --id=$(basename "$f" .json); done; true
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "swing-desk-bot"
+          git config user.email "noreply@github.com"
+          git add -A data/india/seed data/us/seed
+          git commit -m "seed-track: $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 3))
+          done
+          exit 1
