@@ -960,7 +960,11 @@
    "run": 0.0437,
    "rea": -0.0014,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1108,
+   "m": 0.0847,
+   "done": true
   },
   "ANANTRAJ|2026-10-28": {
    "s": "ANANTRAJ",
@@ -984,7 +988,11 @@
    "run": -0.1034,
    "rea": 0.0244,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": -0.0707,
+   "m": 0.0847,
+   "done": true
   },
   "ASIANPAINT|2026-10-29": {
    "s": "ASIANPAINT",
@@ -994,7 +1002,11 @@
    "run": 0.0018,
    "rea": 0.0231,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1148,
+   "m": 0.0847,
+   "done": true
   },
   "ATHERENERG|2026-10-26": {
    "s": "ATHERENERG",
@@ -1144,7 +1156,11 @@
    "run": 0.0428,
    "rea": 0.0263,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-01",
+   "r": 0.0756,
+   "m": 0.0847,
+   "done": true
   },
   "BRIGADE|2026-10-29": {
    "s": "BRIGADE",
@@ -1154,7 +1170,11 @@
    "run": -0.0357,
    "rea": -0.0133,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1749,
+   "m": 0.0847,
+   "done": true
   },
   "CGPOWER|2026-10-23": {
    "s": "CGPOWER",
@@ -1290,7 +1310,11 @@
    "run": -0.0001,
    "rea": 0,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.0123,
+   "m": 0.0847,
+   "done": true
   },
   "COFORGE|2026-10-23": {
    "s": "COFORGE",
@@ -1314,7 +1338,11 @@
    "run": 0.0066,
    "rea": -0.0275,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1222,
+   "m": 0.0847,
+   "done": true
   },
   "CONCORDBIO|2026-10-27": {
    "s": "CONCORDBIO",
@@ -1366,7 +1394,11 @@
    "run": -0.0421,
    "rea": 0.0284,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.01,
+   "m": 0.0847,
+   "done": true
   },
   "DRREDDY|2026-10-23": {
    "s": "DRREDDY",
@@ -1390,7 +1422,11 @@
    "run": 0.0958,
    "rea": -0.0413,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": -0.051,
+   "m": 0.0847,
+   "done": true
   },
   "FORCEMOT|2026-10-28": {
    "s": "FORCEMOT",
@@ -1442,7 +1478,11 @@
    "run": -0.0135,
    "rea": 0.0027,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1423,
+   "m": 0.0847,
+   "done": true
   },
   "GODREJPROP|2026-10-23": {
    "s": "GODREJPROP",
@@ -1606,7 +1646,11 @@
    "run": 0.0056,
    "rea": -0.01,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.0969,
+   "m": 0.0847,
+   "done": true
   },
   "IOB|2026-10-26": {
    "s": "IOB",
@@ -1686,7 +1730,11 @@
    "run": 0.0173,
    "rea": 0.0476,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1571,
+   "m": 0.0847,
+   "done": true
   },
   "JKCEMENT|2026-10-24": {
    "s": "JKCEMENT",
@@ -1934,7 +1982,11 @@
    "run": 0.0998,
    "rea": 0.1101,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-01",
+   "r": 0.0473,
+   "m": 0.0847,
+   "done": true
   },
   "MTARTECH|2026-10-29": {
    "s": "MTARTECH",
@@ -1944,7 +1996,11 @@
    "run": -0.0558,
    "rea": -0.0122,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.0306,
+   "m": 0.0847,
+   "done": true
   },
   "MANKIND|2026-10-26": {
    "s": "MANKIND",
@@ -2024,7 +2080,11 @@
    "run": -0.0541,
    "rea": -0.0193,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.3004,
+   "m": 0.0847,
+   "done": true
   },
   "NETWEB|2026-10-24": {
    "s": "NETWEB",
@@ -2132,7 +2192,11 @@
    "run": 0.015,
    "rea": -0.0582,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.0701,
+   "m": 0.0847,
+   "done": true
   },
   "PIDILITIND|2026-10-28": {
    "s": "PIDILITIND",
@@ -2156,7 +2220,11 @@
    "run": 0.0237,
    "rea": -0.0499,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1184,
+   "m": 0.0847,
+   "done": true
   },
   "PPLPHARMA|2026-10-27": {
    "s": "PPLPHARMA",
@@ -2180,7 +2248,11 @@
    "run": 0.0659,
    "rea": -0.0666,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.1443,
+   "m": 0.0847,
+   "done": true
   },
   "RRKABEL|2026-10-28": {
    "s": "RRKABEL",
@@ -2400,7 +2472,11 @@
    "run": -0.0316,
    "rea": -0.0835,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.0791,
+   "m": 0.0847,
+   "done": true
   },
   "SYNGENE|2026-10-27": {
    "s": "SYNGENE",
@@ -2494,7 +2570,11 @@
    "run": -0.0026,
    "rea": 0.025,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.09,
+   "m": 0.0847,
+   "done": true
   },
   "TITAGARH|2026-10-29": {
    "s": "TITAGARH",
@@ -2504,7 +2584,11 @@
    "run": -0.0508,
    "rea": -0.0478,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.161,
+   "m": 0.0847,
+   "done": true
   },
   "TORNTPHARM|2026-10-23": {
    "s": "TORNTPHARM",
@@ -2528,7 +2612,11 @@
    "run": 0.0155,
    "rea": 0.0431,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.102,
+   "m": 0.0847,
+   "done": true
   },
   "UTIAMC|2026-10-23": {
    "s": "UTIAMC",
@@ -2622,7 +2710,11 @@
    "run": -0.0388,
    "rea": 0.0842,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": -0.0218,
+   "m": 0.0847,
+   "done": true
   },
   "VEDPOWER|2026-10-29": {
    "s": "VEDPOWER",
@@ -2632,7 +2724,11 @@
    "run": -0.0086,
    "rea": 0.1584,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.0513,
+   "m": 0.0847,
+   "done": true
   },
   "WAAREEENER|2026-10-27": {
    "s": "WAAREEENER",
@@ -2656,7 +2752,11 @@
    "run": -0.0204,
    "rea": -0.0792,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-01",
+   "r": 0.0086,
+   "m": 0.0847,
+   "done": true
   },
   "ZENSARTECH|2026-10-28": {
    "s": "ZENSARTECH",
@@ -5308,32 +5408,32 @@
   }
  },
  "summary": {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 28,
-    "open": 30,
-    "meanNet": 0.0208,
-    "win": 0.607,
-    "market": 0.0647
+    "matured": 30,
+    "open": 28,
+    "meanNet": 0.0233,
+    "win": 0.633,
+    "market": 0.066
    },
    {
     "group": "ran up, any reaction",
-    "matured": 69,
-    "open": 106,
-    "meanNet": 0.0476,
-    "win": 0.696,
-    "market": 0.0627
+    "matured": 75,
+    "open": 100,
+    "meanNet": 0.0494,
+    "win": 0.707,
+    "market": 0.0644
    },
    {
     "group": "all results stocks",
-    "matured": 174,
-    "open": 287,
-    "meanNet": 0.0497,
-    "win": 0.695,
-    "market": 0.0635
+    "matured": 199,
+    "open": 262,
+    "meanNet": 0.0534,
+    "win": 0.719,
+    "market": 0.0662
    }
   ]
  }

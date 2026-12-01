@@ -7,7 +7,7 @@
    "sh": 0.00025806576702342175,
    "entry": 19341,
    "entryDate": "2026-11-16",
-   "high": 20100,
+   "high": 20265,
    "stop": 0.25
   },
   "HSCL": {
@@ -21,7 +21,7 @@
    "sh": 0.0004966417910447762,
    "entry": 10050,
    "entryDate": "2026-11-16",
-   "high": 10456.5,
+   "high": 10609,
    "stop": 0.25
   },
   "PIDILITIND": {
@@ -42,7 +42,7 @@
    "sh": 0.0008422629092136348,
    "entry": 5926,
    "entryDate": "2026-11-16",
-   "high": 5954,
+   "high": 7047.5,
    "stop": 0.25
   },
   "CPPLUS": {
@@ -56,14 +56,14 @@
    "sh": 0.002228236607142857,
    "entry": 2240,
    "entryDate": "2026-11-16",
-   "high": 2319.8,
+   "high": 2361.8,
    "stop": 0.25
   },
   "SYRMA": {
    "sh": 0.003314243027888446,
    "entry": 1506,
    "entryDate": "2026-11-16",
-   "high": 1610.9,
+   "high": 1616,
    "stop": 0.25
   },
   "APARINDS": {
@@ -119,14 +119,14 @@
    "sh": 0.001223345588235294,
    "entry": 4080,
    "entryDate": "2026-11-16",
-   "high": 4085,
+   "high": 4115,
    "stop": 0.25
   },
   "GLAND": {
    "sh": 0.0014895696550077592,
    "entry": 3350.8,
    "entryDate": "2026-11-16",
-   "high": 3468.8,
+   "high": 3506.8,
    "stop": 0.25
   },
   "AUROPHARMA": {
@@ -166,7 +166,55 @@
   "AUROPHARMA": 1846468664.4,
   "DIVISLAB": 7120371405.75
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-01",
+  "buys": [
+   {
+    "sym": "SAILIFE",
+    "value": 1131324704.3,
+    "stop": 0.25
+   },
+   {
+    "sym": "GRANULES",
+    "value": 1215554784.075,
+    "stop": 0.25
+   },
+   {
+    "sym": "TDPOWERSYS",
+    "value": 3358799719.45,
+    "stop": 0.25
+   },
+   {
+    "sym": "HINDALCO",
+    "value": 8512147205.6,
+    "stop": 0.25
+   },
+   {
+    "sym": "ADANIENSOL",
+    "value": 2331766963.95,
+    "stop": 0.25
+   },
+   {
+    "sym": "ADANIPOWER",
+    "value": 3186081623.6800003,
+    "stop": 0.25
+   },
+   {
+    "sym": "ADANIGREEN",
+    "value": 3214747557.5,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "SOLARINDS",
+   "HSCL",
+   "NAVINFLUOR",
+   "PIDILITIND",
+   "UPL",
+   "CPPLUS",
+   "GLAND"
+  ]
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -229,18 +277,24 @@
    "v": 100.4211,
    "vs": 100.3211,
    "x": 1
+  },
+  {
+   "d": "2026-12-01",
+   "v": 101.6972,
+   "vs": 101.5972,
+   "x": 1
   }
  ],
  "skipped": [],
  "slipCum": 0.10000000000000002,
  "cashDays": {
-  "credited": 10,
+  "credited": 11,
   "missing": 0
  },
  "started": "2026-11-16",
- "lastSignal": "2026-11-13",
- "lastStep": "2026-11-30",
- "lastNavDate": "2026-11-29",
+ "lastSignal": "2026-12-01",
+ "lastStep": "2026-12-01",
+ "lastNavDate": "2026-11-30",
  "costs": {
   "2026-11": 0.1825000000000001
  }

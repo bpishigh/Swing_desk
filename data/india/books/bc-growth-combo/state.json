@@ -1,139 +1,209 @@
 {
  "id": "bc-growth-combo",
  "startAfter": "2026-11-19",
- "cash": 100,
- "pos": {},
- "lastValue": {},
- "pending": {
-  "signalDate": "2026-11-30",
-  "buys": [
-   {
-    "sym": "FILATEX",
-    "value": 356393812.0404999,
-    "stop": 0.35
-   },
-   {
-    "sym": "SHALPAINTS",
-    "value": 253247657.3905,
-    "stop": 0.35
-   },
-   {
-    "sym": "BLUSPRING",
-    "value": 62122210.559500016,
-    "stop": 0.35
-   },
-   {
-    "sym": "INDORAMA",
-    "value": 22256567.399,
-    "stop": 0.35
-   },
-   {
-    "sym": "SUBEXLTD",
-    "value": 114103036.07249999,
-    "stop": 0.35
-   },
-   {
-    "sym": "HMAAGRO",
-    "value": 1208285733.464,
-    "stop": 0.35
-   },
-   {
-    "sym": "SBC",
-    "value": 867523424.3799999,
-    "stop": 0.35
-   },
-   {
-    "sym": "AHCL",
-    "value": 93891164.75749998,
-    "stop": 0.35
-   },
-   {
-    "sym": "NECCLTD",
-    "value": 30946663.851999998,
-    "stop": 0.35
-   },
-   {
-    "sym": "UNITEDPOLY",
-    "value": 28657795.610999994,
-    "stop": 0.35
-   },
-   {
-    "sym": "SYNCOMF",
-    "value": 392179157.28599995,
-    "stop": 0.35
-   },
-   {
-    "sym": "PCJEWELLER",
-    "value": 5121129401.714999,
-    "stop": 0.35
-   },
-   {
-    "sym": "SALSTEEL",
-    "value": 49354701.94200002,
-    "stop": 0.35
-   },
-   {
-    "sym": "ZIMLAB",
-    "value": 49440747.251,
-    "stop": 0.35
-   },
-   {
-    "sym": "ESAFSFB",
-    "value": 49611154.7355,
-    "stop": 0.35
-   },
-   {
-    "sym": "AVTNPL",
-    "value": 93379972.955,
-    "stop": 0.35
-   },
-   {
-    "sym": "STLNETWORK",
-    "value": 344956151.78000003,
-    "stop": 0.35
-   },
-   {
-    "sym": "PNB",
-    "value": 5581632135.865999,
-    "stop": 0.35
-   },
-   {
-    "sym": "SMCGLOBAL",
-    "value": 249072521.89300004,
-    "stop": 0.35
-   },
-   {
-    "sym": "THOMASCOOK",
-    "value": 1450678578.0184999,
-    "stop": 0.35
-   },
-   {
-    "sym": "TEXINFRA",
-    "value": 90267918.563,
-    "stop": 0.35
-   },
-   {
-    "sym": "AEROENTER",
-    "value": 86038374.48300001,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
+ "cash": 56.008625596621535,
+ "pos": {
+  "FILATEX": {
+   "sh": 0.017654867256637168,
+   "entry": 113,
+   "entryDate": "2026-12-01",
+   "high": 119.03,
+   "stop": 0.35
+  },
+  "SHALPAINTS": {
+   "sh": 0.017198275862068967,
+   "entry": 116,
+   "entryDate": "2026-12-01",
+   "high": 116,
+   "stop": 0.35
+  },
+  "BLUSPRING": {
+   "sh": 0.014228571428571429,
+   "entry": 140,
+   "entryDate": "2026-12-01",
+   "high": 143.6,
+   "stop": 0.35
+  },
+  "INDORAMA": {
+   "sh": 0.0249,
+   "entry": 80,
+   "entryDate": "2026-12-01",
+   "high": 83.66,
+   "stop": 0.35
+  },
+  "SUBEXLTD": {
+   "sh": 0.09861386138613862,
+   "entry": 20.2,
+   "entryDate": "2026-12-01",
+   "high": 20.83,
+   "stop": 0.35
+  },
+  "HMAAGRO": {
+   "sh": 0.04558219178082192,
+   "entry": 43.8,
+   "entryDate": "2026-12-01",
+   "high": 43.8,
+   "stop": 0.35
+  },
+  "SBC": {
+   "sh": 0.028459343794579175,
+   "entry": 70.1,
+   "entryDate": "2026-12-01",
+   "high": 71.86,
+   "stop": 0.35
+  },
+  "AHCL": {
+   "sh": 0.07942583732057416,
+   "entry": 25.08,
+   "entryDate": "2026-12-01",
+   "high": 26.19,
+   "stop": 0.35
+  },
+  "NECCLTD": {
+   "sh": 0.0731546088872567,
+   "entry": 27.23,
+   "entryDate": "2026-12-01",
+   "high": 27.48,
+   "stop": 0.35
+  },
+  "UNITEDPOLY": {
+   "sh": 0.03639685729947013,
+   "entry": 54.73,
+   "entryDate": "2026-12-01",
+   "high": 54.73,
+   "stop": 0.35
+  },
+  "SYNCOMF": {
+   "sh": 0.08090024330900243,
+   "entry": 24.66,
+   "entryDate": "2026-12-01",
+   "high": 27.63,
+   "stop": 0.35
+  },
+  "PCJEWELLER": {
+   "sh": 0.14020365168539325,
+   "entry": 14.24,
+   "entryDate": "2026-12-01",
+   "high": 14.24,
+   "stop": 0.35
+  },
+  "SALSTEEL": {
+   "sh": 0.02308494611194808,
+   "entry": 86.29,
+   "entryDate": "2026-12-01",
+   "high": 86.74,
+   "stop": 0.35
+  },
+  "ZIMLAB": {
+   "sh": 0.012851612903225807,
+   "entry": 155,
+   "entryDate": "2026-12-01",
+   "high": 155,
+   "stop": 0.35
+  },
+  "ESAFSFB": {
+   "sh": 0.04760994263862332,
+   "entry": 41.84,
+   "entryDate": "2026-12-01",
+   "high": 41.84,
+   "stop": 0.35
+  },
+  "AVTNPL": {
+   "sh": 0.02032445668809305,
+   "entry": 98.01,
+   "entryDate": "2026-12-01",
+   "high": 101.87,
+   "stop": 0.35
+  },
+  "STLNETWORK": {
+   "sh": 0.04771585745037073,
+   "entry": 41.81,
+   "entryDate": "2026-12-01",
+   "high": 42.54,
+   "stop": 0.35
+  },
+  "PNB": {
+   "sh": 0.013377780755829535,
+   "entry": 149.24,
+   "entryDate": "2026-12-01",
+   "high": 150.14,
+   "stop": 0.35
+  },
+  "SMCGLOBAL": {
+   "sh": 0.023899220155968806,
+   "entry": 83.35,
+   "entryDate": "2026-12-01",
+   "high": 83.5,
+   "stop": 0.35
+  },
+  "THOMASCOOK": {
+   "sh": 0.01596944488881779,
+   "entry": 125.02,
+   "entryDate": "2026-12-01",
+   "high": 130.96,
+   "stop": 0.35
+  },
+  "TEXINFRA": {
+   "sh": 0.015801999048072345,
+   "entry": 126.06,
+   "entryDate": "2026-12-01",
+   "high": 126.06,
+   "stop": 0.35
+  },
+  "AEROENTER": {
+   "sh": 0.015936,
+   "entry": 125,
+   "entryDate": "2026-12-01",
+   "high": 125,
+   "stop": 0.35
+  }
  },
+ "lastValue": {
+  "FILATEX": 356393812.0404999,
+  "SHALPAINTS": 253247657.3905,
+  "BLUSPRING": 62122210.559500016,
+  "INDORAMA": 22256567.399,
+  "SUBEXLTD": 114103036.07249999,
+  "HMAAGRO": 1208285733.464,
+  "SBC": 867523424.3799999,
+  "AHCL": 93891164.75749998,
+  "NECCLTD": 30946663.851999998,
+  "UNITEDPOLY": 28657795.610999994,
+  "SYNCOMF": 392179157.28599995,
+  "PCJEWELLER": 5121129401.714999,
+  "SALSTEEL": 49354701.94200002,
+  "ZIMLAB": 49440747.251,
+  "ESAFSFB": 49611154.7355,
+  "AVTNPL": 93379972.955,
+  "STLNETWORK": 344956151.78000003,
+  "PNB": 5581632135.865999,
+  "SMCGLOBAL": 249072521.89300004,
+  "THOMASCOOK": 1450678578.0184999,
+  "TEXINFRA": 90267918.563,
+  "AEROENTER": 86038374.48300001
+ },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
- "daily": [],
+ "daily": [
+  {
+   "d": "2026-12-01",
+   "v": 100.5585,
+   "vs": 100.5145,
+   "x": 0.443
+  }
+ ],
  "skipped": [],
- "slipCum": 0,
+ "slipCum": 0.044000000000000025,
  "cashDays": {
-  "credited": 0,
+  "credited": 1,
   "missing": 0
  },
- "started": null,
+ "started": "2026-12-01",
  "lastSignal": "2026-11-30",
- "lastStep": "2026-11-30",
+ "lastStep": "2026-12-01",
  "weight": 0.02,
- "lastNavDate": "2026-11-29",
+ "lastNavDate": "2026-11-30",
  "gcCounts": [
   {
    "date": "2026-11-30",
@@ -321,5 +391,8 @@
    "taken": true,
    "why": "bought next open"
   }
- ]
+ ],
+ "costs": {
+  "2026-12": 0.14300000000000007
+ }
 }

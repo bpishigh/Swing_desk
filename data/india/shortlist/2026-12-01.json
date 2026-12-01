@@ -1,0 +1,37 @@
+{
+ "signalDate": "2026-12-01",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "KOVAI",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 6844.05,
+   "limit": 6912.49,
+   "stop": 6325.5,
+   "atrPct": 3.42
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4320.5,
+   "limit": 4363.7,
+   "stop": 3980,
+   "atrPct": 5
+  },
+  {
+   "sym": "PTCIL",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 26337.57,
+   "limit": 26600.95,
+   "stop": 24251.86,
+   "atrPct": 3.18,
+   "tags": [
+    "inside base",
+    "over cap"
+   ]
+  }
+ ]
+}

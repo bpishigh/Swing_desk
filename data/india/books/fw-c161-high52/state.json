@@ -28,7 +28,7 @@
    "sh": 0.001872889305816135,
    "entry": 2665,
    "entryDate": "2026-11-12",
-   "high": 2834.9,
+   "high": 2915,
    "stop": 0.25
   },
   "KALYANKJIL": {
@@ -49,14 +49,14 @@
    "sh": 0.010271118427821793,
    "entry": 485.95,
    "entryDate": "2026-11-12",
-   "high": 515.8,
+   "high": 519.7,
    "stop": 0.25
   },
   "MARICO": {
    "sh": 0.005454918032786886,
    "entry": 915,
    "entryDate": "2026-11-12",
-   "high": 939.1,
+   "high": 942.7,
    "stop": 0.25
   },
   "MCX": {
@@ -70,7 +70,7 @@
    "sh": 0.0005126855323301319,
    "entry": 9735.5,
    "entryDate": "2026-11-12",
-   "high": 10456.5,
+   "high": 10609,
    "stop": 0.25
   },
   "PNB": {
@@ -84,7 +84,7 @@
    "sh": 0.005395945945945946,
    "entry": 925,
    "entryDate": "2026-11-12",
-   "high": 926,
+   "high": 942.5,
    "stop": 0.25
   },
   "TVSMOTOR": {
@@ -112,7 +112,7 @@
    "sh": 0.0018764097744360902,
    "entry": 2660,
    "entryDate": "2026-11-12",
-   "high": 2730,
+   "high": 2748.9,
    "stop": 0.25
   },
   "PVRINOX": {
@@ -166,7 +166,55 @@
   "MOTHERSON": 1627800653.6999998,
   "ETERNAL": 8535180003.375
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-01",
+  "buys": [
+   {
+    "sym": "ACUTAAS",
+    "value": 1705656336.8,
+    "stop": 0.25
+   },
+   {
+    "sym": "BOSCHLTD",
+    "value": 1464390757.5,
+    "stop": 0.25
+   },
+   {
+    "sym": "CUPID",
+    "value": 3099857318.75,
+    "stop": 0.25
+   },
+   {
+    "sym": "HAL",
+    "value": 4165624640,
+    "stop": 0.25
+   },
+   {
+    "sym": "INDHOTEL",
+    "value": 4056568524,
+    "stop": 0.25
+   },
+   {
+    "sym": "MAHABANK",
+    "value": 2040712059.1149998,
+    "stop": 0.25
+   },
+   {
+    "sym": "WOCKPHARMA",
+    "value": 1628741059.4,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "APOLLO",
+   "KARURVYSYA",
+   "MCX",
+   "PNB",
+   "TVSMOTOR",
+   "PVRINOX",
+   "MOTHERSON"
+  ]
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -239,18 +287,24 @@
    "v": 102.3017,
    "vs": 102.2017,
    "x": 1
+  },
+  {
+   "d": "2026-12-01",
+   "v": 102.6689,
+   "vs": 102.5689,
+   "x": 1
   }
  ],
  "skipped": [],
  "slipCum": 0.10000000000000002,
  "cashDays": {
-  "credited": 12,
+  "credited": 13,
   "missing": 0
  },
  "started": "2026-11-12",
- "lastSignal": "2026-11-11",
- "lastStep": "2026-11-30",
- "lastNavDate": "2026-11-29",
+ "lastSignal": "2026-12-01",
+ "lastStep": "2026-12-01",
+ "lastNavDate": "2026-11-30",
  "costs": {
   "2026-11": 0.1750000000000001
  }
