@@ -12,7 +12,7 @@ const keep = (r) => { const g = (k) => r[k] ?? r[k.toLowerCase()]; return { s: g
 let sample = null, bad = [];
 for (let y = Number(from.slice(0, 4)); y <= Number(to.slice(0, 4)); y++) {
   const p = `data/india/pit/${y}.json.gz`; const st = existsSync(p) ? JSON.parse(gunzipSync(readFileSync(p))) : { year: y, months: {}, rows: [] };
-  for (let m = 1; m <= 12; m++) { const key = `${y}-${String(m).padStart(2, '0')}`; if (key < from || key > to || (st.months[key] && !refresh)) continue;
+  for (let m = 1; m <= 12; m++) { const key = `${y}-${String(m).padStart(2, '0')}`; if (key < from || key > to || (st.months[key] && !refresh) || key >= '2026-05') continue;   // from May 2026 the old endpoint is empty; scripts/backfill-pit-v2.mjs loads the new format
     if (st.months[key]) st.rows = st.rows.filter((r) => { const m = /^(\d\d)-(\w{3})-(\d{4})/.exec(r.d ?? ''); const mm = m ? `${m[3]}-${String({ Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 }[m[2]]).padStart(2, '0')}` : ''; return mm !== key; });
     const a = new Date(Date.UTC(y, m - 1, 1)), b = new Date(Date.UTC(y, m, 0));
     const t = await get(`https://www.nseindia.com/api/corporates-pit?index=equities&from_date=${dmy(a)}&to_date=${dmy(b)}`); await sleep(700);

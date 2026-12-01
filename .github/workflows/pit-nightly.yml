@@ -1,7 +1,8 @@
 name: pit-nightly
-# Daily refresh of SEBI PIT insider disclosures (promoter / director / KMP rows) for the current and previous month, before the India stock books run (INS-1 reads data/india/pit).
+# Daily load of SEBI PIT insider disclosures in the new NSE format (from 3 May 2026; the old corporates-pit endpoint is empty), before the India stock books run (INS-1 reads data/india/pit).
 on:
-  # schedule paused 1 Dec 2026: the NSE PIT endpoint returns nothing after 7 May 2026 (data/probe-pit.json); restore '30 13 * * 1-5' if it comes back
+  schedule:
+    - cron: '30 13 * * 1-5'
   workflow_dispatch:
 concurrency: pit-nightly
 permissions:
@@ -9,15 +10,12 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Refresh current and previous month
-        run: |
-          to=$(date -u +%Y-%m); from=$(date -u -d "$(date -u +%Y-%m-01) -1 month" +%Y-%m)
-          node scripts/backfill-pit.mjs --from=$from --to=$to --refresh=1
+      - run: node scripts/backfill-pit-v2.mjs --from=2026-05-03
       - run: node scripts/check-no-personal-data.mjs
         if: always()
       - name: Commit files
