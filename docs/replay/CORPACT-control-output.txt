@@ -1,0 +1,41 @@
+CORPACT control: excess against the median liquid stock over the same dates (same events and windows as the registered run)
+
+buyback RUNIN
+  first: n 78 median excess vs index 2.1% | median stock vs index over the same windows 0.1% | median excess vs median stock 1.8% positive 62.8%
+  second: n 181 median excess vs index 2.4% | median stock vs index over the same windows -0.6% | median excess vs median stock 2.4% positive 72.4%
+
+buyback P60
+  first: n 78 median excess vs index -6.5% | median stock vs index over the same windows -2.4% | median excess vs median stock -4.4% positive 32.1%
+  second: n 179 median excess vs index -6.0% | median stock vs index over the same windows -0.9% | median excess vs median stock -4.9% positive 37.4%
+
+rights RUNIN
+  first: n 32 median excess vs index 3.0% | median stock vs index over the same windows 0.1% | median excess vs median stock 4.0% positive 71.9%
+  second: n 89 median excess vs index 4.9% | median stock vs index over the same windows -0.3% | median excess vs median stock 4.9% positive 70.8%
+
+rights P60
+  first: n 32 median excess vs index -2.2% | median stock vs index over the same windows -1.3% | median excess vs median stock -0.2% positive 46.9%
+  second: n 88 median excess vs index -3.1% | median stock vs index over the same windows -1.8% | median excess vs median stock -1.4% positive 44.3%
+
+bonus P60
+  first: n 123 median excess vs index -2.6% | median stock vs index over the same windows -1.8% | median excess vs median stock -1.2% positive 44.7%
+  second: n 225 median excess vs index -9.5% | median stock vs index over the same windows -1.9% | median excess vs median stock -9.1% positive 34.2%
+
+bonus P250
+  first: n 122 median excess vs index -7.4% | median stock vs index over the same windows -7.0% | median excess vs median stock 0.4% positive 50.0%
+  second: n 198 median excess vs index -16.3% | median stock vs index over the same windows -5.7% | median excess vs median stock -8.4% positive 43.4%
+
+split P60
+  first: n 76 median excess vs index -6.1% | median stock vs index over the same windows -1.9% | median excess vs median stock -5.2% positive 40.8%
+  second: n 196 median excess vs index -9.1% | median stock vs index over the same windows -2.4% | median excess vs median stock -7.1% positive 36.7%
+
+split P250
+  first: n 76 median excess vs index -18.9% | median stock vs index over the same windows -5.2% | median excess vs median stock -12.4% positive 39.5%
+  second: n 168 median excess vs index -19.5% | median stock vs index over the same windows -7.1% | median excess vs median stock -12.5% positive 35.1%
+
+demerger P60
+  first: n 38 median excess vs index -2.1% | median stock vs index over the same windows -0.9% | median excess vs median stock -1.2% positive 44.7%
+  second: n 58 median excess vs index -6.9% | median stock vs index over the same windows -2.2% | median excess vs median stock -6.5% positive 37.9%
+
+demerger P250
+  first: n 38 median excess vs index -4.7% | median stock vs index over the same windows -4.3% | median excess vs median stock 1.3% positive 52.6%
+  second: n 51 median excess vs index -8.3% | median stock vs index over the same windows -5.4% | median excess vs median stock -5.0% positive 47.1%

@@ -1,0 +1,30 @@
+name: upcoming-actions
+# Upcoming corporate actions (next 75 days) from NSE into data/india/upcoming-actions.json, every weekday evening. Feeds the buyback run-in paper book. Paper only.
+on:
+  schedule:
+    - cron: '20 12 * * 1-5'
+  workflow_dispatch:
+concurrency: upcoming-actions
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/fetch-upcoming-actions.mjs
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "swing-desk-bot"
+          git config user.email "noreply@github.com"
+          git add -A data/india/upcoming-actions.json
+          git commit -m "upcoming-actions: $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 3))
+          done
+          exit 1
