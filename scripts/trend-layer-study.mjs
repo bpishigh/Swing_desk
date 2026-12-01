@@ -4,26 +4,20 @@ import { gunzipSync } from 'node:zlib';
 
 // ---------- loaders: each returns { dates: [...], px: {name: {date: close}} } ----------
 function loadIndia() {
-  const px = { N50: {}, MID: {}, GOLD: {} };
-  for (const f of readdirSync('data/india/idx-hist').filter((x) => /^idx-\d{4}\.json$/.test(x))) {
-    const j = JSON.parse(readFileSync('data/india/idx-hist/' + f, 'utf8'));
-    for (const [k, series] of Object.entries(j)) {
-      const key = k.toLowerCase() === 'nifty 50' ? 'N50' : k.toLowerCase() === 'nifty midcap 100' ? 'MID' : null; if (!key) continue;
-      for (const [d, r] of Object.entries(series)) px[key][d] = r[3];
-    }
-  }
-  const gold = {};
+  // Amendment 2: NIFTYBEES (Nifty 50) and GOLDBEES, continuous from 2010 to the last stored session, re-denominations spliced out
+  const raw = { NB: {}, GOLD: {} }, SYM = { NB: 'NIFTYBEES', GOLD: 'GOLDBEES' };
   for (const dir of ['bhav-pre2020', 'bhav-hist']) for (const f of readdirSync('data/india/' + dir).filter((x) => /^\d{4}-\d\d-\d\d\.json\.gz$/.test(x))) {
-    const d = JSON.parse(gunzipSync(readFileSync(`data/india/${dir}/${f}`))); const r = d.rows.GOLDBEES; if (r) gold[d.date] = r[5];
+    const d = JSON.parse(gunzipSync(readFileSync(`data/india/${dir}/${f}`))); for (const k of Object.keys(SYM)) { const r = d.rows[SYM[k]]; if (r) raw[k][d.date] = r[5]; }
   }
   for (const dir of ['data/india/prices-hist', 'site/pm-data/prices']) for (const f of readdirSync(dir).filter((x) => /^\d{4}-\d\d\.json$/.test(x)).sort()) {
-    const d = JSON.parse(readFileSync(`${dir}/${f}`, 'utf8')); const a = d.px.GOLDBEES; if (a) d.dates.forEach((dt, i) => { if (a[i] != null) gold[dt] = a[i]; });
+    const d = JSON.parse(readFileSync(`${dir}/${f}`, 'utf8')); for (const k of Object.keys(SYM)) { const a = d.px[SYM[k]]; if (a) d.dates.forEach((dt, i) => { if (a[i] != null) raw[k][dt] = a[i]; }); }
   }
-  // unit re-denominations: a one-day ratio below 0.35 or above 2.8 is a unit change, not a price move; splice back-adjust and list them
-  const ds = Object.keys(gold).sort(); const events = []; let adj = 1; const out = {};
-  for (let i = ds.length - 1; i >= 0; i--) { out[ds[i]] = gold[ds[i]] * adj; if (i > 0) { const r = gold[ds[i]] / gold[ds[i - 1]]; if (r > 2.8 || r < 0.35) { events.push([ds[i], r]); adj *= r; } } }
-  px.GOLD = out;
-  return { px, dates: Object.keys(px.N50).sort(), events, cashAnnual: () => 0.06 };
+  const px = {}, events = [];
+  for (const k of Object.keys(raw)) {
+    const g = raw[k], ds = Object.keys(g).sort(); let adj = 1; px[k] = {};
+    for (let i = ds.length - 1; i >= 0; i--) { px[k][ds[i]] = g[ds[i]] * adj; if (i > 0) { const r = g[ds[i]] / g[ds[i - 1]]; if (r > 2.8 || r < 0.35) { events.push([k, ds[i], r]); adj *= r; } } }
+  }
+  return { px, dates: Object.keys(px.NB).sort(), events, cashAnnual: () => 0.06 };
 }
 function loadUS() {
   const px = {};
@@ -78,13 +72,13 @@ const out = [];
 const log = (s) => { console.log(s); out.push(s); };
 
 const markets = [
-  ['India', loadIndia(), ['N50', 'MID', 'GOLD'], ['N50', 'GOLD'], 0.003, '2019-01-01'],
+  ['India', loadIndia(), ['NB', 'GOLD'], null, 0.003, '2019-01-01'],
   ['US', loadUS(), ['SPY', 'EFA', 'IEF', 'GLD'], ['SPY', 'GLD'], 0.001, '2016-01-01'],
 ];
 const verdicts = {};
 for (const [name, M, set, set2, cost, split] of markets) {
   log(`\n===== ${name} | gold unit events: ${JSON.stringify(M.events)} =====`);
-  const rules = [['BASE 10m', set, 10], ['V1 12m', set, 12], ['V2 two assets 10m', set2, 10]];
+  const rules = [['BASE 10m', set, 10], ['V1 12m', set, 12], ...(set2 ? [['V2 two assets 10m', set2, 10]] : [])];
   for (const [label, assets, N] of rules) {
     const r = run(M, assets, N, cost), last = r.arms.hold.val.at(-1).d;
     log(`\n-- ${name} ${label} | assets ${assets.join('+')} | window ${r.start}..${last} | carried-forward quotes ${r.carried}`);
@@ -99,6 +93,7 @@ for (const [name, M, set, set2, cost, split] of markets) {
     const t2 = stats(r2.arms.trend.val, r.start, last), h2 = stats(r2.arms.hold.val, r.start, last);
     log(`double cost: trend CAGR ${P(t2.cagr)} vs hold ${P(h2.cagr)} | avg exposure trend ${P(r.arms.trend.avgExpo)} | turnover/yr trend ${(r.arms.trend.turn / ((Date.parse(last) - Date.parse(r.start)) / 365.25 / 86400000)).toFixed(2)}x hold ${(r.arms.hold.turn / ((Date.parse(last) - Date.parse(r.start)) / 365.25 / 86400000)).toFixed(2)}x`);
     log('by-year trend minus hold: ' + Object.keys(res['full|trend'].yr).map((y) => `${y} ${((res['full|trend'].yr[y] - res['full|hold'].yr[y]) * 100).toFixed(1)}`).join(', '));
+    log('by-year returns hold / trend: ' + Object.keys(res['full|trend'].yr).map((y) => `${y} ${(res['full|hold'].yr[y] * 100).toFixed(1)}/${(res['full|trend'].yr[y] * 100).toFixed(1)}`).join(', '));
     if (label === 'BASE 10m') {
       const F = (k) => res[`full|${k}`], c1 = Math.abs(F('trend').dd) <= (2 / 3) * Math.abs(F('hold').dd), c2 = F('trend').cagr >= F('hold').cagr - 0.02,
         c3 = ['first half', 'second half'].every((w) => res[`${w}|trend`].dd > res[`${w}|hold`].dd), c4 = F('trend').dd > F('static').dd;

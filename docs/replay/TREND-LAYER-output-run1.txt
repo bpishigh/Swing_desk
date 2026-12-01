@@ -1,0 +1,56 @@
+
+===== India | gold unit events: [["2019-12-19",0.00998630789379688]] =====
+
+-- India BASE 10m | assets N50+MID+GOLD | window 2013-02-01..2025-10-16 | carried-forward quotes 492
+full        hold CAGR 14.1% vol 11.9% maxDD -27.8% Calmar 0.51 worstYr -1.4% | trend CAGR 9.7% vol 8.7% maxDD -13.8% Calmar 0.70 worstYr -6.6% | static CAGR 11.7% maxDD -19.9%
+first half  hold CAGR 8.7% vol 10.8% maxDD -12.3% Calmar 0.70 worstYr -1.4% | trend CAGR 3.5% vol 7.6% maxDD -11.5% Calmar 0.30 worstYr -6.6% | static CAGR 8.0% maxDD -7.8%
+second half hold CAGR 18.9% vol 12.7% maxDD -27.8% Calmar 0.68 worstYr 7.4% | trend CAGR 15.3% vol 9.5% maxDD -10.9% Calmar 1.40 worstYr -1.1% | static CAGR 15.0% maxDD -19.9%
+double cost: trend CAGR 8.9% vs hold 13.9% | avg exposure trend 70.5% | turnover/yr trend 2.31x hold 0.40x
+by-year trend minus hold: 2013 -2.7, 2014 3.9, 2015 -3.0, 2016 -5.4, 2017 -1.4, 2018 -20.1, 2019 -8.2, 2020 3.8, 2021 -1.0, 2022 -8.5, 2023 -6.0, 2024 -0.0, 2025 -3.2
+by-year returns hold / trend: 2013 -0.5/-3.2, 2014 24.3/28.2, 2015 -1.4/-4.4, 2016 7.5/2.1, 2017 9.8/8.5, 2018 13.5/-6.6, 2019 10.5/2.3, 2020 24.0/27.8, 2021 20.3/19.3, 2022 7.4/-1.1, 2023 26.9/21.0, 2024 17.6/17.6, 2025 23.3/20.0
+BAR India: (1) DD <= 2/3 of hold true | (2) CAGR within 2 pts false | (3) lower DD in both halves true | (4) DD below same-exposure static true => FAIL
+
+-- India V1 12m | assets N50+MID+GOLD | window 2013-02-01..2025-10-16 | carried-forward quotes 492
+full        hold CAGR 14.1% vol 11.9% maxDD -27.8% Calmar 0.51 worstYr -1.4% | trend CAGR 10.3% vol 8.9% maxDD -11.0% Calmar 0.94 worstYr -6.2% | static CAGR 12.0% maxDD -21.0%
+first half  hold CAGR 8.7% vol 10.8% maxDD -12.3% Calmar 0.70 worstYr -1.4% | trend CAGR 3.7% vol 7.8% maxDD -10.1% Calmar 0.36 worstYr -6.2% | static CAGR 8.1% maxDD -8.3%
+second half hold CAGR 18.9% vol 12.7% maxDD -27.8% Calmar 0.68 worstYr 7.4% | trend CAGR 16.4% vol 9.7% maxDD -9.5% Calmar 1.72 worstYr 2.0% | static CAGR 15.4% maxDD -21.0%
+double cost: trend CAGR 9.7% vs hold 13.9% | avg exposure trend 73.9% | turnover/yr trend 1.96x hold 0.40x
+by-year trend minus hold: 2013 -5.7, 2014 -0.8, 2015 -0.7, 2016 -5.4, 2017 0.6, 2018 -16.8, 2019 -6.4, 2020 0.4, 2021 2.4, 2022 -5.4, 2023 -3.5, 2024 -0.0, 2025 -3.9
+by-year returns hold / trend: 2013 -0.5/-6.2, 2014 24.3/23.5, 2015 -1.4/-2.1, 2016 7.5/2.1, 2017 9.8/10.5, 2018 13.5/-3.3, 2019 10.5/4.1, 2020 24.0/24.4, 2021 20.3/22.6, 2022 7.4/2.0, 2023 26.9/23.5, 2024 17.6/17.6, 2025 23.3/19.4
+
+-- India V2 two assets 10m | assets N50+GOLD | window 2013-02-01..2025-10-16 | carried-forward quotes 0
+full        hold CAGR 12.1% vol 10.1% maxDD -22.6% Calmar 0.54 worstYr -5.3% | trend CAGR 8.9% vol 8.0% maxDD -13.1% Calmar 0.68 worstYr -8.8% | static CAGR 10.5% maxDD -16.9%
+first half  hold CAGR 5.5% vol 8.6% maxDD -12.0% Calmar 0.46 worstYr -5.3% | trend CAGR 2.1% vol 6.8% maxDD -13.1% Calmar 0.16 worstYr -8.8% | static CAGR 5.9% maxDD -8.0%
+second half hold CAGR 18.1% vol 11.1% maxDD -22.6% Calmar 0.80 worstYr 8.8% | trend CAGR 15.2% vol 8.8% maxDD -7.8% Calmar 1.96 worstYr 2.7% | static CAGR 14.5% maxDD -16.9%
+double cost: trend CAGR 8.2% vs hold 12.0% | avg exposure trend 72.3% | turnover/yr trend 2.33x hold 0.39x
+by-year trend minus hold: 2013 -4.2, 2014 5.4, 2015 -3.5, 2016 -3.0, 2017 -4.1, 2018 -9.9, 2019 -6.3, 2020 1.1, 2021 -1.2, 2022 -6.3, 2023 -5.6, 2024 0.0, 2025 -0.9
+by-year returns hold / trend: 2013 0.5/-3.7, 2014 10.2/15.6, 2015 -5.3/-8.8, 2016 8.3/5.2, 2017 15.0/10.9, 2018 5.3/-4.6, 2019 18.2/12.0, 2020 23.3/24.3, 2021 8.8/7.6, 2022 9.0/2.7, 2023 17.7/12.1, 2024 14.4/14.4, 2025 33.9/33.0
+
+===== US | gold unit events: [] =====
+
+-- US BASE 10m | assets SPY+EFA+IEF+GLD | window 2005-11-01..2026-11-30 | carried-forward quotes 0
+full        hold CAGR 8.1% vol 11.1% maxDD -30.2% Calmar 0.27 worstYr -15.7% | trend CAGR 6.3% vol 7.7% maxDD -11.1% Calmar 0.57 worstYr -7.6% | static CAGR 6.5% maxDD -23.1%
+first half  hold CAGR 7.1% vol 12.1% maxDD -30.2% Calmar 0.23 worstYr -15.7% | trend CAGR 6.3% vol 8.1% maxDD -11.1% Calmar 0.57 worstYr -6.3% | static CAGR 5.5% maxDD -23.1%
+second half hold CAGR 9.2% vol 10.1% maxDD -19.7% Calmar 0.47 worstYr -11.8% | trend CAGR 6.4% vol 7.2% maxDD -10.4% Calmar 0.61 worstYr -7.6% | static CAGR 7.5% maxDD -14.2%
+double cost: trend CAGR 6.1% vs hold 8.1% | avg exposure trend 71.2% | turnover/yr trend 1.91x hold 0.35x
+by-year trend minus hold: 2005 -0.4, 2006 -1.6, 2007 -0.5, 2008 19.8, 2009 -6.0, 2010 -11.2, 2011 -1.4, 2012 -10.4, 2013 9.0, 2014 -3.5, 2015 -4.6, 2016 -6.5, 2017 -4.5, 2018 3.3, 2019 -10.3, 2020 -2.8, 2021 -4.2, 2022 4.2, 2023 -10.9, 2024 0.6, 2025 -3.6, 2026 1.3
+by-year returns hold / trend: 2005 6.4/6.0, 2006 16.7/15.1, 2007 13.9/13.4, 2008 -15.7/4.1, 2009 18.7/12.6, 2010 16.1/4.9, 2011 4.3/2.9, 2012 11.7/1.3, 2013 2.7/11.7, 2014 3.6/0.1, 2015 -1.8/-6.3, 2016 6.0/-0.5, 2017 15.3/10.9, 2018 -4.5/-1.2, 2019 19.9/9.7, 2020 16.6/13.8, 2021 7.8/3.6, 2022 -11.8/-7.6, 2023 15.2/4.3, 2024 13.3/13.9, 2025 29.0/25.4, 2026 -0.6/0.7
+BAR US: (1) DD <= 2/3 of hold true | (2) CAGR within 2 pts true | (3) lower DD in both halves true | (4) DD below same-exposure static true => PASS
+
+-- US V1 12m | assets SPY+EFA+IEF+GLD | window 2005-11-01..2026-11-30 | carried-forward quotes 0
+full        hold CAGR 8.1% vol 11.1% maxDD -30.2% Calmar 0.27 worstYr -15.7% | trend CAGR 6.6% vol 7.6% maxDD -11.1% Calmar 0.60 worstYr -7.0% | static CAGR 6.5% maxDD -22.9%
+first half  hold CAGR 7.1% vol 12.1% maxDD -30.2% Calmar 0.23 worstYr -15.7% | trend CAGR 6.7% vol 8.0% maxDD -11.1% Calmar 0.61 worstYr -7.0% | static CAGR 5.5% maxDD -22.9%
+second half hold CAGR 9.2% vol 10.1% maxDD -19.7% Calmar 0.47 worstYr -11.8% | trend CAGR 6.5% vol 7.2% maxDD -9.0% Calmar 0.72 worstYr -3.1% | static CAGR 7.5% maxDD -14.3%
+double cost: trend CAGR 6.4% vs hold 8.1% | avg exposure trend 72.2% | turnover/yr trend 1.73x hold 0.35x
+by-year trend minus hold: 2005 -0.4, 2006 0.5, 2007 0.0, 2008 18.2, 2009 -7.3, 2010 -11.2, 2011 -0.5, 2012 -7.7, 2013 9.3, 2014 -2.0, 2015 -5.2, 2016 -6.3, 2017 -4.3, 2018 2.1, 2019 -10.5, 2020 -5.6, 2021 -4.9, 2022 8.7, 2023 -10.5, 2024 -0.4, 2025 -2.9, 2026 2.4
+by-year returns hold / trend: 2005 6.4/6.0, 2006 16.7/17.2, 2007 13.9/13.9, 2008 -15.7/2.5, 2009 18.7/11.4, 2010 16.1/4.9, 2011 4.3/3.9, 2012 11.7/3.9, 2013 2.7/12.1, 2014 3.6/1.5, 2015 -1.8/-7.0, 2016 6.0/-0.3, 2017 15.3/11.0, 2018 -4.5/-2.4, 2019 19.9/9.4, 2020 16.6/11.0, 2021 7.8/2.9, 2022 -11.8/-3.1, 2023 15.2/4.7, 2024 13.3/12.9, 2025 29.0/26.1, 2026 -0.6/1.8
+
+-- US V2 two assets 10m | assets SPY+GLD | window 2005-11-01..2026-11-30 | carried-forward quotes 0
+full        hold CAGR 11.1% vol 13.7% maxDD -33.1% Calmar 0.34 worstYr -16.8% | trend CAGR 8.4% vol 10.3% maxDD -16.7% Calmar 0.50 worstYr -12.6% | static CAGR 8.9% maxDD -26.2%
+first half  hold CAGR 8.7% vol 14.8% maxDD -33.1% Calmar 0.26 worstYr -16.8% | trend CAGR 8.6% vol 10.7% maxDD -14.3% Calmar 0.60 worstYr -6.8% | static CAGR 6.9% maxDD -26.2%
+second half hold CAGR 13.5% vol 12.7% maxDD -20.4% Calmar 0.66 worstYr -9.3% | trend CAGR 8.3% vol 9.9% maxDD -16.7% Calmar 0.49 worstYr -12.6% | static CAGR 10.8% maxDD -16.0%
+double cost: trend CAGR 8.2% vs hold 11.1% | avg exposure trend 74.5% | turnover/yr trend 1.82x hold 0.36x
+by-year trend minus hold: 2005 0.0, 2006 -4.3, 2007 -0.0, 2008 15.6, 2009 -3.3, 2010 -9.4, 2011 -2.5, 2012 -8.2, 2013 16.7, 2014 -6.5, 2015 -2.5, 2016 -11.0, 2017 -7.1, 2018 -0.2, 2019 -11.5, 2020 -3.4, 2021 -5.9, 2022 -3.4, 2023 -13.5, 2024 -0.0, 2025 -3.4, 2026 1.2
+by-year returns hold / trend: 2005 8.3/8.3, 2006 19.5/15.2, 2007 17.4/17.4, 2008 -16.8/-1.2, 2009 26.9/23.6, 2010 22.6/13.2, 2011 6.8/4.2, 2012 11.5/3.3, 2013 -1.7/15.0, 2014 5.7/-0.8, 2015 -4.2/-6.8, 2016 10.7/-0.3, 2017 17.3/10.2, 2018 -2.7/-2.9, 2019 24.8/13.3, 2020 22.9/19.5, 2021 11.6/5.6, 2022 -9.3/-12.6, 2023 19.6/6.0, 2024 26.2/26.2, 2025 39.3/35.9, 2026 -3.9/-2.7
+
+VERDICT: US only (unconfirmed)
