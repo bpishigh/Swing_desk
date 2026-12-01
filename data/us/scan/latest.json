@@ -3,14 +3,14 @@
  "asOf": "2026-11-30",
  "light": "red",
  "funnel": {
-  "tickers": 2356,
-  "passFloors": 2201,
+  "tickers": 2361,
+  "passFloors": 2206,
   "universe": 1500,
   "universeFloorDollarVolumeM": 42.5,
   "withRs": 1472,
   "rsGate": 299,
   "template": 145,
-  "qualified": 7,
+  "qualified": 4,
   "baseQuality": 0,
   "withSetup": 0
  },
@@ -373,85 +373,6 @@
  "ready": [],
  "watch": [
   {
-   "sym": "KSS",
-   "type": "CS",
-   "group": "General merchandise retail",
-   "path": "main",
-   "rsPct": 93.68,
-   "close": 27.73,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)",
-    "extended: more than 25% above the 50-day"
-   ],
-   "clears50M": true,
-   "composite": 60.26,
-   "tightness": 1.38,
-   "distPivot": 3.65,
-   "setup": null,
-   "gb": {
-    "pct": 72.7,
-    "n": 11
-   },
-   "diag": {
-    "rs121": 1.66,
-    "rs6m2w": 103.91,
-    "atr14": 1.51,
-    "sma50": 22.17,
-    "sma200": 17.61,
-    "high52": 28.78,
-    "low52": 11.38,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 93.7th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 3.6% below its 52-week high (limit 25%) and 143.7% above its 52-week low (needs 30%).",
-    "Group: General merchandise retail ranks 9 of 59 (median strength 70.6); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 72.7% of the 11 stocks in General merchandise retail are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: extended, 25.1% above its 50-day (limit 25%). Wait for a pullback."
-   ]
-  },
-  {
-   "sym": "TGT",
-   "type": "CS",
-   "group": "General merchandise retail",
-   "path": "main",
-   "rsPct": 91.16,
-   "close": 170.99,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 59.95,
-   "tightness": 1.22,
-   "distPivot": 3.25,
-   "setup": null,
-   "gb": {
-    "pct": 72.7,
-    "n": 11
-   },
-   "diag": {
-    "rs121": 69.06,
-    "rs6m2w": 32.84,
-    "atr14": 5.49,
-    "sma50": 158.3,
-    "sma200": 139.5,
-    "high52": 176.73,
-    "low52": 89.36,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 91.2th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 3.2% below its 52-week high (limit 25%) and 91.3% above its 52-week low (needs 30%).",
-    "Group: General merchandise retail ranks 9 of 59 (median strength 70.6); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 72.7% of the 11 stocks in General merchandise retail are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.2, needs under 0.7); price is 3.2% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
-   ]
-  },
-  {
    "sym": "PANW",
    "type": "CS",
    "group": "Computer hardware",
@@ -600,45 +521,6 @@
     "Sector breadth: 12.5% of the 16 stocks in Petroleum refining are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
     "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
    ]
-  },
-  {
-   "sym": "DLTR",
-   "type": "CS",
-   "group": "General merchandise retail",
-   "path": "main",
-   "rsPct": 81.37,
-   "close": 147.31,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 48.82,
-   "tightness": 1.24,
-   "distPivot": 6.17,
-   "setup": null,
-   "gb": {
-    "pct": 72.7,
-    "n": 11
-   },
-   "diag": {
-    "rs121": 20.3,
-    "rs6m2w": 54.14,
-    "atr14": 5.7,
-    "sma50": 128.53,
-    "sma200": 118.33,
-    "high52": 156.99,
-    "low52": 85.88,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 81.4th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 6.2% below its 52-week high (limit 25%) and 71.5% above its 52-week low (needs 30%).",
-    "Group: General merchandise retail ranks 9 of 59 (median strength 70.6); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 72.7% of the 11 stocks in General merchandise retail are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.2, needs under 0.7); price is 6.2% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
-   ]
   }
  ],
  "noGroup": {
@@ -647,7 +529,7 @@
  "thinGroup": {
   "qualified": 4
  },
- "qualifiedTotal": 7,
+ "qualifiedTotal": 4,
  "notes": [
   "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
