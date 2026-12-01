@@ -1,0 +1,25 @@
+DILUTION INDIA | liquid stock-months 73944; with capital growth 57142; skipped (split/bonus) 3587; no data 13215; base 3x 27.8%; base top-quintile 20%
+
+D1 issuer g>=5%
+  first: n 1743 median excess 2.0% mean 14.8% ex-top5% 4.8% top-quintile 23.1% 3x 34.8%
+  second: n 3832 median excess -0.1% mean 14.3% ex-top5% 3.6% top-quintile 23.4% 3x 34.9%
+  by year (median excess, n>=20): 2019 -0.3%, 2020 1.6%, 2021 3.5%, 2022 4.3%, 2023 7.6%, 2024 -2.5%, 2025 -1.4%
+
+D2 heavy issuer g>=15%
+  first: n 797 median excess 1.5% mean 17.6% ex-top5% 5.4% top-quintile 24.0% 3x 37.9%
+  second: n 1779 median excess -4.2% mean 11.8% ex-top5% -0.1% top-quintile 20.1% 3x 34.0%
+  by year (median excess, n>=20): 2019 -3.5%, 2020 -4.6%, 2021 8.8%, 2022 6.9%, 2023 1.5%, 2024 -6.6%, 2025 -6.5%
+
+B1 net shrinker g<=-2%
+  first: n 892 median excess 0.8% mean 18.0% ex-top5% 7.4% top-quintile 20.7% 3x 32.4%
+  second: n 807 median excess 6.4% mean 15.9% ex-top5% 8.1% top-quintile 22.9% 3x 28.2%
+  by year (median excess, n>=20): 2019 -1.6%, 2020 20.8%, 2021 -0.4%, 2022 -0.4%, 2023 12.9%, 2024 8.1%, 2025 -4.9%
+
+N neutral
+  first: n 17762 median excess 1.7% mean 15.9% ex-top5% 5.4% top-quintile 21.0% 3x 31.5%
+  second: n 32106 median excess -0.7% mean 10.6% ex-top5% 2.2% top-quintile 19.9% 3x 23.9%
+  by year (median excess, n>=20): 2019 3.2%, 2020 3.0%, 2021 1.0%, 2022 0.8%, 2023 0.8%, 2024 -0.9%, 2025 -1.8%
+
+BAR (n>=300 per half, median excess <= -3 pts, top-quintile <= 16%, neutral median >= 3 pts above the group, both halves):
+  D1: FAIL
+  D2: FAIL

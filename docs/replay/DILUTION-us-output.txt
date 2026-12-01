@@ -1,0 +1,25 @@
+DILUTION US | liquid stock-months 184655; with capital growth 58474; skipped (split/bonus) 1546; no data 124635; base 3x 10.3%; base top-quintile 20%
+
+D1 issuer g>=5%
+  first: n 2577 median excess -1.1% mean 12.4% ex-top5% 1.1% top-quintile 25.8% 3x 13.5%
+  second: n 3122 median excess 5.5% mean 30.9% ex-top5% 12.7% top-quintile 32.0% 3x 25.7%
+  by year (median excess, n>=20): 2017 2.9%, 2018 4.9%, 2019 7.9%, 2020 -8.8%, 2021 -11.2%, 2022 -1.3%, 2023 9.4%, 2024 25.7%, 2025 11.9%
+
+D2 heavy issuer g>=15%
+  first: n 1085 median excess 0.4% mean 12.1% ex-top5% 0.4% top-quintile 26.1% 3x 11.6%
+  second: n 1281 median excess 6.8% mean 36.3% ex-top5% 15.1% top-quintile 33.6% 3x 26.7%
+  by year (median excess, n>=20): 2017 5.8%, 2018 7.7%, 2019 7.4%, 2020 -8.3%, 2021 -12.5%, 2022 -0.6%, 2023 11.6%, 2024 28.7%, 2025 13.9%
+
+B1 net shrinker g<=-2%
+  first: n 6858 median excess 5.0% mean 8.6% ex-top5% 3.9% top-quintile 20.2% 3x 7.8%
+  second: n 8003 median excess 5.5% mean 10.7% ex-top5% 4.5% top-quintile 21.7% 3x 12.7%
+  by year (median excess, n>=20): 2017 5.0%, 2018 2.4%, 2019 4.0%, 2020 7.4%, 2021 9.0%, 2022 5.2%, 2023 4.9%, 2024 6.4%, 2025 4.6%
+
+N neutral
+  first: n 16586 median excess 5.3% mean 9.4% ex-top5% 3.4% top-quintile 23.0% 3x 9.8%
+  second: n 21328 median excess 1.0% mean 11.3% ex-top5% 1.0% top-quintile 19.8% 3x 11.7%
+  by year (median excess, n>=20): 2017 4.5%, 2018 6.9%, 2019 11.2%, 2020 -1.4%, 2021 2.8%, 2022 1.9%, 2023 2.4%, 2024 1.9%, 2025 -4.3%
+
+BAR (n>=300 per half, median excess <= -3 pts, top-quintile <= 16%, neutral median >= 3 pts above the group, both halves):
+  D1: FAIL
+  D2: FAIL
