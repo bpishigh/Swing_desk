@@ -1,6 +1,10 @@
 name: backfill-us-bench
 # C-119 support: SPY, QQQ and the nine original SPDR sector ETFs, daily bars (about 10 years) from Nasdaq's public quote API into data/us/hist-bench. Manual.
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      extra: { description: 'comma list of extra ETF symbols (blank = the default list)', required: false, default: '' }
+      from: { description: 'start date', required: false, default: '2016-10-01' }
 concurrency: backfill-us-bench
 permissions:
   contents: write
@@ -13,7 +17,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci
-      - run: node scripts/backfill-us-bench.mjs
+      - run: node scripts/backfill-us-bench.mjs --from=${{ inputs.from }} --extra=${{ inputs.extra }}
+      - name: FRED 3-month Treasury yield history (cash rate)
+        if: inputs.extra != ''
+        run: |
+          curl -sS -A 'swing-desk research (noreply@github.com)' 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2004-01-01' -o /tmp/dgs.csv
+          node -e "const t=require('fs').readFileSync('/tmp/dgs.csv','utf8').trim().split('\\n').slice(1);const o={};for(const l of t){const [d,v]=l.split(',');if(v&&v!=='.')o[d]=+v}require('fs').writeFileSync('data/us/hist-bench/_DGS3MO.json',JSON.stringify({source:'FRED DGS3MO',series:o}));console.log(Object.keys(o).length)"
       - name: Commit
         if: always()
         run: |
