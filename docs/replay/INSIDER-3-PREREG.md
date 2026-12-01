@@ -1,0 +1,6 @@
+# INSIDER-3: inside the new-high strategies, do trades with recent promoter buying do better? — registered 1 Dec 2026, before the run
+Follows INSIDER-2: promoter buying near a high adds little over any near-high stock on average (+5.0 / +1.3 points). The remaining question is whether it works as a tiebreaker among the new-high rules the live books trade. Paper only; not financial advice.
+## Trades
+M1, M3, M4 trades exactly as in STRATEGY-WINNERS / GROUPS-1 (signal on the close, fill next open, 35% trail, 780-session cap, 1.3% cost, 126-session re-entry gap), signals 2016-06 to 2023-11 (the PIT data starts in 2016). Tag each trade: with promoter buying (promoter / promoter-group net open-market purchase >= Rs 25 lakh disclosed in the 90 days before the signal date) or without. Outcome: net trade return minus Nifty 500 over the same dates.
+## Bar (each of M1, M3, M4; halves 2016-06..2019-12 and 2020-01..2023-11)
+with-buying trades n >= 100 per half; mean excess of with-buying minus without >= +5 points in both halves; ex-best-2 mean excess of with-buying > 0 in both halves; median return of with-buying >= without in both halves. A pass leads to a registered tiebreak (rank by promoter buying first when the 50 slots are short) in a forward paper book comparison, not a replacement of the live books. Pooled across M1, M3, M4 also reported.
