@@ -97,14 +97,16 @@ async function fetchActions() {
   if (OFFLINE) return [];
   let cookie = '';
   for (const u of ['https://www.nseindia.com/', 'https://www.nseindia.com/companies-listing/corporate-filings-actions']) {
-    const r = await fetch(u, { headers: { ...H, cookie }, redirect: 'follow' });
-    const c = (r.headers.getSetCookie?.() || []).map((x) => x.split(';')[0]);
-    if (c.length) cookie = [cookie, ...c].filter(Boolean).join('; ');
+    try { // the handshake pages can time out from the runner; the API call has answered without a cookie (2 Dec probe), so a failed handshake is not fatal
+      const r = await fetch(u, { headers: { ...H, cookie }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      const c = (r.headers.getSetCookie?.() || []).map((x) => x.split(';')[0]);
+      if (c.length) cookie = [cookie, ...c].filter(Boolean).join('; ');
+    } catch { /* continue without a cookie */ }
   }
   const from = new Date(Date.parse(D) - 370 * 864e5).toISOString().slice(0, 10).split('-').reverse().join('-');
   const to = D.split('-').reverse().join('-');
   for (let a = 0; a < 3; a++) {
-    const r = await fetch(`https://www.nseindia.com/api/corporates-corporateActions?index=equities&from_date=${from}&to_date=${to}`, { headers: { ...H, cookie, referer: 'https://www.nseindia.com/companies-listing/corporate-filings-actions' } });
+    let r; try { r = await fetch(`https://www.nseindia.com/api/corporates-corporateActions?index=equities&from_date=${from}&to_date=${to}`, { headers: a === 0 ? { 'user-agent': H['user-agent'], accept: 'application/json', 'accept-language': 'en-US,en;q=0.9' } : { ...H, cookie, referer: 'https://www.nseindia.com/companies-listing/corporate-filings-actions' }, signal: AbortSignal.timeout(25000) }); } catch (e) { lastStatus = `error ${e.cause?.code || e.name}`; await sleep(2000 * (a + 1)); continue; }
     lastStatus = `${r.status}`;
     if (r.ok) { const txt = await r.text(); let j = null; try { j = JSON.parse(txt); } catch { lastStatus = `not JSON: ${txt.slice(0, 80)}`; } const arr = Array.isArray(j) ? j : (j?.data || []); if (arr.length) return arr; if (j) lastStatus = `empty list from ${from} to ${to}: ${txt.slice(0, 80)}`; }
     await sleep(2000 * (a + 1));
@@ -149,9 +151,11 @@ async function refreshCirculars() {
   const base = 'https://www.nseindia.com';
   let cookie = '';
   for (const u of [base + '/', base + '/resources/exchange-communication-circulars']) {
-    const r = await fetch(u, { headers: { ...H, cookie }, redirect: 'follow' });
-    const c = (r.headers.getSetCookie?.() || []).map((x) => x.split(';')[0]);
-    if (c.length) cookie = [cookie, ...c].filter(Boolean).join('; ');
+    try { // the handshake pages can time out from the runner; the API call has answered without a cookie (2 Dec probe), so a failed handshake is not fatal
+      const r = await fetch(u, { headers: { ...H, cookie }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      const c = (r.headers.getSetCookie?.() || []).map((x) => x.split(';')[0]);
+      if (c.length) cookie = [cookie, ...c].filter(Boolean).join('; ');
+    } catch { /* continue without a cookie */ }
   }
   const HA = { ...H, cookie, referer: base + '/resources/exchange-communication-circulars', accept: 'application/json, text/plain, */*' };
   const universe = new Set(days.flatMap((d) => Object.keys(d.rows)));
