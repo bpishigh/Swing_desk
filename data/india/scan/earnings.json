@@ -1,7 +1,12 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "source": "NSE event calendar",
  "dates": {
+  "GLAND": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "KPL": {
    "date": null,
    "sessions": null,
@@ -12,22 +17,7 @@
    "sessions": null,
    "inWindow": null
   },
-  "ICIL": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "KRISHNADEF": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "RAYMOND": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "RUBICON": {
+  "MACPOWER": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -37,22 +27,37 @@
    "sessions": null,
    "inWindow": null
   },
-  "GLAND": {
+  "RUBICON": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "LAURUSLABS": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
   "SBC": {
    "date": "2029-05-29",
-   "sessions": 649,
+   "sessions": 648,
    "inWindow": false
   },
-  "PGIL": {
+  "RAYMOND": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "PTCIL": {
+  "NITINSPIN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "WELSPUNLIV": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "KRISHNADEF": {
    "date": null,
    "sessions": null,
    "inWindow": null

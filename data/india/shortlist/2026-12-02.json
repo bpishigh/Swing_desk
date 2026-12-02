@@ -1,0 +1,54 @@
+{
+ "signalDate": "2026-12-02",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "GLAND",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 3540.97,
+   "limit": 3576.38,
+   "stop": 3321.74,
+   "atrPct": 2.55,
+   "tags": [
+    "inside base"
+   ]
+  },
+  {
+   "sym": "GLAND",
+   "setup": "2",
+   "stream": "official",
+   "trigger": 3540.97,
+   "limit": 3576.38,
+   "stop": 3300.6,
+   "atrPct": 2.55
+  },
+  {
+   "sym": "GLAND",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 3540.97,
+   "limit": 3576.38,
+   "stop": 3300.6,
+   "atrPct": 2.55
+  },
+  {
+   "sym": "KOVAI",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 6844.05,
+   "limit": 6912.49,
+   "stop": 6390,
+   "atrPct": 3.54
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4320.5,
+   "limit": 4363.7,
+   "stop": 3981,
+   "atrPct": 4.84
+  }
+ ]
+}

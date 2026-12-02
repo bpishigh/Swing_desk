@@ -1,0 +1,77 @@
+{
+ "id": "bc-ins-high",
+ "startAfter": "2026-12-01",
+ "cash": 100,
+ "pos": {},
+ "lastValue": {},
+ "pending": {
+  "signalDate": "2026-12-02",
+  "buys": [
+   {
+    "sym": "ARIS",
+    "value": 536116088.9269999,
+    "stop": 0.35
+   },
+   {
+    "sym": "DBOL",
+    "value": 52918372.149500005,
+    "stop": 0.35
+   },
+   {
+    "sym": "RKFORGE",
+    "value": 786984308.4799999,
+    "stop": 0.35
+   },
+   {
+    "sym": "SANGAMIND",
+    "value": 91876104.8475,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
+ "stopQueue": [],
+ "closed": [],
+ "daily": [],
+ "skipped": [],
+ "slipCum": 0,
+ "cashDays": {
+  "credited": 0,
+  "missing": 0
+ },
+ "started": null,
+ "lastSignal": "2026-12-02",
+ "lastStep": "2026-12-02",
+ "weight": 0.02,
+ "lastNavDate": "2026-11-30",
+ "signalLog": [
+  {
+   "date": "2026-12-02",
+   "sym": "ARIS",
+   "ret126": 0.805,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "DBOL",
+   "ret126": 0.513,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "RKFORGE",
+   "ret126": 0.398,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "SANGAMIND",
+   "ret126": 0.37,
+   "taken": true,
+   "why": "bought next open"
+  }
+ ]
+}

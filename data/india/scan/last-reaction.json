@@ -1,25 +1,30 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "rows": {
-  "RUBICON": {
-   "date": "2026-11-05",
-   "move": -0.0335,
-   "excess": -0.0433
+  "GLAND": {
+   "date": "2026-11-06",
+   "move": 0.05,
+   "excess": 0.0456
   },
   "DIVISLAB": {
    "date": "2026-11-07",
    "move": 0.1014,
    "excess": 0.0817
   },
-  "GLAND": {
-   "date": "2026-11-06",
-   "move": 0.05,
-   "excess": 0.0456
+  "RUBICON": {
+   "date": "2026-11-05",
+   "move": -0.0335,
+   "excess": -0.0433
   },
-  "PTCIL": {
-   "date": "2026-11-14",
-   "move": -0.017,
-   "excess": -0.0118
+  "LAURUSLABS": {
+   "date": "2026-10-29",
+   "move": 0.1025,
+   "excess": 0.1101
+  },
+  "WELSPUNLIV": {
+   "date": "2026-10-30",
+   "move": 0.1422,
+   "excess": 0.14
   },
   "PVRINOX": {
    "date": "2026-10-28",

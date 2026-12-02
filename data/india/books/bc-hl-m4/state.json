@@ -7,7 +7,7 @@
    "sh": 0.002334152334152334,
    "entry": 854.7,
    "entryDate": "2026-11-23",
-   "high": 855,
+   "high": 860.65,
    "stop": 0.35
   },
   "TFCILTD": {
@@ -30,7 +30,17 @@
   "TFCILTD": 1724862022.9169998,
   "SHIVAUM": 30229071.1475
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-02",
+  "buys": [
+   {
+    "sym": "SHREEJISPG",
+    "value": 635583303.8425,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -69,17 +79,23 @@
    "v": 100.0855,
    "vs": 100.0795,
    "x": 0.0592
+  },
+  {
+   "d": "2026-12-02",
+   "v": 100.1169,
+   "vs": 100.1109,
+   "x": 0.0595
   }
  ],
  "skipped": [],
  "slipCum": 0.006002607893496921,
  "cashDays": {
   "credited": 6,
-  "missing": 0
+  "missing": 1
  },
  "started": "2026-11-23",
- "lastSignal": "2026-11-25",
- "lastStep": "2026-12-01",
+ "lastSignal": "2026-12-02",
+ "lastStep": "2026-12-02",
  "weight": 0.02,
  "lastNavDate": "2026-11-30",
  "signalLog": [
@@ -131,6 +147,20 @@
    "ret126": 1.103,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "GCSL",
+   "ret126": 1.063,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "SHREEJISPG",
+   "ret126": 0.985,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

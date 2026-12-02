@@ -2814,7 +2814,11 @@
    "run": -0.0772,
    "rea": -0.0322,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0396,
+   "m": 0.0576,
+   "done": true
   },
   "ABCAPITAL|2026-10-30": {
    "s": "ABCAPITAL",
@@ -2824,7 +2828,11 @@
    "run": -0.0193,
    "rea": 0.0534,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0909,
+   "m": 0.0576,
+   "done": true
   },
   "CPPLUS|2026-11-05": {
    "s": "CPPLUS",
@@ -2844,7 +2852,11 @@
    "run": -0.0255,
    "rea": -0.0397,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.2601,
+   "m": 0.0576,
+   "done": true
   },
   "AFCONS|2026-11-04": {
    "s": "AFCONS",
@@ -2864,7 +2876,11 @@
    "run": -0.0019,
    "rea": 0.0884,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0806,
+   "m": 0.0576,
+   "done": true
   },
   "AJANTPHARM|2026-10-30": {
    "s": "AJANTPHARM",
@@ -2874,7 +2890,11 @@
    "run": 0.0836,
    "rea": -0.0206,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": -0.0196,
+   "m": 0.0576,
+   "done": true
   },
   "ARE&M|2026-11-02": {
    "s": "ARE&M",
@@ -3044,7 +3064,11 @@
    "run": 0.0887,
    "rea": 0.0137,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.1337,
+   "m": 0.0576,
+   "done": true
   },
   "BATAINDIA|2026-11-03": {
    "s": "BATAINDIA",
@@ -3074,7 +3098,11 @@
    "run": 0.0026,
    "rea": 0.0153,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.1089,
+   "m": 0.0576,
+   "done": true
   },
   "BHARATFORG|2026-11-05": {
    "s": "BHARATFORG",
@@ -3254,7 +3282,11 @@
    "run": 0.006,
    "rea": 0.0266,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.1224,
+   "m": 0.0576,
+   "done": true
   },
   "DEVYANI|2026-11-02": {
    "s": "DEVYANI",
@@ -3274,7 +3306,11 @@
    "run": -0.069,
    "rea": 0.0701,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0705,
+   "m": 0.0576,
+   "done": true
   },
   "LALPATHLAB|2026-11-04": {
    "s": "LALPATHLAB",
@@ -3324,7 +3360,11 @@
    "run": -0.0641,
    "rea": 0.1069,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0573,
+   "m": 0.0576,
+   "done": true
   },
   "ESCORTS|2026-11-02": {
    "s": "ESCORTS",
@@ -3384,7 +3424,11 @@
    "run": 0.0242,
    "rea": 0.0694,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-02",
+   "r": 0.0703,
+   "m": 0.0576,
+   "done": true
   },
   "GVT&D|2026-10-30": {
    "s": "GVT&D",
@@ -3394,7 +3438,11 @@
    "run": 0.0113,
    "rea": 0.0184,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0394,
+   "m": 0.0576,
+   "done": true
   },
   "GABRIEL|2026-10-30": {
    "s": "GABRIEL",
@@ -3404,7 +3452,11 @@
    "run": 0.0527,
    "rea": -0.0035,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0049,
+   "m": 0.0576,
+   "done": true
   },
   "GRSE|2026-11-04": {
    "s": "GRSE",
@@ -3424,7 +3476,11 @@
    "run": 0.041,
    "rea": -0.0187,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0672,
+   "m": 0.0576,
+   "done": true
   },
   "GLAXO|2026-11-03": {
    "s": "GLAXO",
@@ -3504,7 +3560,11 @@
    "run": -0.0413,
    "rea": -0.0346,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0816,
+   "m": 0.0576,
+   "done": true
   },
   "HEGAM|2026-11-03": {
    "s": "HEGAM",
@@ -3574,7 +3634,11 @@
    "run": 0.0553,
    "rea": 0.0298,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-02",
+   "r": 0.0487,
+   "m": 0.0576,
+   "done": true
   },
   "IGL|2026-10-30": {
    "s": "IGL",
@@ -3584,7 +3648,11 @@
    "run": 0.0111,
    "rea": -0.0638,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.1472,
+   "m": 0.0576,
+   "done": true
   },
   "INTELLECT|2026-10-30": {
    "s": "INTELLECT",
@@ -3594,7 +3662,11 @@
    "run": -0.0274,
    "rea": -0.1213,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0535,
+   "m": 0.0576,
+   "done": true
   },
   "IKS|2026-11-05": {
    "s": "IKS",
@@ -3714,7 +3786,11 @@
    "run": -0.0043,
    "rea": -0.0386,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.2152,
+   "m": 0.0576,
+   "done": true
   },
   "LEMONTREE|2026-11-05": {
    "s": "LEMONTREE",
@@ -3774,7 +3850,11 @@
    "run": 0.0219,
    "rea": -0.0434,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.2449,
+   "m": 0.0576,
+   "done": true
   },
   "LUPIN|2026-11-03": {
    "s": "LUPIN",
@@ -3824,7 +3904,11 @@
    "run": 0.0333,
    "rea": 0.0372,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-02",
+   "r": 0.1845,
+   "m": 0.0576,
+   "done": true
   },
   "MINDACORP|2026-11-03": {
    "s": "MINDACORP",
@@ -3844,7 +3928,11 @@
    "run": 0.0889,
    "rea": 0.0822,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-02",
+   "r": 0.0493,
+   "m": 0.0576,
+   "done": true
   },
   "MPHASIS|2026-11-05": {
    "s": "MPHASIS",
@@ -3924,7 +4012,11 @@
    "run": -0.05,
    "rea": -0.0083,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": -0.0203,
+   "m": 0.0576,
+   "done": true
   },
   "NTPC|2026-10-31": {
    "s": "NTPC",
@@ -3944,7 +4036,11 @@
    "run": 0.0498,
    "rea": 0.0676,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-02",
+   "r": 0.0804,
+   "m": 0.0576,
+   "done": true
   },
   "NATIONALUM|2026-11-02": {
    "s": "NATIONALUM",
@@ -3964,7 +4060,11 @@
    "run": 0.0117,
    "rea": 0.0154,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.2979,
+   "m": 0.0576,
+   "done": true
   },
   "NEULANDLAB|2026-11-03": {
    "s": "NEULANDLAB",
@@ -3994,7 +4094,11 @@
    "run": -0.0045,
    "rea": -0.0879,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.2897,
+   "m": 0.0576,
+   "done": true
   },
   "PCBL|2026-11-02": {
    "s": "PCBL",
@@ -4034,7 +4138,11 @@
    "run": 0.0787,
    "rea": 0.0215,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-02",
+   "r": 0.1182,
+   "m": 0.0576,
+   "done": true
   },
   "PWL|2026-11-04": {
    "s": "PWL",
@@ -4134,7 +4242,11 @@
    "run": -0.0003,
    "rea": 0.0333,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.1544,
+   "m": 0.0576,
+   "done": true
   },
   "RELIANCE|2026-10-30": {
    "s": "RELIANCE",
@@ -4144,7 +4256,11 @@
    "run": 0.0288,
    "rea": 0.1113,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-02",
+   "r": 0.0378,
+   "m": 0.0576,
+   "done": true
   },
   "RUBICON|2026-11-05": {
    "s": "RUBICON",
@@ -4164,7 +4280,11 @@
    "run": -0.0421,
    "rea": 0.076,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": -0.0405,
+   "m": 0.0576,
+   "done": true
   },
   "SHRIPISTON|2026-10-30": {
    "s": "SHRIPISTON",
@@ -4174,7 +4294,11 @@
    "run": 0.0679,
    "rea": -0.0555,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0134,
+   "m": 0.0576,
+   "done": true
   },
   "SAILIFE|2026-11-05": {
    "s": "SAILIFE",
@@ -4284,7 +4408,11 @@
    "run": 0.0433,
    "rea": 0.0029,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0709,
+   "m": 0.0576,
+   "done": true
   },
   "SUNTV|2026-10-30": {
    "s": "SUNTV",
@@ -4294,7 +4422,11 @@
    "run": -0.0159,
    "rea": -0.0482,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.1075,
+   "m": 0.0576,
+   "done": true
   },
   "SUNDARMFIN|2026-11-04": {
    "s": "SUNDARMFIN",
@@ -4324,7 +4456,11 @@
    "run": 0.0212,
    "rea": -0.0963,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0542,
+   "m": 0.0576,
+   "done": true
   },
   "TBOTEK|2026-11-02": {
    "s": "TBOTEK",
@@ -4384,7 +4520,11 @@
    "run": -0.0663,
    "rea": -0.073,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": -0.0562,
+   "m": 0.0576,
+   "done": true
   },
   "RAMCOCEM|2026-11-05": {
    "s": "RAMCOCEM",
@@ -4474,7 +4614,11 @@
    "run": -0.028,
    "rea": -0.0448,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0715,
+   "m": 0.0576,
+   "done": true
   },
   "VIJAYA|2026-11-03": {
    "s": "VIJAYA",
@@ -4494,7 +4638,11 @@
    "run": -0.0409,
    "rea": 0.14,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.1915,
+   "m": 0.0576,
+   "done": true
   },
   "WOCKPHARMA|2026-11-02": {
    "s": "WOCKPHARMA",
@@ -4514,7 +4662,11 @@
    "run": -0.0098,
    "rea": -0.1289,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-02",
+   "r": 0.0869,
+   "m": 0.0576,
+   "done": true
   },
   "ZENTEC|2026-10-31": {
    "s": "ZENTEC",
@@ -5408,32 +5560,32 @@
   }
  },
  "summary": {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 30,
-    "open": 28,
-    "meanNet": 0.0233,
-    "win": 0.633,
-    "market": 0.066
-   },
-   {
-    "group": "ran up, any reaction",
-    "matured": 75,
-    "open": 100,
-    "meanNet": 0.0494,
-    "win": 0.707,
+    "matured": 37,
+    "open": 21,
+    "meanNet": 0.034,
+    "win": 0.703,
     "market": 0.0644
    },
    {
+    "group": "ran up, any reaction",
+    "matured": 88,
+    "open": 87,
+    "meanNet": 0.0513,
+    "win": 0.739,
+    "market": 0.0634
+   },
+   {
     "group": "all results stocks",
-    "matured": 199,
-    "open": 262,
-    "meanNet": 0.0534,
-    "win": 0.719,
-    "market": 0.0662
+    "matured": 237,
+    "open": 224,
+    "meanNet": 0.0594,
+    "win": 0.747,
+    "market": 0.0648
    }
   ]
  }
