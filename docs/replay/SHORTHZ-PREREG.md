@@ -30,3 +30,15 @@ G1, G2, P1 to P3 (each market separately): at least 300 trades per half (G2 buck
 
 ## Pass means
 A pass means a candidate for a registered forward paper book (rule, stop and costs as in C-159); nothing is built from this run. Not tested: option payoffs, intraday opening-range rules, any signal needing intraday bars. One run; family of 12.
+
+## Results (one run; raw output docs/replay/SHORTHZ-output.txt)
+India 4,203 symbols to 2 Dec 2026. The US store starts Oct 2016, so its "first half" is 2017 to 2018 only. Four of the 12 cells pass the registered bar: G2a, G2b, G2d (India gaps) and P3 US.
+- G1 overnight FAILS: gross excess +0.05% / +0.09% a night against 1.3% cost (break-even 0.05% / 0.09%). The Reddit overnight-reversal claim has no edge in India.
+- G2 gaps pass the bar: gap <= -3% long +2.15% / +1.51% gross (n 11,045 / 26,660); gap -3% to -1% long +0.83% / +0.78%; gap >= +3% short +1.46% / +1.00%; each positive in 16 of 16 years after 0.4% cost. Gap +1% to +3% short fails (+0.38% / +0.27% against 0.4% cost).
+- P1 to P3 India FAIL at the house cost of 1.3%: gross +1.0 to +1.5 points per 10 sessions; after cost P1 +0.15% / +0.05%, P2 -0.22% / +0.18%, P3 -0.32% / +0.22%; positive in 8 of 16 years each. Information only, at 0.6% cost: P2 +0.48% / +0.88%, P3 +0.38% / +0.92%.
+- P3 US passes (gross +0.59% / +0.69% against 0.4% cost, 7 of 10 years); P1 and P2 US fail. The US store is survivors-only, which flatters buying dips, so P3 US is not trusted.
+- D1 delivery quality FAILS: high-delivery minus low-delivery group +1.49 points pooled (bar 2.00), positive in 5 of 7 years.
+## Addendum written after the run (control, disclosed): the gap effect is the opening print
+Control run once (scripts/shorthz-control.mjs, docs/replay/SHORTHZ-control-output.txt) splitting the two strongest gap buckets. Where the open was within 0.1% of that day's extreme (the low for the long side, the high for the short side; about 40% of trades): long +4.26% / +3.36%, short +3.68% / +2.88%. Where it was not: long +0.80% / +0.52%, short +0.18% / -0.17%. A market order at 9:15 does not get the opening-auction print, so the realised edge is the second set, which is about the cost for longs and nothing for shorts. The effect also holds in names above Rs 20 crore a day (long +1.70% / +1.18%) and on ordinary days, so it is not a market-wide-gap or illiquidity artifact; the entry price is the issue.
+## Verdict
+Registered bar: G2a, G2b, G2d and P3 US pass. Candidate for a forward book: none built. G2 cannot be tested for fills from daily bars: whether any of the gap edge is capturable depends on intraday prices in the first minutes, which the desk does not hold. India pullbacks (P1 to P3) have a real gross edge of about 1 to 1.5 points per 10 sessions that costs of 1.3% remove; at about 0.6% round trip they would be worth a forward log, which is a cost question, not a rule question. Overnight reversal, the delivery filter and the +1% to +3% gap fade are closed. Not tested: option payoffs, opening-range rules, anything needing intraday bars.

@@ -1,0 +1,74 @@
+
+===== INDIA | 4203 symbols, 4194 sessions 2010-01-04 to 2026-12-02 =====
+
+G1 OVERNIGHT (India) | cost 1.30%
+  2011-2018: n 91818 gross excess 0.05% after cost -1.25% | 2019+: n 198791 gross excess 0.09% after cost -1.21% | break-even cost 0.05% / 0.09%
+  by year (n>=30, gross excess): 2011 0.04% (8727), 2012 0.03% (8363), 2013 -0.00% (7248), 2014 0.07% (10920), 2015 0.07% (11846), 2016 0.08% (12817), 2017 0.08% (16402), 2018 -0.02% (15495), 2019 -0.04% (12016), 2020 0.07% (15165), 2021 0.12% (22497), 2022 0.10% (23262), 2023 0.10% (26438), 2024 0.12% (33863), 2025 0.07% (32842), 2026 0.08% (32708)
+  years positive after cost 0/16 => FAIL
+
+G2a GAP gap <= -3% (India, open to close) (side long) | cost 0.40%
+  2011-2018: n 11045 gross excess 2.15% after cost 1.75% | 2019+: n 26660 gross excess 1.51% after cost 1.11% | break-even cost 2.15% / 1.51%
+  by year (n>=30, gross excess): 2011 3.22% (1718), 2012 4.54% (955), 2013 2.36% (715), 2014 1.69% (624), 2015 1.34% (1381), 2016 1.60% (1852), 2017 1.99% (867), 2018 1.56% (2933), 2019 1.34% (904), 2020 1.23% (5230), 2021 2.22% (2509), 2022 1.55% (4257), 2023 1.61% (1608), 2024 1.88% (3835), 2025 1.49% (4253), 2026 1.07% (4064)
+  years positive after cost 16/16 => PASS
+
+G2b GAP gap -3% to -1% (India, open to close) (side long) | cost 0.40%
+  2011-2018: n 58213 gross excess 0.83% after cost 0.43% | 2019+: n 113639 gross excess 0.78% after cost 0.38% | break-even cost 0.83% / 0.78%
+  by year (n>=30, gross excess): 2011 0.84% (8471), 2012 1.10% (5791), 2013 0.79% (5570), 2014 0.91% (6114), 2015 0.89% (7121), 2016 0.67% (8094), 2017 0.99% (6113), 2018 0.63% (10939), 2019 0.86% (6238), 2020 0.64% (9893), 2021 0.97% (12049), 2022 0.67% (18378), 2023 0.90% (7625), 2024 0.93% (16893), 2025 0.77% (19170), 2026 0.67% (23393)
+  years positive after cost 16/16 => PASS
+
+G2c GAP gap +1% to +3% (India, open to close) (side short) | cost 0.40%
+  2011-2018: n 119062 gross excess 0.38% after cost -0.02% | 2019+: n 267260 gross excess 0.27% after cost -0.13% | break-even cost 0.38% / 0.27%
+  by year (n>=30, gross excess): 2011 0.55% (13052), 2012 0.51% (11724), 2013 0.57% (8228), 2014 0.32% (13607), 2015 0.26% (16273), 2016 0.32% (18261), 2017 0.28% (19588), 2018 0.40% (18329), 2019 0.47% (10520), 2020 0.10% (26859), 2021 0.18% (39835), 2022 0.27% (37982), 2023 0.28% (29730), 2024 0.28% (47752), 2025 0.39% (34180), 2026 0.26% (40402)
+  years positive after cost 5/16 => FAIL
+
+G2d GAP gap >= +3% (India, open to close) (side short) | cost 0.40%
+  2011-2018: n 12977 gross excess 1.46% after cost 1.06% | 2019+: n 42189 gross excess 1.00% after cost 0.60% | break-even cost 1.46% / 1.00%
+  by year (n>=30, gross excess): 2011 2.95% (1463), 2012 3.26% (1068), 2013 1.92% (938), 2014 1.02% (1560), 2015 1.22% (1691), 2016 0.94% (1977), 2017 0.72% (2129), 2018 1.08% (2151), 2019 1.21% (1480), 2020 1.07% (6396), 2021 1.28% (6220), 2022 1.56% (4950), 2023 0.92% (3536), 2024 0.90% (7800), 2025 0.85% (4900), 2026 0.48% (6907)
+  years positive after cost 16/16 => PASS
+
+P1 India | cost 1.30%
+  2011-2018: n 1219 gross excess 1.45% after cost 0.15% | 2019+: n 2353 gross excess 1.35% after cost 0.05% | break-even cost 1.45% / 1.35%
+  info at 0.60% cost: 0.85% / 0.75%
+  by year (n>=30, gross excess): 2011 0.70% (69), 2012 -3.27% (43), 2013 -0.11% (98), 2014 0.69% (159), 2015 3.29% (141), 2016 2.08% (224), 2017 2.03% (201), 2018 1.47% (284), 2019 2.03% (84), 2020 1.49% (126), 2021 1.06% (388), 2022 1.15% (282), 2023 1.94% (311), 2024 1.73% (597), 2025 0.69% (308), 2026 0.87% (257)
+  years positive after cost 8/16 => FAIL
+
+P2 India | cost 1.30%
+  2011-2018: n 7946 gross excess 1.08% after cost -0.22% | 2019+: n 15939 gross excess 1.48% after cost 0.18% | break-even cost 1.08% / 1.48%
+  info at 0.60% cost: 0.48% / 0.88%
+  by year (n>=30, gross excess): 2011 1.01% (734), 2012 0.27% (660), 2013 1.28% (653), 2014 2.00% (927), 2015 1.37% (1015), 2016 0.72% (1082), 2017 1.35% (1418), 2018 0.63% (1457), 2019 0.62% (979), 2020 1.75% (1224), 2021 2.65% (1915), 2022 1.23% (1972), 2023 1.71% (2050), 2024 1.77% (2906), 2025 0.55% (2571), 2026 1.39% (2322)
+  years positive after cost 8/16 => FAIL
+
+P3 India | cost 1.30%
+  2011-2018: n 1986 gross excess 0.98% after cost -0.32% | 2019+: n 4139 gross excess 1.52% after cost 0.22% | break-even cost 0.98% / 1.52%
+  info at 0.60% cost: 0.38% / 0.92%
+  by year (n>=30, gross excess): 2011 -0.29% (238), 2012 0.74% (113), 2013 -0.77% (188), 2014 1.93% (176), 2015 1.41% (230), 2016 0.68% (334), 2017 2.40% (257), 2018 1.24% (450), 2019 0.70% (254), 2020 2.28% (298), 2021 1.62% (362), 2022 2.11% (611), 2023 1.86% (436), 2024 2.36% (764), 2025 0.30% (728), 2026 1.06% (686)
+  years positive after cost 8/16 => FAIL
+
+D1 DELIVERY QUALITY (India, 2020 on) | 78 month-ends
+  2020: months 10 high-delivery excess 7.47% low-delivery excess 6.39% difference 1.07%
+  2021: months 12 high-delivery excess 8.45% low-delivery excess 5.64% difference 2.82%
+  2022: months 12 high-delivery excess 3.87% low-delivery excess 1.78% difference 2.09%
+  2023: months 12 high-delivery excess 6.54% low-delivery excess 7.37% difference -0.83%
+  2024: months 12 high-delivery excess 3.73% low-delivery excess -0.38% difference 4.12%
+  2025: months 12 high-delivery excess 4.46% low-delivery excess 0.56% difference 3.90%
+  2026: months 8 high-delivery excess 3.90% low-delivery excess 8.82% difference -4.92%
+  pooled: high 5.52% low 4.03% difference 1.49% (bar >= 2.00%); years positive 5/7 => FAIL
+
+===== US | 2361 symbols, 2545 sessions 2016-10-17 to 2026-12-01 =====
+
+P1 US | cost 0.40%
+  2011-2018: n 859 gross excess 0.19% after cost -0.21% | 2019+: n 4283 gross excess 0.29% after cost -0.11% | break-even cost 0.19% / 0.29%
+  by year (n>=30, gross excess): 2017 0.53% (123), 2018 0.13% (736), 2019 0.27% (311), 2020 -0.23% (469), 2021 0.06% (755), 2022 0.14% (282), 2023 0.27% (512), 2024 0.32% (686), 2025 0.57% (648), 2026 0.75% (620)
+  years positive after cost 3/10 => FAIL
+
+P2 US | cost 0.40%
+  2011-2018: n 3383 gross excess 0.25% after cost -0.15% | 2019+: n 28387 gross excess 0.65% after cost 0.25% | break-even cost 0.25% / 0.65%
+  by year (n>=30, gross excess): 2017 1.07% (531), 2018 0.10% (2852), 2019 0.25% (2680), 2020 1.30% (2859), 2021 0.17% (3510), 2022 0.15% (3669), 2023 0.16% (3843), 2024 1.15% (4099), 2025 1.08% (3982), 2026 0.89% (3745)
+  years positive after cost 5/10 => FAIL
+
+P3 US | cost 0.40%
+  2011-2018: n 1337 gross excess 0.59% after cost 0.19% | 2019+: n 8963 gross excess 0.69% after cost 0.29% | break-even cost 0.59% / 0.69%
+  by year (n>=30, gross excess): 2017 0.64% (126), 2018 0.58% (1211), 2019 0.38% (775), 2020 0.29% (915), 2021 0.61% (1141), 2022 0.12% (1269), 2023 0.74% (1196), 2024 1.11% (1201), 2025 0.65% (1250), 2026 1.46% (1216)
+  years positive after cost 7/10 => PASS
+
+PASS cells: G2a GAP gap <= -3% (India, open to close); G2b GAP gap -3% to -1% (India, open to close); G2d GAP gap >= +3% (India, open to close); P3 US
