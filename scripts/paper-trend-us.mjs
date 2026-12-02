@@ -19,7 +19,7 @@ for (let t = 0; t <= T; t++) if (t === T ? dates[t].slice(0, 7) !== nextWeekday(
 const meSet = new Set(monthEnds), meIdx = new Map(monthEnds.map((t, i) => [t, i]));
 const isUp = (a, t) => { const m = meIdx.get(t); if (m == null || m < N - 1) return null; let s = 0; for (let q = m - N + 1; q <= m; q++) s += px[a][dates[monthEnds[q]]]; return px[a][dates[t]] > s / N; };
 const t0 = dates.indexOf(START_SIGNAL);
-const out = { id: ID, rule: 'C-169', name: 'Multi-asset trend layer (US): SPY, EFA, IEF, GLD', market: 'US', asOf: D, startAfter: START_SIGNAL };
+const out = { id: ID, rule: 'C-169', name: 'Multi-asset trend layer (US), four ETFs', market: 'US', asOf: D, startAfter: START_SIGNAL };
 const outDir = `${process.env.BOOKS_DIR || 'data/us/books'}/${ID}`; mkdirSync(outDir, { recursive: true });
 if (t0 < 0 || t0 >= T) {
   Object.assign(out, { state: 'waiting', started: null, value: 100, held: 0, cashShare: 1, positions: [], pending: null, lines: [], lineKeys: ['book', 'spy', 'comparator'], watch: [], scoreKind: 'drawdown', scorecard: null, comparator: { id: 'hold', name: 'Equal-weight hold of the same four' } });
