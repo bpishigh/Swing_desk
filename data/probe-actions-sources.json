@@ -1,0 +1,62 @@
+{
+ "at": "2026-12-02T18:26:15.938Z",
+ "runner": "github-actions",
+ "results": {
+  "bse_default_forthcoming": {
+   "status": 200,
+   "bytes": 1374,
+   "ms": 698,
+   "head": "[{\"scrip_code\":539574,\"short_name\":\"SCL\",\"Ex_date\":\"04 Dec 2026\",\"Purpose\":\"Consolidation of Shares \",\"RD_Date\":\"04 Dec 2026\",\"BCRD_FROM\":\"\",\"BCRD_TO\":\"\",\"ND_START_DATE\":\"03 Dec 2026\",\"ND_END_DATE\":\"04 Dec 2026\",\"payment_date\":\"\",\"exdate\":\"20261204\",\"long_name\":\"Sunshine Capital ",
+   "hasRecordDate": false,
+   "hasBuyback": false
+  },
+  "bse_corpaction_forthcoming": {
+   "status": 200,
+   "bytes": 2,
+   "ms": 344,
+   "head": "{}",
+   "hasRecordDate": false,
+   "hasBuyback": false
+  },
+  "bse_corporate_act_page": {
+   "status": 200,
+   "bytes": 16802,
+   "ms": 968,
+   "head": "<!DOCTYPE html><html lang=\"en\" data-critters-container=\"\"><head> <meta charset=\"utf-8\"> <title> LIVE Stock/Share Market | Indian Stock/Share Market LIVE | BSE SENSEX | BSE (formerly Bombay Stock Exchange) </title> <meta name=\"description\" content=\"BSE ",
+   "hasRecordDate": false,
+   "hasBuyback": false
+  },
+  "chittorgarh_buyback": {
+   "status": 200,
+   "bytes": 109028,
+   "ms": 1023,
+   "head": "<!DOCTYPE html><html lang=\"en\" class=\"inter_4a4f7444-module__UHjWDq__variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"https://www.chittorgarh.net/images/ipo/report_latest-buyback-issues-in-india_",
+   "hasRecordDate": true,
+   "hasBuyback": true
+  },
+  "nse_home": {
+   "status": 200,
+   "bytes": 173102,
+   "ms": 1058,
+   "head": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"image\" imageSrcSet=\"/_next/image?url=%2Fnext-assets%2Fimag",
+   "hasRecordDate": false,
+   "hasBuyback": false
+  },
+  "nse_archives_home": {
+   "status": 404,
+   "bytes": 3927,
+   "ms": 690,
+   "head": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" /> <meta http-equiv=\"Content-Type\" content=\"text/html; ",
+   "hasRecordDate": false,
+   "hasBuyback": false
+  },
+  "nse_actions_api_nocookie": {
+   "status": 200,
+   "bytes": 1291,
+   "ms": 344,
+   "head": "[{\"bcEndDate\":\"-\",\"bcStartDate\":\"-\",\"caBroadcastDate\":null,\"comp\":\"Steel City Securities Limited\",\"exDate\":\"09-Dec-2026\",\"faceVal\":\"10\",\"ind\":\"-\",\"isin\":\"INE395H01011\",\"ndEndDate\":\"-\",\"ndStartDate\":\"-\",\"recDate\":\"09-Dec-2026\",\"series\":\"EQ\",\"subject\":\"Interim Dividend - Re 1 Per S",
+   "hasRecordDate": false,
+   "hasBuyback": false
+  }
+ }
+}
