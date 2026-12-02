@@ -28,6 +28,11 @@
    "date": "2026-11-25",
    "sym": "WMB",
    "width": 0.116
+  },
+  {
+   "date": "2026-12-01",
+   "sym": "ETN",
+   "width": 0.1671
   }
  ],
  "slipCum": 0,
@@ -37,7 +42,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-11-30",
+ "lastStep": "2026-12-01",
  "blocks": {},
  "gaps": [],
  "cashCarried": 0,
@@ -79,6 +84,16 @@
    "ceoCfo": false,
    "lagDays": 1,
    "distinct30": 2,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-01",
+   "sym": "ETN",
+   "value": 504257,
+   "ceoCfo": false,
+   "lagDays": 5,
+   "distinct30": 1,
    "taken": false,
    "why": "stop too wide"
   }

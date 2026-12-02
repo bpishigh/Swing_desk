@@ -105,14 +105,14 @@
    "sh": 0.04176421404682275,
    "entry": 119.6,
    "entryDate": "2026-11-16",
-   "high": 128.59,
+   "high": 130.98,
    "stop": 0.25
   },
   "MAR": {
    "sh": 0.011721224920802535,
    "entry": 426.15,
    "entryDate": "2026-11-16",
-   "high": 426.15,
+   "high": 427.64,
    "stop": 0.25
   },
   "TRV": {
@@ -166,7 +166,49 @@
   "MA": 1999697109.5099998,
   "HLT": 714199083.5
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-01",
+  "buys": [
+   {
+    "sym": "LYV",
+    "value": 620546958.4649999,
+    "stop": 0.25
+   },
+   {
+    "sym": "MSI",
+    "value": 655135333.335,
+    "stop": 0.25
+   },
+   {
+    "sym": "SPOT",
+    "value": 819254017.045,
+    "stop": 0.25
+   },
+   {
+    "sym": "SBUX",
+    "value": 882502172.0999999,
+    "stop": 0.25
+   },
+   {
+    "sym": "REGN",
+    "value": 866579312.2950001,
+    "stop": 0.25
+   },
+   {
+    "sym": "MMM",
+    "value": 631967804.45,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "HUM",
+   "JNJ",
+   "KO",
+   "MCK",
+   "MO",
+   "AMT"
+  ]
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -223,20 +265,26 @@
    "v": 97.518,
    "vs": 97.418,
    "x": 1
+  },
+  {
+   "d": "2026-12-01",
+   "v": 96.8937,
+   "vs": 96.7937,
+   "x": 1
   }
  ],
  "skipped": [],
  "slipCum": 0.10000000000000002,
  "cashDays": {
-  "credited": 9,
+  "credited": 10,
   "missing": 0
  },
  "started": "2026-11-16",
- "lastSignal": "2026-11-13",
- "lastStep": "2026-11-30",
+ "lastSignal": "2026-12-01",
+ "lastStep": "2026-12-01",
  "blocks": {},
  "gaps": [],
- "cashCarried": 0,
+ "cashCarried": 1,
  "costs": {
   "2026-11": 0.10000000000000002
  }
