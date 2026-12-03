@@ -10,7 +10,7 @@
   "withRs": 930,
   "rsGate": 209,
   "template": 142,
-  "qualified": 80,
+  "qualified": 75,
   "baseQuality": 0,
   "withSetup": 4
  },
@@ -658,7 +658,7 @@
  "thinGroup": {
   "qualified": 0
  },
- "qualifiedTotal": 80,
+ "qualifiedTotal": 75,
  "notes": [
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
   "IND-SCAN-1: the US scan method with India settings (src/ingest/india-scan-settings.ts). The universe is the NSE index lists (Nifty 500 and the segment lists in segments.json) because only they carry an industry; groups are NSE's broad industries. Results dates are not checked."
