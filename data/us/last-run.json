@@ -1,85 +1,82 @@
 {
- "ts": "2026-12-03T00:08:00.048Z",
+ "ts": "2026-12-03T00:38:32.513Z",
  "date": "2026-12-02",
- "status": "SPY or QQQ could not be confirmed",
+ "status": "written",
  "fetched": {
   "SPY": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "QQQ": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLK": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLF": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLE": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLV": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLI": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLY": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLP": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLU": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLB": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLRE": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLC": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "SMH": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "IGV": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "ITA": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   }
  },
  "conflicts": [],
  "flags": [
-  "QQQ: Tiingo close 666.26 and StockAnalysis 668.3 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLF: Tiingo close 57.21 and StockAnalysis 57.35 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLV: Tiingo close 183.84 and StockAnalysis 183.58 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLY: Tiingo close 121.36 and StockAnalysis 121.6 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLP: Tiingo close 91.67 and StockAnalysis 91.83 differ by more than 0.1%; 2026-12-02 not written for it",
+  "XLY: Tiingo close 121.36 and StockAnalysis 121.49 differ by more than 0.1%; 2026-12-02 not written for it",
+  "XLP: Tiingo close 91.67 and StockAnalysis 91.8 differ by more than 0.1%; 2026-12-02 not written for it",
   "XLB: Tiingo close 51.56 and StockAnalysis 51.64 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLC: Tiingo close 110.57 and StockAnalysis 110.43 differ by more than 0.1%; 2026-12-02 not written for it",
-  "SMH: Tiingo close 455.42 and StockAnalysis 459.11 differ by more than 0.1%; 2026-12-02 not written for it",
-  "IGV: Tiingo close 100.4 and StockAnalysis 100.2 differ by more than 0.1%; 2026-12-02 not written for it",
-  "ITA: Tiingo close 72.71 and StockAnalysis 72.52 differ by more than 0.1%; 2026-12-02 not written for it",
-  "VIX: Cboe has no row for 2026-12-02 yet"
- ]
+  "XLRE: Tiingo close 43.79 and StockAnalysis 43.74 differ by more than 0.1%; 2026-12-02 not written for it",
+  "VIX: Cboe has no row for 2026-12-02 yet",
+  "4 sector ETF(s) not updated for 2026-12-02 (XLY, XLP and 2 more): previous values kept with their own dates",
+  "14 of 14 sectors, SPY and QQQ written for 2026-12-02"
+ ],
+ "backfilled": 0
 }
