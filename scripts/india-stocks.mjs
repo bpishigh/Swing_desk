@@ -107,7 +107,7 @@ async function fetchActions() {
   const from = new Date(Date.parse(D) - 45 * 864e5).toISOString().slice(0, 10).split('-').reverse().join('-');
   const to = D.split('-').reverse().join('-');
   for (let a = 0; a < 3; a++) {
-    let r; try { r = await fetch(`https://www.nseindia.com/api/corporates-corporateActions?index=equities&from_date=${from}&to_date=${to}`, { headers: a === 0 ? { 'user-agent': H['user-agent'], accept: 'application/json', 'accept-language': 'en-US,en;q=0.9' } : { ...H, cookie, referer: 'https://www.nseindia.com/companies-listing/corporate-filings-actions' }, signal: AbortSignal.timeout(25000) }); } catch (e) { lastStatus = `error ${e.cause?.code || e.name}`; await sleep(2000 * (a + 1)); continue; }
+    let r; try { r = await fetch(`https://www.nseindia.in/api/corporates-corporateActions?index=equities&from_date=${from}&to_date=${to}`, { headers: a === 0 ? { 'user-agent': H['user-agent'], accept: 'application/json', 'accept-language': 'en-US,en;q=0.9' } : { ...H, cookie, referer: 'https://www.nseindia.com/companies-listing/corporate-filings-actions' }, signal: AbortSignal.timeout(25000) }); } catch (e) { lastStatus = `error ${e.cause?.code || e.name}`; await sleep(2000 * (a + 1)); continue; }
     lastStatus = `${r.status}`;
     if (r.ok) { const txt = await r.text(); let j = null; try { j = JSON.parse(txt); } catch { lastStatus = `not JSON: ${txt.slice(0, 80)}`; } const arr = Array.isArray(j) ? j : (j?.data || []); if (arr.length) return arr; if (j) lastStatus = `empty list from ${from} to ${to}: ${txt.slice(0, 80)}`; }
     await sleep(2000 * (a + 1));
