@@ -4,11 +4,11 @@
  "light": "green",
  "funnel": {
   "tickers": 1112,
-  "passFloors": 1003,
-  "universe": 1003,
+  "passFloors": 1005,
+  "universe": 1005,
   "universeFloorDollarVolumeM": 50,
-  "withRs": 930,
-  "rsGate": 209,
+  "withRs": 932,
+  "rsGate": 210,
   "template": 142,
   "qualified": 75,
   "baseQuality": 0,
@@ -18,43 +18,43 @@
   {
    "group": "Media Entertainment & Publication",
    "members": 8,
-   "medianRs": 83.85,
+   "medianRs": 83.89,
    "passes": true
   },
   {
    "group": "Textiles",
    "members": 25,
-   "medianRs": 70.29,
+   "medianRs": 70.25,
    "passes": true
   },
   {
    "group": "Healthcare",
    "members": 91,
-   "medianRs": 69,
+   "medianRs": 68.96,
    "passes": true
   },
   {
    "group": "Capital Goods",
    "members": 155,
-   "medianRs": 61.57,
+   "medianRs": 61.55,
    "passes": true
   },
   {
    "group": "Automobile and Auto Components",
    "members": 66,
-   "medianRs": 61.03,
+   "medianRs": 61.01,
    "passes": false
   },
   {
    "group": "Realty",
    "members": 22,
-   "medianRs": 59.31,
+   "medianRs": 59.29,
    "passes": false
   },
   {
    "group": "Services",
    "members": 25,
-   "medianRs": 58.77,
+   "medianRs": 58.75,
    "passes": false
   },
   {
@@ -72,61 +72,61 @@
   {
    "group": "Oil Gas & Consumable Fuels",
    "members": 22,
-   "medianRs": 46.45,
+   "medianRs": 46.46,
    "passes": false
   },
   {
    "group": "Chemicals",
    "members": 72,
-   "medianRs": 45.05,
+   "medianRs": 45.06,
    "passes": false
   },
   {
    "group": "Telecommunication",
    "members": 18,
-   "medianRs": 43.81,
+   "medianRs": 43.82,
    "passes": false
   },
   {
    "group": "Fast Moving Consumer Goods",
    "members": 51,
-   "medianRs": 42.63,
+   "medianRs": 42.64,
    "passes": false
   },
   {
    "group": "Consumer Services",
    "members": 47,
-   "medianRs": 42.52,
+   "medianRs": 42.53,
    "passes": false
   },
   {
    "group": "Financial Services",
    "members": 132,
-   "medianRs": 42.09,
+   "medianRs": 42.11,
    "passes": false
   },
   {
    "group": "Power",
    "members": 19,
-   "medianRs": 40.47,
+   "medianRs": 40.49,
    "passes": false
   },
   {
    "group": "Consumer Durables",
    "members": 47,
-   "medianRs": 38.21,
+   "medianRs": 38.24,
    "passes": false
   },
   {
    "group": "Information Technology",
-   "members": 47,
-   "medianRs": 34.12,
+   "members": 48,
+   "medianRs": 37.97,
    "passes": false
   },
   {
    "group": "Construction",
-   "members": 38,
-   "medianRs": 16.79,
+   "members": 39,
+   "medianRs": 16.65,
    "passes": false
   }
  ],
@@ -136,7 +136,7 @@
    "type": "CS",
    "group": "Healthcare",
    "path": "ipo",
-   "rsPct": 95.01,
+   "rsPct": 95.02,
    "close": 4256.2,
    "tags": [
     "results date not checked",
@@ -144,7 +144,7 @@
     "IPO path: 3-month return rank, shorter template"
    ],
    "clears50M": false,
-   "composite": 69.02,
+   "composite": 69.03,
    "tightness": 0.76,
    "distPivot": 1,
    "setup": {
@@ -184,13 +184,13 @@
    "type": "CS",
    "group": "Healthcare",
    "path": "main",
-   "rsPct": 83.96,
+   "rsPct": 84,
    "close": 1878.4,
    "tags": [
     "results date not checked"
    ],
    "clears50M": true,
-   "composite": 65.12,
+   "composite": 65.14,
    "tightness": 1.03,
    "distPivot": 0.09,
    "setup": {
@@ -230,7 +230,7 @@
    "type": "CS",
    "group": "Healthcare",
    "path": "ipo",
-   "rsPct": 90.02,
+   "rsPct": 90.04,
    "close": 1758.8,
    "tags": [
     "results date not checked",
@@ -238,7 +238,7 @@
     "IPO path: 3-month return rank, shorter template"
    ],
    "clears50M": false,
-   "composite": 63.13,
+   "composite": 63.14,
    "tightness": 0.93,
    "distPivot": 1.96,
    "setup": {
@@ -280,7 +280,7 @@
    "type": "CS",
    "group": "Textiles",
    "path": "main",
-   "rsPct": 97.09,
+   "rsPct": 97.1,
    "close": 678.8,
    "tags": [
     "results date not checked",
@@ -318,7 +318,7 @@
    "type": "CS",
    "group": "Healthcare",
    "path": "main",
-   "rsPct": 95.26,
+   "rsPct": 95.27,
    "close": 12681,
    "tags": [
     "results date not checked"
@@ -355,13 +355,13 @@
    "type": "CS",
    "group": "Capital Goods",
    "path": "main",
-   "rsPct": 95.37,
+   "rsPct": 95.38,
    "close": 1741.3,
    "tags": [
     "results date not checked"
    ],
    "clears50M": true,
-   "composite": 70.71,
+   "composite": 70.72,
    "tightness": 1.06,
    "distPivot": 0.5,
    "setup": null,
@@ -392,7 +392,7 @@
    "type": "CS",
    "group": "Textiles",
    "path": "main",
-   "rsPct": 97.63,
+   "rsPct": 97.64,
    "close": 291.05,
    "tags": [
     "results date not checked"
@@ -429,13 +429,13 @@
    "type": "CS",
    "group": "Healthcare",
    "path": "main",
-   "rsPct": 96.34,
+   "rsPct": 96.35,
    "close": 4190,
    "tags": [
     "results date not checked"
    ],
    "clears50M": true,
-   "composite": 69.77,
+   "composite": 69.78,
    "tightness": 0.9,
    "distPivot": 1.01,
    "setup": null,
@@ -466,7 +466,7 @@
    "type": "CS",
    "group": "Textiles",
    "path": "main",
-   "rsPct": 93.33,
+   "rsPct": 93.34,
    "close": 1544.6,
    "tags": [
     "results date not checked"
@@ -528,7 +528,7 @@
     "failingNights": 0
    },
    "why": [
-    "Strength: 97.8th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Strength: 97.9th percentile on the weighted four-quarter return (needs 80 or more).",
     "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.8% below its 52-week high (limit 25%) and 178.1% above its 52-week low (needs 30%).",
     "Group: Healthcare ranks 3 of 19 (median strength 69); the 4 strongest groups are traded in the green light.",
     "Sector breadth: 69.6% of the 102 stocks in Healthcare are above their 50-day.",
@@ -540,7 +540,7 @@
    "type": "CS",
    "group": "Capital Goods",
    "path": "ipo",
-   "rsPct": 95.91,
+   "rsPct": 95.92,
    "close": 173.36,
    "tags": [
     "results date not checked",
@@ -548,7 +548,7 @@
     "extended: more than 25% above the 50-day"
    ],
    "clears50M": true,
-   "composite": 68.06,
+   "composite": 68.07,
    "tightness": 1.17,
    "distPivot": 1.49,
    "setup": null,
@@ -579,7 +579,7 @@
    "type": "CS",
    "group": "Capital Goods",
    "path": "ipo",
-   "rsPct": 97.7,
+   "rsPct": 97.71,
    "close": 1432.2,
    "tags": [
     "results date not checked",
@@ -618,14 +618,14 @@
    "type": "CS",
    "group": "Media Entertainment & Publication",
    "path": "ipo",
-   "rsPct": 89.62,
+   "rsPct": 89.64,
    "close": 551.3,
    "tags": [
     "results date not checked",
     "IPO path: 3-month return rank, shorter template"
    ],
    "clears50M": true,
-   "composite": 60.23,
+   "composite": 60.25,
    "tightness": 1.15,
    "distPivot": 2.85,
    "setup": null,
