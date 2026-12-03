@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-03",
+ "close": 25648.5,
+ "high": 25820,
+ "low": 25480.75,
+ "volume": 302.93,
+ "maAsOf": "2026-12-02",
+ "src": "NSE index close file",
+ "fetchedAt": "2026-12-03T14:08:00.056Z",
+ "flags": [
+  "volume from the NSE index close file (shares, shown in millions); basis versus Investing.com not confirmed"
+ ],
+ "sma50": 23822.31,
+ "sma200": 24006.32,
+ "vix": 15.31,
+ "b": {
+  "close": 24049.25,
+  "sma50": 22754.64,
+  "sma200": 22823.56
+ }
+}
