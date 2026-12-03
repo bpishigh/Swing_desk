@@ -1,30 +1,30 @@
 {
  "version": "US-SCAN-1",
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "light": "red",
  "funnel": {
   "tickers": 5698,
-  "passFloors": 2221,
+  "passFloors": 2215,
   "universe": 1500,
-  "universeFloorDollarVolumeM": 42.5,
+  "universeFloorDollarVolumeM": 42.2,
   "withRs": 1462,
-  "rsGate": 304,
-  "template": 150,
-  "qualified": 9,
+  "rsGate": 302,
+  "template": 156,
+  "qualified": 8,
   "baseQuality": 0,
   "withSetup": 0
  },
  "groups": [
   {
-   "group": "Computer hardware",
+   "group": "Shipping",
    "members": 17,
-   "medianRs": 87.27,
+   "medianRs": 83.09,
    "passes": true
   },
   {
-   "group": "Semiconductors and components",
-   "members": 66,
-   "medianRs": 82.41,
+   "group": "Computer hardware",
+   "members": 17,
+   "medianRs": 83.03,
    "passes": true
   },
   {
@@ -34,45 +34,39 @@
    "passes": true
   },
   {
-   "group": "Shipping",
-   "members": 17,
-   "medianRs": 80.9,
+   "group": "Semiconductors and components",
+   "members": 66,
+   "medianRs": 79.53,
    "passes": true
-  },
-  {
-   "group": "Logistics services",
-   "members": 9,
-   "medianRs": 76.11,
-   "passes": false
   },
   {
    "group": "Petroleum refining",
    "members": 16,
-   "medianRs": 73.75,
+   "medianRs": 75.15,
    "passes": false
   },
   {
-   "group": "Railroads",
-   "members": 5,
-   "medianRs": 71.59,
+   "group": "Logistics services",
+   "members": 9,
+   "medianRs": 74.67,
    "passes": false
   },
   {
    "group": "Pharma and biotech",
    "members": 110,
-   "medianRs": 70.47,
+   "medianRs": 72.59,
+   "passes": false
+  },
+  {
+   "group": "Railroads",
+   "members": 5,
+   "medianRs": 71.73,
    "passes": false
   },
   {
    "group": "Instruments and test equipment",
    "members": 35,
-   "medianRs": 70.43,
-   "passes": false
-  },
-  {
-   "group": "Textiles and apparel",
-   "members": 13,
-   "medianRs": 69.61,
+   "medianRs": 69.75,
    "passes": false
   },
   {
@@ -82,45 +76,51 @@
    "passes": false
   },
   {
-   "group": "Electrical equipment",
-   "members": 15,
-   "medianRs": 69.27,
+   "group": "Textiles and apparel",
+   "members": 13,
+   "medianRs": 68.51,
    "passes": false
   },
   {
-   "group": "Trucking and transit",
-   "members": 7,
-   "medianRs": 69.13,
+   "group": "Electrical equipment",
+   "members": 15,
+   "medianRs": 67.97,
    "passes": false
   },
   {
    "group": "Fabricated metal",
    "members": 12,
-   "medianRs": 66.36,
-   "passes": false
-  },
-  {
-   "group": "General merchandise retail",
-   "members": 12,
-   "medianRs": 66.19,
-   "passes": false
-  },
-  {
-   "group": "Pipelines",
-   "members": 5,
-   "medianRs": 65.43,
+   "medianRs": 67.56,
    "passes": false
   },
   {
    "group": "Instruments, other",
    "members": 6,
-   "medianRs": 64.31,
+   "medianRs": 67.35,
+   "passes": false
+  },
+  {
+   "group": "Trucking and transit",
+   "members": 7,
+   "medianRs": 66.94,
+   "passes": false
+  },
+  {
+   "group": "Pipelines",
+   "members": 5,
+   "medianRs": 65.02,
+   "passes": false
+  },
+  {
+   "group": "General merchandise retail",
+   "members": 12,
+   "medianRs": 62.87,
    "passes": false
   },
   {
    "group": "Hotels and lodging",
    "members": 17,
-   "medianRs": 63.79,
+   "medianRs": 61.81,
    "passes": false
   },
   {
@@ -130,117 +130,117 @@
    "passes": false
   },
   {
-   "group": "Oilfield services",
-   "members": 6,
-   "medianRs": 59.82,
+   "group": "Specialty chemicals",
+   "members": 22,
+   "medianRs": 59.92,
    "passes": false
   },
   {
-   "group": "Specialty chemicals",
-   "members": 22,
-   "medianRs": 58.62,
+   "group": "Leisure and gaming",
+   "members": 12,
+   "medianRs": 56.67,
    "passes": false
   },
   {
    "group": "Wood and furniture",
    "members": 6,
-   "medianRs": 58.38,
-   "passes": false
-  },
-  {
-   "group": "Chemicals",
-   "members": 10,
-   "medianRs": 58.35,
-   "passes": false
-  },
-  {
-   "group": "Airlines",
-   "members": 9,
-   "medianRs": 58.11,
+   "medianRs": 56.13,
    "passes": false
   },
   {
    "group": "Insurance",
-   "members": 51,
-   "medianRs": 55.92,
-   "passes": false
-  },
-  {
-   "group": "Leisure and gaming",
-   "members": 11,
-   "medianRs": 53.52,
-   "passes": false
-  },
-  {
-   "group": "Industrial machinery",
-   "members": 54,
-   "medianRs": 53.29,
+   "members": 52,
+   "medianRs": 55.58,
    "passes": false
   },
   {
    "group": "Engineering and research services",
    "members": 17,
-   "medianRs": 52.5,
-   "passes": false
-  },
-  {
-   "group": "Wholesale",
-   "members": 28,
-   "medianRs": 52.12,
-   "passes": false
-  },
-  {
-   "group": "Specialty retail",
-   "members": 17,
-   "medianRs": 51.61,
+   "medianRs": 54.41,
    "passes": false
   },
   {
    "group": "Waste and environmental",
-   "members": 7,
-   "medianRs": 51.47,
+   "members": 6,
+   "medianRs": 53.49,
    "passes": false
   },
   {
-   "group": "Medical devices",
-   "members": 38,
-   "medianRs": 50.51,
+   "group": "Oilfield services",
+   "members": 6,
+   "medianRs": 53.42,
    "passes": false
   },
   {
    "group": "Business services",
-   "members": 55,
-   "medianRs": 49.83,
+   "members": 54,
+   "medianRs": 51.92,
    "passes": false
   },
   {
-   "group": "Steel and metals",
-   "members": 13,
-   "medianRs": 49.76,
-   "passes": false
-  },
-  {
-   "group": "Oil and gas production",
-   "members": 30,
-   "medianRs": 48.22,
+   "group": "Aerospace and defense",
+   "members": 22,
+   "medianRs": 51.64,
    "passes": false
   },
   {
    "group": "Insurance brokers",
    "members": 7,
-   "medianRs": 47.57,
+   "medianRs": 51.2,
    "passes": false
   },
   {
-   "group": "Software and IT services",
-   "members": 128,
-   "medianRs": 46.58,
+   "group": "Wholesale",
+   "members": 28,
+   "medianRs": 50.99,
+   "passes": false
+  },
+  {
+   "group": "Airlines",
+   "members": 10,
+   "medianRs": 49.04,
+   "passes": false
+  },
+  {
+   "group": "Industrial machinery",
+   "members": 54,
+   "medianRs": 48.87,
+   "passes": false
+  },
+  {
+   "group": "Chemicals",
+   "members": 10,
+   "medianRs": 47.47,
+   "passes": false
+  },
+  {
+   "group": "Medical devices",
+   "members": 38,
+   "medianRs": 47.16,
    "passes": false
   },
   {
    "group": "Home improvement retail",
    "members": 7,
-   "medianRs": 46.48,
+   "medianRs": 46.75,
+   "passes": false
+  },
+  {
+   "group": "Electric and gas utilities",
+   "members": 62,
+   "medianRs": 46.65,
+   "passes": false
+  },
+  {
+   "group": "Oil and gas production",
+   "members": 29,
+   "medianRs": 46.61,
+   "passes": false
+  },
+  {
+   "group": "Food and beverages",
+   "members": 35,
+   "medianRs": 46.41,
    "passes": false
   },
   {
@@ -250,194 +250,193 @@
    "passes": false
   },
   {
-   "group": "Aerospace and defense",
-   "members": 22,
-   "medianRs": 45.04,
+   "group": "Software and IT services",
+   "members": 129,
+   "medianRs": 45.45,
    "passes": false
   },
   {
-   "group": "Electric and gas utilities",
-   "members": 61,
-   "medianRs": 43.12,
-   "passes": false
-  },
-  {
-   "group": "Media and cable",
-   "members": 14,
-   "medianRs": 42.78,
+   "group": "Steel and metals",
+   "members": 13,
+   "medianRs": 44.97,
    "passes": false
   },
   {
    "group": "Real estate services",
    "members": 8,
-   "medianRs": 42.3,
-   "passes": false
-  },
-  {
-   "group": "Food and beverages",
-   "members": 35,
-   "medianRs": 42.03,
-   "passes": false
-  },
-  {
-   "group": "Paper and packaging",
-   "members": 7,
-   "medianRs": 39.49,
-   "passes": false
-  },
-  {
-   "group": "Banks",
-   "members": 59,
-   "medianRs": 37.44,
+   "medianRs": 41.75,
    "passes": false
   },
   {
    "group": "Construction and engineering",
    "members": 17,
-   "medianRs": 36.14,
+   "medianRs": 40.31,
+   "passes": false
+  },
+  {
+   "group": "Specialty retail",
+   "members": 17,
+   "medianRs": 38.47,
+   "passes": false
+  },
+  {
+   "group": "Media and cable",
+   "members": 14,
+   "medianRs": 37.13,
    "passes": false
   },
   {
    "group": "REITs and trusts",
-   "members": 75,
-   "medianRs": 34.02,
+   "members": 74,
+   "medianRs": 36.21,
+   "passes": false
+  },
+  {
+   "group": "Banks",
+   "members": 59,
+   "medianRs": 34.57,
+   "passes": false
+  },
+  {
+   "group": "Paper and packaging",
+   "members": 7,
+   "medianRs": 33.81,
    "passes": false
   },
   {
    "group": "Autos and parts",
-   "members": 22,
-   "medianRs": 31.38,
+   "members": 21,
+   "medianRs": 30.12,
    "passes": false
   },
   {
    "group": "Homebuilding",
    "members": 11,
-   "medianRs": 31.07,
+   "medianRs": 29.98,
    "passes": false
   },
   {
    "group": "Apparel retail",
    "members": 7,
-   "medianRs": 28.06,
+   "medianRs": 28.27,
    "passes": false
   },
   {
-   "group": "Glass and building materials",
-   "members": 6,
-   "medianRs": 27.55,
+   "group": "Capital markets",
+   "members": 46,
+   "medianRs": 27.34,
    "passes": false
   },
   {
    "group": "Auto retail",
    "members": 12,
-   "medianRs": 27.34,
-   "passes": false
-  },
-  {
-   "group": "Capital markets",
-   "members": 47,
-   "medianRs": 25.67,
+   "medianRs": 26.42,
    "passes": false
   },
   {
    "group": "Telecom",
    "members": 11,
-   "medianRs": 24.16,
+   "medianRs": 25.05,
    "passes": false
   },
   {
-   "group": "Consumer and specialty finance",
-   "members": 26,
-   "medianRs": 20.7,
+   "group": "Glass and building materials",
+   "members": 8,
+   "medianRs": 24.44,
    "passes": false
   },
   {
    "group": "Metal mining",
    "members": 27,
-   "medianRs": 17.52,
+   "medianRs": 22.31,
+   "passes": false
+  },
+  {
+   "group": "Consumer and specialty finance",
+   "members": 26,
+   "medianRs": 18.96,
    "passes": false
   },
   {
    "group": "Nonmetallic mining",
    "members": 6,
-   "medianRs": 17.11,
+   "medianRs": 16.36,
    "passes": false
   }
  ],
  "ready": [],
  "watch": [
   {
-   "sym": "SLAB",
-   "type": "CS",
-   "group": "Semiconductors and components",
-   "path": "main",
-   "rsPct": 88.09,
-   "close": 223.08,
-   "tags": [
-    "results date not checked"
-   ],
-   "clears50M": true,
-   "composite": 67.29,
-   "tightness": 1.27,
-   "distPivot": 0.19,
-   "setup": null,
-   "gb": {
-    "pct": 20.6,
-    "n": 68
-   },
-   "diag": {
-    "rs121": 74.36,
-    "rs6m2w": 2.33,
-    "atr14": 1.21,
-    "sma50": 221.64,
-    "sma200": 216.5,
-    "high52": 223.5,
-    "low52": 125.06,
-    "failingNights": 0
-   },
-   "why": [
-    "Strength: 88.1th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.2% below its 52-week high (limit 25%) and 78.4% above its 52-week low (needs 30%).",
-    "Group: Semiconductors and components ranks 2 of 58 (median strength 82.4); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 20.6% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
-    "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
-   ]
-  },
-  {
    "sym": "ZIM",
    "type": "CS",
    "group": "Shipping",
    "path": "main",
-   "rsPct": 85.28,
-   "close": 30.51,
+   "rsPct": 88.09,
+   "close": 30.97,
    "tags": [
-    "results date not checked",
-    "below $50M a day"
+    "results date not checked"
    ],
-   "clears50M": false,
-   "composite": 60.48,
-   "tightness": 1.08,
-   "distPivot": 1.9,
+   "clears50M": true,
+   "composite": 66.6,
+   "tightness": 1.06,
+   "distPivot": 0.42,
    "setup": null,
    "gb": {
     "pct": 47.1,
     "n": 17
    },
    "diag": {
-    "rs121": 39.05,
-    "rs6m2w": 13.53,
-    "atr14": 0.83,
-    "sma50": 29.42,
-    "sma200": 27.25,
+    "rs121": 46.89,
+    "rs6m2w": 16.2,
+    "atr14": 0.79,
+    "sma50": 29.43,
+    "sma200": 27.27,
     "high52": 31.1,
     "low52": 18.56,
     "failingNights": 0
    },
    "why": [
-    "Strength: 85.3th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.9% below its 52-week high (limit 25%) and 64.4% above its 52-week low (needs 30%).",
-    "Group: Shipping ranks 4 of 58 (median strength 80.9); the 4 strongest groups are traded in the red light.",
+    "Strength: 88.1th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.4% below its 52-week high (limit 25%) and 66.8% above its 52-week low (needs 30%).",
+    "Group: Shipping ranks 1 of 58 (median strength 83.1); the 4 strongest groups are traded in the red light.",
     "Sector breadth: 47.1% of the 17 stocks in Shipping are above their 50-day.",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "SLAB",
+   "type": "CS",
+   "group": "Semiconductors and components",
+   "path": "main",
+   "rsPct": 88.23,
+   "close": 222.3,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 66.33,
+   "tightness": 1.24,
+   "distPivot": 0.54,
+   "setup": null,
+   "gb": {
+    "pct": 13.2,
+    "n": 68
+   },
+   "diag": {
+    "rs121": 75.38,
+    "rs6m2w": 2.33,
+    "atr14": 1.18,
+    "sma50": 221.64,
+    "sma200": 216.58,
+    "high52": 223.5,
+    "low52": 127,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 88.2th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.5% below its 52-week high (limit 25%) and 75% above its 52-week low (needs 30%).",
+    "Group: Semiconductors and components ranks 4 of 58 (median strength 79.5); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 13.2% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
     "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
    ]
   },
@@ -446,34 +445,34 @@
    "type": "CS",
    "group": "Computer hardware",
    "path": "main",
-   "rsPct": 95.28,
-   "close": 397.57,
+   "rsPct": 96.03,
+   "close": 404.58,
    "tags": [
     "results date not checked"
    ],
    "clears50M": true,
-   "composite": 57.17,
-   "tightness": 1.28,
-   "distPivot": 8.04,
+   "composite": 57.62,
+   "tightness": 1.3,
+   "distPivot": 6.42,
    "setup": null,
    "gb": {
     "pct": 33.3,
     "n": 18
    },
    "diag": {
-    "rs121": 92.43,
-    "rs6m2w": 27.69,
-    "atr14": 22.57,
-    "sma50": 367.34,
-    "sma200": 287.61,
+    "rs121": 87.35,
+    "rs6m2w": 28.8,
+    "atr14": 22.93,
+    "sma50": 367.94,
+    "sma200": 288.81,
     "high52": 432.33,
     "low52": 139.57,
     "failingNights": 0
    },
    "why": [
-    "Strength: 95.3th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 8% below its 52-week high (limit 25%) and 184.9% above its 52-week low (needs 30%).",
-    "Group: Computer hardware ranks 1 of 58 (median strength 87.3); the 4 strongest groups are traded in the red light.",
+    "Strength: 96th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 6.4% below its 52-week high (limit 25%) and 189.9% above its 52-week low (needs 30%).",
+    "Group: Computer hardware ranks 2 of 58 (median strength 83); the 4 strongest groups are traded in the red light.",
     "Sector breadth: 33.3% of the 18 stocks in Computer hardware are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
     "Watch: a pattern is forming but the stop would be wider than the setup allows."
    ]
@@ -483,36 +482,38 @@
    "type": "CS",
    "group": "Semiconductors and components",
    "path": "main",
-   "rsPct": 91.51,
-   "close": 295,
+   "rsPct": 90.08,
+   "close": 284.85,
    "tags": [
-    "results date not checked"
+    "results date not checked",
+    "failed qualification 1 night(s)"
    ],
    "clears50M": true,
-   "composite": 54.91,
-   "tightness": 1.53,
-   "distPivot": 7,
+   "composite": 54.05,
+   "tightness": 1.51,
+   "distPivot": 10.2,
    "setup": null,
    "gb": {
-    "pct": 20.6,
+    "pct": 13.2,
     "n": 68
    },
    "diag": {
-    "rs121": 78.78,
+    "rs121": 79.6,
     "rs6m2w": -2.13,
-    "atr14": 17.81,
-    "sma50": 288.34,
-    "sma200": 268.09,
+    "atr14": 17.58,
+    "sma50": 288.61,
+    "sma200": 268.39,
     "high52": 334.03,
-    "low52": 166.53,
-    "failingNights": 0
+    "low52": 168.01,
+    "failingNights": 1
    },
    "why": [
-    "Strength: 91.5th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 11.7% below its 52-week high (limit 25%) and 77.1% above its 52-week low (needs 30%).",
-    "Group: Semiconductors and components ranks 2 of 58 (median strength 82.4); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 20.6% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
-    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+    "Strength: 90.1th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 14.7% below its 52-week high (limit 25%) and 69.5% above its 52-week low (needs 30%).",
+    "Group: Semiconductors and components ranks 4 of 58 (median strength 79.5); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 13.2% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
+    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.5, needs under 0.7); price is 10.2% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
    ]
   },
   {
@@ -520,149 +521,38 @@
    "type": "CS",
    "group": "Shipping",
    "path": "main",
-   "rsPct": 80.9,
-   "close": 331.2,
+   "rsPct": 79.4,
+   "close": 330.65,
    "tags": [
-    "results date not checked"
+    "results date not checked",
+    "failed qualification 1 night(s)"
    ],
    "clears50M": true,
-   "composite": 53.8,
-   "tightness": 1.11,
-   "distPivot": 3.25,
+   "composite": 52.41,
+   "tightness": 1.12,
+   "distPivot": 3.41,
    "setup": null,
    "gb": {
     "pct": 47.1,
     "n": 17
    },
    "diag": {
-    "rs121": 15.37,
-    "rs6m2w": 25.82,
-    "atr14": 12.41,
-    "sma50": 294.16,
-    "sma200": 287.24,
+    "rs121": 20.43,
+    "rs6m2w": 24.35,
+    "atr14": 12.58,
+    "sma50": 296.08,
+    "sma200": 287.27,
     "high52": 356.39,
     "low52": 222.22,
-    "failingNights": 0
-   },
-   "why": [
-    "Strength: 80.9th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 7.1% below its 52-week high (limit 25%) and 49% above its 52-week low (needs 30%).",
-    "Group: Shipping ranks 4 of 58 (median strength 80.9); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 47.1% of the 17 stocks in Shipping are above their 50-day.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.1, needs under 0.7); price is 3.2% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
-   ]
-  },
-  {
-   "sym": "SWKS",
-   "type": "CS",
-   "group": "Semiconductors and components",
-   "path": "main",
-   "rsPct": 85.15,
-   "close": 84.35,
-   "tags": [
-    "results date not checked"
-   ],
-   "clears50M": true,
-   "composite": 51.09,
-   "tightness": 1.16,
-   "distPivot": 9.53,
-   "setup": null,
-   "gb": {
-    "pct": 20.6,
-    "n": 68
-   },
-   "diag": {
-    "rs121": 32.8,
-    "rs6m2w": 22.96,
-    "atr14": 4.9,
-    "sma50": 83.57,
-    "sma200": 70.21,
-    "high52": 93.24,
-    "low52": 51.93,
-    "failingNights": 0
-   },
-   "why": [
-    "Strength: 85.1th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 9.5% below its 52-week high (limit 25%) and 62.4% above its 52-week low (needs 30%).",
-    "Group: Semiconductors and components ranks 2 of 58 (median strength 82.4); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 20.6% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
-    "Watch: a pattern is forming but the stop would be wider than the setup allows."
-   ]
-  },
-  {
-   "sym": "COP",
-   "type": "CS",
-   "group": "Petroleum refining",
-   "path": "main",
-   "rsPct": 82.82,
-   "close": 140,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 49.69,
-   "tightness": 1.02,
-   "distPivot": 9.26,
-   "setup": null,
-   "gb": {
-    "pct": 12.5,
-    "n": 16
-   },
-   "diag": {
-    "rs121": 73.67,
-    "rs6m2w": 12.83,
-    "atr14": 3.54,
-    "sma50": 137.68,
-    "sma200": 124.93,
-    "high52": 154.28,
-    "low52": 88.58,
     "failingNights": 1
    },
    "why": [
-    "Strength: 82.8th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 9.3% below its 52-week high (limit 25%) and 58% above its 52-week low (needs 30%).",
-    "Group: Petroleum refining ranks 6 of 58 (median strength 73.8); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 12.5% of the 16 stocks in Petroleum refining are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
+    "Strength: 79.4th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 7.2% below its 52-week high (limit 25%) and 48.8% above its 52-week low (needs 30%).",
+    "Group: Shipping ranks 1 of 58 (median strength 83.1); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 47.1% of the 17 stocks in Shipping are above their 50-day.",
     "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: a pattern is forming but the stop would be wider than the setup allows."
-   ]
-  },
-  {
-   "sym": "ANET",
-   "type": "CS",
-   "group": "Computer hardware",
-   "path": "main",
-   "rsPct": 81.18,
-   "close": 195.71,
-   "tags": [
-    "results date not checked"
-   ],
-   "clears50M": true,
-   "composite": 48.71,
-   "tightness": 1.32,
-   "distPivot": 9.98,
-   "setup": null,
-   "gb": {
-    "pct": 33.3,
-    "n": 18
-   },
-   "diag": {
-    "rs121": 29.22,
-    "rs6m2w": 31.97,
-    "atr14": 14.34,
-    "sma50": 189.63,
-    "sma200": 169.69,
-    "high52": 217.41,
-    "low52": 115.42,
-    "failingNights": 0
-   },
-   "why": [
-    "Strength: 81.2th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 10% below its 52-week high (limit 25%) and 69.6% above its 52-week low (needs 30%).",
-    "Group: Computer hardware ranks 1 of 58 (median strength 87.3); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 33.3% of the 18 stocks in Computer hardware are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
-    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.1, needs under 0.7); price is 3.4% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
    ]
   },
   {
@@ -670,52 +560,128 @@
    "type": "CS",
    "group": "Shipping",
    "path": "main",
-   "rsPct": 80.22,
-   "close": 45.55,
+   "rsPct": 83.09,
+   "close": 45.97,
    "tags": [
     "results date not checked"
    ],
    "clears50M": true,
-   "composite": 48.13,
+   "composite": 49.86,
    "tightness": 2.14,
-   "distPivot": 10.74,
+   "distPivot": 9.92,
    "setup": null,
    "gb": {
     "pct": 47.1,
     "n": 17
    },
    "diag": {
-    "rs121": 3.41,
-    "rs6m2w": 2.46,
-    "atr14": 2.17,
-    "sma50": 38.52,
-    "sma200": 37.99,
+    "rs121": 7.08,
+    "rs6m2w": 4.66,
+    "atr14": 2.2,
+    "sma50": 38.73,
+    "sma200": 38.03,
     "high52": 51.03,
     "low52": 33.21,
     "failingNights": 0
    },
    "why": [
-    "Strength: 80.2th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 10.7% below its 52-week high (limit 25%) and 37.2% above its 52-week low (needs 30%).",
-    "Group: Shipping ranks 4 of 58 (median strength 80.9); the 4 strongest groups are traded in the red light.",
+    "Strength: 83.1th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 9.9% below its 52-week high (limit 25%) and 38.4% above its 52-week low (needs 30%).",
+    "Group: Shipping ranks 1 of 58 (median strength 83.1); the 4 strongest groups are traded in the red light.",
     "Sector breadth: 47.1% of the 17 stocks in Shipping are above their 50-day.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 2.1, needs under 0.7); price is 10.7% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 2.1, needs under 0.7); price is 9.9% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "ANET",
+   "type": "CS",
+   "group": "Computer hardware",
+   "path": "main",
+   "rsPct": 82.55,
+   "close": 198.88,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 49.53,
+   "tightness": 1.29,
+   "distPivot": 8.52,
+   "setup": null,
+   "gb": {
+    "pct": 33.3,
+    "n": 18
+   },
+   "diag": {
+    "rs121": 28.12,
+    "rs6m2w": 31.67,
+    "atr14": 13.72,
+    "sma50": 189.5,
+    "sma200": 169.98,
+    "high52": 217.41,
+    "low52": 115.42,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 82.5th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 8.5% below its 52-week high (limit 25%) and 72.3% above its 52-week low (needs 30%).",
+    "Group: Computer hardware ranks 2 of 58 (median strength 83); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 33.3% of the 18 stocks in Computer hardware are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "SWKS",
+   "type": "CS",
+   "group": "Semiconductors and components",
+   "path": "main",
+   "rsPct": 67.49,
+   "close": 77.3,
+   "tags": [
+    "results date not checked",
+    "failed qualification 1 night(s)"
+   ],
+   "clears50M": true,
+   "composite": 40.49,
+   "tightness": 1.29,
+   "distPivot": 17.1,
+   "setup": null,
+   "gb": {
+    "pct": 13.2,
+    "n": 68
+   },
+   "diag": {
+    "rs121": 29.38,
+    "rs6m2w": 22.15,
+    "atr14": 5.22,
+    "sma50": 83.31,
+    "sma200": 70.28,
+    "high52": 93.24,
+    "low52": 51.93,
+    "failingNights": 1
+   },
+   "why": [
+    "Strength: 67.5th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 17.1% below its 52-week high (limit 25%) and 48.9% above its 52-week low (needs 30%).",
+    "Group: Semiconductors and components ranks 4 of 58 (median strength 79.5); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 13.2% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
+    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.3, needs under 0.7); price is 17.1% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
    ]
   }
  ],
  "noGroup": {
-  "qualified": 0
+  "qualified": 1
  },
  "thinGroup": {
   "qualified": 4
  },
- "qualifiedTotal": 9,
+ "qualifiedTotal": 8,
  "notes": [
   "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
   "Composite weights 60/25/15 signed off 16 Oct 2026; settings frozen (US-SCAN-1), forward-test clock running."
  ],
  "source": "massive",
- "regimeDate": "2026-12-01",
+ "regimeDate": "2026-12-02",
  "sicCovered": 2407
 }
