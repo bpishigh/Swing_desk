@@ -103,7 +103,8 @@ async function fetchActions() {
       if (c.length) cookie = [cookie, ...c].filter(Boolean).join('; ');
     } catch { /* continue without a cookie */ }
   }
-  const from = new Date(Date.parse(D) - 370 * 864e5).toISOString().slice(0, 10).split('-').reverse().join('-');
+  // 45 days, not 370: the stored list only needs the rows since its last refresh (merged and de-duplicated below), and the long request times out from the runner
+  const from = new Date(Date.parse(D) - 45 * 864e5).toISOString().slice(0, 10).split('-').reverse().join('-');
   const to = D.split('-').reverse().join('-');
   for (let a = 0; a < 3; a++) {
     let r; try { r = await fetch(`https://www.nseindia.com/api/corporates-corporateActions?index=equities&from_date=${from}&to_date=${to}`, { headers: a === 0 ? { 'user-agent': H['user-agent'], accept: 'application/json', 'accept-language': 'en-US,en;q=0.9' } : { ...H, cookie, referer: 'https://www.nseindia.com/companies-listing/corporate-filings-actions' }, signal: AbortSignal.timeout(25000) }); } catch (e) { lastStatus = `error ${e.cause?.code || e.name}`; await sleep(2000 * (a + 1)); continue; }
