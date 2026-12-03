@@ -1,8 +1,8 @@
 {
- "asOf": "2026-11-23",
+ "asOf": "2026-12-01",
  "source": "Nasdaq earnings-date (estimates)",
  "dates": {
-  "TGT": {
+  "SLAB": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -12,20 +12,36 @@
    "sessions": null,
    "inWindow": null
   },
-  "TXN": {
+  "PANW": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "KSS": {
-   "date": "2026-11-24",
-   "sessions": 1,
-   "inWindow": true
+  "TXN": {
+   "date": "2027-01-26",
+   "sessions": 39,
+   "inWindow": false,
+   "estimated": true
   },
-  "DLTR": {
-   "date": "2026-11-24",
-   "sessions": 1,
-   "inWindow": true
+  "RCL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SWKS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ANET": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "BIP": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
   }
  }
 }
