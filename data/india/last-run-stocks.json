@@ -1,40 +1,11 @@
 {
- "ts": "2026-12-03T14:08:05.167Z",
- "date": "2026-12-03",
- "status": "written",
- "fetched": [
-  "2026-12-03"
- ],
+ "ts": "2026-12-03T18:32:38.522Z",
+ "date": "2026-12-04",
+ "status": "file for 2026-12-04 not published yet",
+ "fetched": [],
  "skipped": [],
- "notPublished": false,
+ "notPublished": true,
  "sessionsStored": 278,
- "stocks": 2966,
- "flags": [
-  "corporate-actions list not refreshed: corporate-actions list unavailable (error TimeoutError) (using the stored list)",
-  "circular list not refreshed: fetch failed (using the stored circulars)",
-  "2446 of 2966 stocks have a 200 SMA; 2675 have a warm EMA",
-  "corporate actions: 101 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 3 unresolved (averages omitted), 1 older than the averages now reach",
-  "NSE circulars: 50 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
- ],
- "circulars": {
-  "checked": 0,
-  "newlyRead": 0,
-  "unreadable": [],
-  "errors": 0,
-  "problem": "circular list not refreshed: fetch failed (using the stored circulars)"
- },
- "derivation": {
-  "tried": 4,
-  "derived": [],
-  "failed": [
-   "DCMSRIND 2025-12-26: Dhan page not found",
-   "VGL 2026-11-27: Dhan page not found",
-   "INTERARCH 2026-11-30: Dhan page not found",
-   "BONLON-RE 2026-12-03: Dhan page not found"
-  ]
- },
- "circularProblems": [],
- "newUnresolved": [
-  "BONLON-RE|2026-12-03"
- ]
+ "stocks": 0,
+ "flags": []
 }
