@@ -1,11 +1,34 @@
 {
- "ts": "2026-12-03T18:39:41.970Z",
- "date": "2026-12-04",
- "status": "file for 2026-12-04 not published yet",
+ "ts": "2026-12-03T18:44:22.700Z",
+ "date": "2026-12-03",
+ "status": "written",
  "fetched": [],
  "skipped": [],
- "notPublished": true,
+ "notPublished": false,
  "sessionsStored": 278,
- "stocks": 0,
- "flags": []
+ "stocks": 2966,
+ "flags": [
+  "corporate-actions list not refreshed: corporate-actions list unavailable (403) (using the stored list)",
+  "circular list not refreshed: circular list unavailable for 2026-11-10 to 2026-11-24 (using the stored circulars)",
+  "2448 of 2966 stocks have a 200 SMA; 2677 have a warm EMA",
+  "corporate actions: 103 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 1 unresolved (averages omitted), 1 older than the averages now reach",
+  "NSE circulars: 50 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
+ ],
+ "circulars": {
+  "checked": 0,
+  "newlyRead": 0,
+  "unreadable": [],
+  "errors": 0,
+  "problem": "circular list not refreshed: circular list unavailable for 2026-11-10 to 2026-11-24 (using the stored circulars)"
+ },
+ "derivation": {
+  "tried": 0,
+  "derived": [],
+  "failed": [
+   "DCMSRIND 2025-12-26: no company name",
+   "BONLON-RE 2026-12-03: no company name"
+  ]
+ },
+ "circularProblems": [],
+ "newUnresolved": []
 }
