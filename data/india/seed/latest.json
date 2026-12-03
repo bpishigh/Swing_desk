@@ -1,0 +1,208 @@
+{
+ "id": "seed-2026",
+ "market": "in",
+ "asOf": "2026-12-03",
+ "state": "running",
+ "entryDate": "2026-12-02",
+ "horizon": "5 years, no rebalancing, entry at the first close after the signal date",
+ "d": "2026-12-03",
+ "n": 25,
+ "mean": -0.0062,
+ "median": -0.0097,
+ "best": 0.026,
+ "worst": -0.03,
+ "ge2x": 0,
+ "ge3x": 0,
+ "ge5x": 0,
+ "lose50": 0,
+ "bench": -0.0002,
+ "placeboMedian": -0.0078,
+ "placeboP5": -0.0146,
+ "placeboP95": -0.0015,
+ "cohortPercentile": 0.663,
+ "years": 0,
+ "monthsRead": 1,
+ "confidence": 0.5,
+ "ownDrawdown": 0,
+ "maxDrawdown": 0,
+ "trailing6VsIndex": null,
+ "trail6Behind": false,
+ "killStatus": "OK",
+ "names": [
+  {
+   "sym": "EICHERMOT",
+   "rank": 1,
+   "score": 0.826,
+   "ratio": 0.968,
+   "ret": 0.0089
+  },
+  {
+   "sym": "TCS",
+   "rank": 2,
+   "score": 0.8,
+   "ratio": 0.79,
+   "ret": -0.0088
+  },
+  {
+   "sym": "HEROMOTOCO",
+   "rank": 4,
+   "score": 0.792,
+   "ratio": 0.858,
+   "ret": 0.0015
+  },
+  {
+   "sym": "CAMS",
+   "rank": 6,
+   "score": 0.784,
+   "ratio": 0.877,
+   "ret": 0.0003
+  },
+  {
+   "sym": "GVT&D",
+   "rank": 7,
+   "score": 0.783,
+   "ratio": 0.805,
+   "ret": 0.0127
+  },
+  {
+   "sym": "SJS",
+   "rank": 8,
+   "score": 0.779,
+   "ratio": 0.82,
+   "ret": 0.0036
+  },
+  {
+   "sym": "AFFLE",
+   "rank": 9,
+   "score": 0.774,
+   "ratio": 0.896,
+   "ret": -0.0063
+  },
+  {
+   "sym": "POLYCAB",
+   "rank": 10,
+   "score": 0.772,
+   "ratio": 0.752,
+   "ret": -0.0042
+  },
+  {
+   "sym": "TIPSMUSIC",
+   "rank": 11,
+   "score": 0.765,
+   "ratio": 0.934,
+   "ret": 0.0263
+  },
+  {
+   "sym": "BSE",
+   "rank": 13,
+   "score": 0.761,
+   "ratio": 0.927,
+   "ret": 0.0274
+  },
+  {
+   "sym": "OFSS",
+   "rank": 14,
+   "score": 0.757,
+   "ratio": 0.774,
+   "ret": -0.0201
+  },
+  {
+   "sym": "TRENT",
+   "rank": 16,
+   "score": 0.752,
+   "ratio": 0.994,
+   "ret": -0.0014
+  },
+  {
+   "sym": "COLPAL",
+   "rank": 17,
+   "score": 0.746,
+   "ratio": 0.785,
+   "ret": -0.0114
+  },
+  {
+   "sym": "HCLTECH",
+   "rank": 18,
+   "score": 0.736,
+   "ratio": 0.829,
+   "ret": -0.0118
+  },
+  {
+   "sym": "BOSCHLTD",
+   "rank": 22,
+   "score": 0.727,
+   "ratio": 1,
+   "ret": -0.0073
+  },
+  {
+   "sym": "GLAXO",
+   "rank": 23,
+   "score": 0.725,
+   "ratio": 0.923,
+   "ret": 0.0332
+  },
+  {
+   "sym": "TDPOWERSYS",
+   "rank": 24,
+   "score": 0.72,
+   "ratio": 0.82,
+   "ret": 0.0362
+  },
+  {
+   "sym": "LALPATHLAB",
+   "rank": 25,
+   "score": 0.711,
+   "ratio": 0.98,
+   "ret": 0.0011
+  },
+  {
+   "sym": "MARICO",
+   "rank": 26,
+   "score": 0.71,
+   "ratio": 1,
+   "ret": 0.0155
+  },
+  {
+   "sym": "CDSL",
+   "rank": 27,
+   "score": 0.709,
+   "ratio": 0.9,
+   "ret": 0.0037
+  },
+  {
+   "sym": "PIDILITIND",
+   "rank": 29,
+   "score": 0.701,
+   "ratio": 0.94,
+   "ret": -0.0014
+  },
+  {
+   "sym": "LUPIN",
+   "rank": 30,
+   "score": 0.699,
+   "ratio": 0.856,
+   "ret": -0.0097
+  },
+  {
+   "sym": "LTTS",
+   "rank": 31,
+   "score": 0.698,
+   "ratio": 0.938,
+   "ret": -0.0001
+  },
+  {
+   "sym": "ACUTAAS",
+   "rank": 32,
+   "score": 0.694,
+   "ratio": 1,
+   "ret": 0.0133
+  },
+  {
+   "sym": "PERSISTENT",
+   "rank": 33,
+   "score": 0.693,
+   "ratio": 0.958,
+   "ret": -0.0057
+  }
+ ]
+}

@@ -629,5 +629,32 @@
   "HDBFS"
  ],
  "bookAsOf": "2026-12-01",
- "history": []
+ "history": [
+  {
+   "d": "2026-12-03",
+   "n": 25,
+   "mean": -0.0062,
+   "median": -0.0097,
+   "best": 0.026,
+   "worst": -0.03,
+   "ge2x": 0,
+   "ge3x": 0,
+   "ge5x": 0,
+   "lose50": 0,
+   "bench": -0.0002,
+   "placeboMedian": -0.0078,
+   "placeboP5": -0.0146,
+   "placeboP95": -0.0015,
+   "cohortPercentile": 0.663,
+   "years": 0,
+   "monthsRead": 1,
+   "confidence": 0.5,
+   "ownDrawdown": 0,
+   "maxDrawdown": 0,
+   "trailing6VsIndex": null,
+   "trail6Behind": false,
+   "killStatus": "OK"
+  }
+ ],
+ "entryDate": "2026-12-02"
 }
