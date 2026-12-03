@@ -33,6 +33,11 @@
    "date": "2026-12-01",
    "sym": "ETN",
    "width": 0.1671
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "NLY",
+   "width": 0.0843
   }
  ],
  "slipCum": 0,
@@ -42,7 +47,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-01",
+ "lastStep": "2026-12-02",
  "blocks": {},
  "gaps": [],
  "cashCarried": 0,
@@ -93,6 +98,16 @@
    "value": 504257,
    "ceoCfo": false,
    "lagDays": 5,
+   "distinct30": 1,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "NLY",
+   "value": 875000,
+   "ceoCfo": false,
+   "lagDays": 1,
    "distinct30": 1,
    "taken": false,
    "why": "stop too wide"

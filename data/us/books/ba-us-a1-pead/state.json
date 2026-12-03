@@ -18,6 +18,11 @@
    "date": "2026-11-24",
    "sym": "COR",
    "width": 0.0857
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "MDT",
+   "width": 0.0859
   }
  ],
  "slipCum": 0,
@@ -27,7 +32,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-01",
+ "lastStep": "2026-12-02",
  "blocks": {},
  "gaps": [],
  "cashCarried": 0,
@@ -546,7 +551,8 @@
    "2026-11-24": 96.3889,
    "2026-11-25": 97.13,
    "2026-11-30": 99.508,
-   "2026-12-01": 100.7112
+   "2026-12-01": 100.7112,
+   "2026-12-02": 101.0838
   }
  },
  "signalLog": [
@@ -571,6 +577,17 @@
    "taken": false,
    "why": "stop too wide",
    "gapDays": 20
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "MDT",
+   "sue": 7.08,
+   "epsChange": 1.1300000000000001,
+   "reaction": 0.0156,
+   "volRatio": 0.95,
+   "taken": false,
+   "why": "stop too wide",
+   "gapDays": 8
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "source": "Nasdaq earnings-date (estimates)",
  "dates": {
-  "SLAB": {
+  "ZIM": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "ZIM": {
+  "SLAB": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -19,7 +19,7 @@
   },
   "TXN": {
    "date": "2027-01-26",
-   "sessions": 39,
+   "sessions": 38,
    "inWindow": false,
    "estimated": true
   },
@@ -28,7 +28,7 @@
    "sessions": null,
    "inWindow": null
   },
-  "SWKS": {
+  "BIP": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -38,7 +38,7 @@
    "sessions": null,
    "inWindow": null
   },
-  "BIP": {
+  "SWKS": {
    "date": null,
    "sessions": null,
    "inWindow": null

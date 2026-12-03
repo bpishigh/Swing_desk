@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "startDate": "2026-10-15",
  "version": "PAPER-1",
  "official": {
@@ -12,22 +12,22 @@
   "winRate": 1
  },
  "capwaived": {
-  "orders": 25,
-  "open": 2,
-  "pending": 2,
-  "notFilled": 10,
+  "orders": 26,
+  "open": 3,
+  "pending": 1,
+  "notFilled": 11,
   "closed": 11,
   "meanR": -0.5362942217303585,
   "winRate": 0.36363636363636365
  },
  "comparator": {
   "orders": 19,
-  "open": 1,
-  "pending": 2,
+  "open": 2,
+  "pending": 0,
   "notFilled": 2,
-  "closed": 14,
-  "meanR": -0.6055089575913025,
-  "winRate": 0.35714285714285715
+  "closed": 15,
+  "meanR": -0.6362508891541813,
+  "winRate": 0.3333333333333333
  },
  "light": "red",
  "newOrdersTonight": [
@@ -35,41 +35,10 @@
    "stream": "capwaived",
    "sym": "SLAB",
    "setup": "4",
-   "trigger": 223.61,
-   "stop": 220.57,
+   "trigger": 223.5,
+   "stop": 220.54,
    "tags": [
     "inside base",
-    "room fail"
-   ]
-  },
-  {
-   "stream": "comparator",
-   "sym": "SLAB",
-   "setup": "4",
-   "trigger": 223.08,
-   "stop": 220.17,
-   "tags": [
-    "room fail"
-   ]
-  },
-  {
-   "stream": "capwaived",
-   "sym": "ZIM",
-   "setup": "4",
-   "trigger": 30.6,
-   "stop": 28.96,
-   "tags": [
-    "room fail"
-   ]
-  },
-  {
-   "stream": "comparator",
-   "sym": "SWKS",
-   "setup": "4",
-   "trigger": 84.35,
-   "stop": 74.98,
-   "tags": [
-    "over cap",
     "room fail"
    ]
   }
@@ -95,6 +64,20 @@
    "setup": "4",
    "entry": 140,
    "stop": 131.76
+  },
+  {
+   "stream": "comparator",
+   "sym": "SLAB",
+   "setup": "4",
+   "entry": 222.3,
+   "stop": 220.17
+  },
+  {
+   "stream": "capwaived",
+   "sym": "ZIM",
+   "setup": "4",
+   "entry": 30.6,
+   "stop": 28.96
   }
  ]
 }
