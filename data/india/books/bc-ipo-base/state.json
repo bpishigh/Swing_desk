@@ -23,6 +23,21 @@
    "date": "2026-12-02",
    "sym": "TECHNOCRAF",
    "width": 0.1546
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "CMPDI",
+   "width": 0.1076
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "AONESTEELS",
+   "width": 0.1523
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SUDEEPPHRM",
+   "width": 0.1348
   }
  ],
  "slipCum": 0,
@@ -32,8 +47,8 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-02",
- "lastNavDate": "2026-11-30",
+ "lastStep": "2026-12-03",
+ "lastNavDate": "2026-12-01",
  "signalLog": [
   {
    "date": "2026-11-30",
@@ -56,6 +71,30 @@
    "sym": "TECHNOCRAF",
    "sessions": 73,
    "volRatio": 2.07,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "CMPDI",
+   "sessions": 167,
+   "volRatio": 30.67,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "AONESTEELS",
+   "sessions": 41,
+   "volRatio": 4.82,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SUDEEPPHRM",
+   "sessions": 249,
+   "volRatio": 2.29,
    "taken": false,
    "why": "stop too wide"
   }

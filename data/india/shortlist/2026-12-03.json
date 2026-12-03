@@ -1,0 +1,33 @@
+{
+ "signalDate": "2026-12-03",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "AUROPHARMA",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1883.76,
+   "limit": 1902.6,
+   "stop": 1787.9,
+   "atrPct": 2.22
+  },
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1802.97,
+   "limit": 1821,
+   "stop": 1623,
+   "atrPct": 4.18
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4320.5,
+   "limit": 4363.7,
+   "stop": 4029.1,
+   "atrPct": 4.12
+  }
+ ]
+}

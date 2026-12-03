@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 0,
+  "cash": 2.4043084157425025,
   "shares": {
    "CUPID": 0.011590525541841498,
    "TFCILTD": 0.021820655411204752,
@@ -27,7 +27,6 @@
    "KALYANKJIL": 0.007145431311295888,
    "GLENMARK": 0.0008365991564312643,
    "KOTAKBANK": 0.00972491957341199,
-   "FEDERALBNK": 0.006723023954145861,
    "PNB": 0.03351207284997772,
    "PAYTM": 0.0028177191297627004,
    "NYKAA": 0.004967309662071944,
@@ -590,7 +589,6 @@
    "KALYANKJIL": 703.5,
    "GLENMARK": 2904.5,
    "KOTAKBANK": 516.9,
-   "FEDERALBNK": 337,
    "PNB": 150,
    "PAYTM": 1784,
    "NYKAA": 354.4,
@@ -603,32 +601,31 @@
    "TFCILTD": 174.94,
    "LAURUSLABS": 2571.4,
    "STLTECH": 674.65,
-   "DIVISLAB": 12450,
-   "ATHERENERG": 1955,
-   "WELSPUNLIV": 288.75,
-   "WELCORP": 2375,
+   "DIVISLAB": 12681,
+   "ATHERENERG": 1978,
+   "WELSPUNLIV": 291.05,
+   "WELCORP": 2385.9,
    "SAILIFE": 1877.5,
-   "SONACOMS": 939.55,
+   "SONACOMS": 969,
    "SKYGOLD": 950.4,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
    "NAVINFLUOR": 10910,
    "BOSCHLTD": 53810,
-   "ACUTAAS": 4135,
-   "MCX": 3990,
-   "AUROPHARMA": 1858,
+   "ACUTAAS": 4190,
+   "MCX": 4070,
+   "AUROPHARMA": 1878.4,
    "INDHOTEL": 921,
    "SYRMA": 1624.5,
    "KALYANKJIL": 710.95,
-   "GLENMARK": 2912.4,
+   "GLENMARK": 2932,
    "KOTAKBANK": 519.35,
-   "FEDERALBNK": 377.6,
    "PNB": 150,
    "PAYTM": 1784,
    "NYKAA": 365.2,
-   "ETERNAL": 373.6,
+   "ETERNAL": 375.95,
    "STYLEBAAZA": 552.55,
-   "AEGISLOG": 1344.8
+   "AEGISLOG": 1372.4
   },
   "startedFill": "2026-11-03"
  },
@@ -807,6 +804,10 @@
   {
    "d": "2026-12-02",
    "v": 100.8581
+  },
+  {
+   "d": "2026-12-03",
+   "v": 100.9518
   }
  ],
  "monthly": {
@@ -815,8 +816,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-02",
-   "v": 100.8581
+   "d": "2026-12-03",
+   "v": 100.9518
   }
  },
  "stops": [
@@ -995,14 +996,17 @@
    "entry": 1244.7,
    "price": 1161,
    "ret": -0.0672
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "FEDERALBNK",
-   "on": "2026-12-02"
+   "signalDate": "2026-12-02",
+   "fillDate": "2026-12-03",
+   "entry": 337,
+   "price": 358.25,
+   "ret": 0.0631
   }
  ],
- "stopChecked": "2026-12-02",
+ "stopQueue": [],
+ "stopChecked": "2026-12-03",
  "gone": []
 }

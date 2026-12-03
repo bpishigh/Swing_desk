@@ -1,49 +1,65 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 100,
- "pos": {},
- "lastValue": {},
- "pending": {
-  "signalDate": "2026-12-02",
-  "buys": [
-   {
-    "sym": "ARIS",
-    "value": 536116088.9269999,
-    "stop": 0.35
-   },
-   {
-    "sym": "DBOL",
-    "value": 52918372.149500005,
-    "stop": 0.35
-   },
-   {
-    "sym": "RKFORGE",
-    "value": 786984308.4799999,
-    "stop": 0.35
-   },
-   {
-    "sym": "SANGAMIND",
-    "value": 91876104.8475,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
+ "cash": 92.01378418970049,
+ "pos": {
+  "ARIS": {
+   "sh": 0.009614457831325302,
+   "entry": 207.5,
+   "entryDate": "2026-12-03",
+   "high": 207.5,
+   "stop": 0.35
+  },
+  "DBOL": {
+   "sh": 0.012155977299078538,
+   "entry": 163.87,
+   "entryDate": "2026-12-03",
+   "high": 163.87,
+   "stop": 0.35
+  },
+  "RKFORGE": {
+   "sh": 0.002466007416563659,
+   "entry": 809,
+   "entryDate": "2026-12-03",
+   "high": 817.75,
+   "stop": 0.35
+  },
+  "SANGAMIND": {
+   "sh": 0.0027475862068965518,
+   "entry": 725,
+   "entryDate": "2026-12-03",
+   "high": 727.4,
+   "stop": 0.35
+  }
  },
+ "lastValue": {
+  "ARIS": 536116088.9269999,
+  "DBOL": 52918372.149500005,
+  "RKFORGE": 786984308.4799999,
+  "SANGAMIND": 91876104.8475
+ },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
- "daily": [],
+ "daily": [
+  {
+   "d": "2026-12-03",
+   "v": 99.8639,
+   "vs": 99.8559,
+   "x": 0.0786
+  }
+ ],
  "skipped": [],
- "slipCum": 0,
+ "slipCum": 0.008,
  "cashDays": {
-  "credited": 0,
+  "credited": 1,
   "missing": 0
  },
- "started": null,
+ "started": "2026-12-03",
  "lastSignal": "2026-12-02",
- "lastStep": "2026-12-02",
+ "lastStep": "2026-12-03",
  "weight": 0.02,
- "lastNavDate": "2026-11-30",
+ "lastNavDate": "2026-12-01",
  "signalLog": [
   {
    "date": "2026-12-02",
@@ -72,6 +88,37 @@
    "ret126": 0.37,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "ARIS",
+   "ret126": 0.733,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "RKFORGE",
+   "ret126": 0.437,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "DBOL",
+   "ret126": 0.392,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SANGAMIND",
+   "ret126": 0.38,
+   "taken": false,
+   "why": "already held"
   }
- ]
+ ],
+ "costs": {
+  "2026-12": 0.026000000000000002
+ }
 }

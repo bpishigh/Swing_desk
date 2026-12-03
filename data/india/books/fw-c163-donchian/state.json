@@ -166,7 +166,19 @@
   "IOC": 1505432984.26,
   "HDFCBANK": 22670187551.5
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-03",
+  "buys": [
+   {
+    "sym": "SONACOMS",
+    "value": 1640515750.8249998,
+    "stop": 0.0797832817337461
+   }
+  ],
+  "sells": [
+   "INDUSTOWER"
+  ]
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -250,6 +262,12 @@
    "d": "2026-12-02",
    "v": 101.0547,
    "vs": 100.9547,
+   "x": 1
+  },
+  {
+   "d": "2026-12-03",
+   "v": 100.5943,
+   "vs": 100.4943,
    "x": 1
   }
  ],
@@ -343,17 +361,27 @@
    "date": "2026-11-11",
    "sym": "HDFCAMC",
    "width": 0.0846
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "ACUTAAS",
+   "width": 0.1013
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "WELSPUNLIV",
+   "width": 0.1332
   }
  ],
  "slipCum": 0.10000000000000002,
  "cashDays": {
-  "credited": 13,
+  "credited": 14,
   "missing": 1
  },
  "started": "2026-11-12",
- "lastSignal": "2026-11-11",
- "lastStep": "2026-12-02",
- "lastNavDate": "2026-11-30",
+ "lastSignal": "2026-12-03",
+ "lastStep": "2026-12-03",
+ "lastNavDate": "2026-12-01",
  "costs": {
   "2026-11": 0.1750000000000001
  }

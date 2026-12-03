@@ -2904,7 +2904,11 @@
    "run": -0.0232,
    "rea": -0.0104,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0416,
+   "m": 0.0516,
+   "done": true
   },
   "ANTHEM|2026-11-03": {
    "s": "ANTHEM",
@@ -3172,7 +3176,11 @@
    "run": -0.0231,
    "rea": 0.0528,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0687,
+   "m": 0.0516,
+   "done": true
   },
   "CEMPRO|2026-11-05": {
    "s": "CEMPRO",
@@ -3192,7 +3200,11 @@
    "run": 0.0208,
    "rea": 0.0205,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0836,
+   "m": 0.0516,
+   "done": true
   },
   "CHAMBLFERT|2026-11-03": {
    "s": "CHAMBLFERT",
@@ -3212,7 +3224,11 @@
    "run": 0.0241,
    "rea": 0.0082,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0358,
+   "m": 0.0516,
+   "done": true
   },
   "CLEANMAX|2026-11-03": {
    "s": "CLEANMAX",
@@ -3232,7 +3248,11 @@
    "run": -0.0553,
    "rea": -0.104,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0252,
+   "m": 0.0516,
+   "done": true
   },
   "CONCOR|2026-11-02": {
    "s": "CONCOR",
@@ -3242,7 +3262,11 @@
    "run": -0.0291,
    "rea": -0.0118,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0278,
+   "m": 0.0516,
+   "done": true
   },
   "CUMMINSIND|2026-11-04": {
    "s": "CUMMINSIND",
@@ -3262,7 +3286,11 @@
    "run": -0.0978,
    "rea": 0.0145,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.167,
+   "m": 0.0516,
+   "done": true
   },
   "DABUR|2026-11-04": {
    "s": "DABUR",
@@ -3296,7 +3324,11 @@
    "run": 0.0344,
    "rea": -0.0466,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0506,
+   "m": 0.0516,
+   "done": true
   },
   "DIXON|2026-10-30": {
    "s": "DIXON",
@@ -3374,7 +3406,11 @@
    "run": -0.0111,
    "rea": -0.0777,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.074,
+   "m": 0.0516,
+   "done": true
   },
   "EXIDEIND|2026-11-04": {
    "s": "EXIDEIND",
@@ -3530,7 +3566,11 @@
    "run": 0.0782,
    "rea": -0.0748,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0392,
+   "m": 0.0516,
+   "done": true
   },
   "GRAPHITE|2026-11-03": {
    "s": "GRAPHITE",
@@ -3624,7 +3664,11 @@
    "run": 0.0504,
    "rea": 0.0066,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0916,
+   "m": 0.0516,
+   "done": true
   },
   "IOC|2026-10-30": {
    "s": "IOC",
@@ -3746,7 +3790,11 @@
    "run": -0.0303,
    "rea": -0.065,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0823,
+   "m": 0.0516,
+   "done": true
   },
   "KIRLOSENG|2026-11-04": {
    "s": "KIRLOSENG",
@@ -3894,7 +3942,11 @@
    "run": 0.0589,
    "rea": 0.0734,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-03",
+   "r": 0.0693,
+   "m": 0.0516,
+   "done": true
   },
   "MAXHEALTH|2026-10-30": {
    "s": "MAXHEALTH",
@@ -3952,7 +4004,11 @@
    "run": -0.0296,
    "rea": 0.025,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0014,
+   "m": 0.0516,
+   "done": true
   },
   "NCC|2026-11-05": {
    "s": "NCC",
@@ -3992,7 +4048,11 @@
    "run": -0.0489,
    "rea": -0.0143,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0024,
+   "m": 0.0516,
+   "done": true
   },
   "NLCINDIA|2026-11-04": {
    "s": "NLCINDIA",
@@ -4026,7 +4086,11 @@
    "run": 0.0491,
    "rea": -0.0079,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0148,
+   "m": 0.0516,
+   "done": true
   },
   "NH|2026-10-30": {
    "s": "NH",
@@ -4050,7 +4114,11 @@
    "run": 0.0319,
    "rea": -0.0151,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0466,
+   "m": 0.0516,
+   "done": true
   },
   "NAVINFLUOR|2026-10-30": {
    "s": "NAVINFLUOR",
@@ -4108,7 +4176,11 @@
    "run": -0.0594,
    "rea": -0.0279,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0569,
+   "m": 0.0516,
+   "done": true
   },
   "PIIND|2026-11-04": {
    "s": "PIIND",
@@ -4128,7 +4200,11 @@
    "run": 0.0247,
    "rea": 0.022,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-03",
+   "r": 0.1015,
+   "m": 0.0516,
+   "done": true
   },
   "PHOENIXLTD|2026-10-30": {
    "s": "PHOENIXLTD",
@@ -4192,7 +4268,11 @@
    "run": 0.1046,
    "rea": -0.0452,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.021,
+   "m": 0.0516,
+   "done": true
   },
   "PRESTIGE|2026-11-05": {
    "s": "PRESTIGE",
@@ -4222,7 +4302,11 @@
    "run": 0.0216,
    "rea": -0.0019,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0766,
+   "m": 0.0516,
+   "done": true
   },
   "REDINGTON|2026-11-04": {
    "s": "REDINGTON",
@@ -4338,7 +4422,11 @@
    "run": -0.0458,
    "rea": -0.0507,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0852,
+   "m": 0.0516,
+   "done": true
   },
   "SCHNEIDER|2026-11-05": {
    "s": "SCHNEIDER",
@@ -4368,7 +4456,11 @@
    "run": 0.0491,
    "rea": 0.0241,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-03",
+   "r": 0.1187,
+   "m": 0.0516,
+   "done": true
   },
   "SIGNATURE|2026-11-05": {
    "s": "SIGNATURE",
@@ -4470,7 +4562,11 @@
    "run": -0.0148,
    "rea": 0.016,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": -0.0366,
+   "m": 0.0516,
+   "done": true
   },
   "TATAINVEST|2026-11-02": {
    "s": "TATAINVEST",
@@ -4480,7 +4576,11 @@
    "run": -0.0348,
    "rea": -0.0422,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.1098,
+   "m": 0.0516,
+   "done": true
   },
   "TEGA|2026-11-05": {
    "s": "TEGA",
@@ -4574,7 +4674,11 @@
    "run": 0.0023,
    "rea": 0.0991,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.016,
+   "m": 0.0516,
+   "done": true
   },
   "TIINDIA|2026-11-05": {
    "s": "TIINDIA",
@@ -4604,7 +4708,11 @@
    "run": -0.0072,
    "rea": -0.0159,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.0948,
+   "m": 0.0516,
+   "done": true
   },
   "VBL|2026-10-30": {
    "s": "VBL",
@@ -4652,7 +4760,11 @@
    "run": 0.0192,
    "rea": -0.042,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.2748,
+   "m": 0.0516,
+   "done": true
   },
   "ZEEL|2026-10-30": {
    "s": "ZEEL",
@@ -4676,7 +4788,11 @@
    "run": -0.0189,
    "rea": 0.0523,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-03",
+   "r": 0.1591,
+   "m": 0.0516,
+   "done": true
   },
   "ZYDUSLIFE|2026-11-04": {
    "s": "ZYDUSLIFE",
@@ -5560,32 +5676,32 @@
   }
  },
  "summary": {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 37,
-    "open": 21,
-    "meanNet": 0.034,
-    "win": 0.703,
-    "market": 0.0644
+    "matured": 40,
+    "open": 18,
+    "meanNet": 0.0384,
+    "win": 0.725,
+    "market": 0.0635
    },
    {
     "group": "ran up, any reaction",
-    "matured": 88,
-    "open": 87,
-    "meanNet": 0.0513,
-    "win": 0.739,
-    "market": 0.0634
+    "matured": 98,
+    "open": 77,
+    "meanNet": 0.0507,
+    "win": 0.755,
+    "market": 0.0622
    },
    {
     "group": "all results stocks",
-    "matured": 237,
-    "open": 224,
-    "meanNet": 0.0594,
-    "win": 0.747,
-    "market": 0.0648
+    "matured": 266,
+    "open": 195,
+    "meanNet": 0.0579,
+    "win": 0.744,
+    "market": 0.0634
    }
   ]
  }

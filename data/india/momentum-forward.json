@@ -1493,6 +1493,123 @@
    "basis": 666.13,
    "width": 9.33,
    "room": 1.22
+  },
+  "SYRMA|2|2026-12-03": {
+   "sym": "SYRMA",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-03",
+   "trigger": 1631.06,
+   "stop": 1490.1,
+   "limit": 1647.37,
+   "basis": 1631.06,
+   "width": 8.64,
+   "room": 1.36
+  },
+  "SYRMA|4|2026-12-03": {
+   "sym": "SYRMA",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-03",
+   "trigger": 1631.06,
+   "stop": 1490.1,
+   "limit": 1647.37,
+   "basis": 1631.06,
+   "width": 8.64,
+   "room": 1.36
+  },
+  "DIACABS|2|2026-12-03": {
+   "sym": "DIACABS",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-03",
+   "trigger": 364.73,
+   "stop": 338.15,
+   "limit": 368.38,
+   "basis": 364.73,
+   "width": 7.29,
+   "room": 1.48
+  },
+  "DIACABS|4|2026-12-03": {
+   "sym": "DIACABS",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-03",
+   "trigger": 364.73,
+   "stop": 338.15,
+   "limit": 368.38,
+   "basis": 364.73,
+   "width": 7.29,
+   "room": 1.48
+  },
+  "HAPPYFORGE|4|2026-12-03": {
+   "sym": "HAPPYFORGE",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-03",
+   "trigger": 1938.87,
+   "stop": 1773.1,
+   "limit": 1958.26,
+   "basis": 1938.87,
+   "width": 8.55,
+   "room": 3.2
+  },
+  "ROLEXRINGS|4|2026-12-03": {
+   "sym": "ROLEXRINGS",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-03",
+   "trigger": 189.31,
+   "stop": 177.59,
+   "limit": 191.2,
+   "basis": 189.31,
+   "width": 6.19,
+   "room": 2.62
+  },
+  "MARINE|2|2026-12-03": {
+   "sym": "MARINE",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-03",
+   "trigger": 461.82,
+   "stop": 415.1,
+   "limit": 466.44,
+   "basis": 461.82,
+   "width": 10.12,
+   "room": 0.62
+  },
+  "EIMCOELECO|2|2026-12-03": {
+   "sym": "EIMCOELECO",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-03",
+   "trigger": 2845.68,
+   "stop": 2554.8,
+   "limit": 2874.14,
+   "basis": 2845.68,
+   "width": 10.22,
+   "room": 0.3
+  },
+  "GALAPREC|4|2026-12-03": {
+   "sym": "GALAPREC",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-03",
+   "trigger": 1168.53,
+   "stop": 1078.46,
+   "limit": 1180.22,
+   "basis": 1168.53,
+   "width": 7.71,
+   "room": 1.68
   }
  },
  "lastLogged": {
@@ -1591,10 +1708,19 @@
   "HAPPYFORGE|2": "2026-12-01",
   "GRWRHITECH|2": "2026-12-01",
   "PPLPHARMA|2": "2026-12-02",
-  "RAYMONDREL|2": "2026-12-02"
+  "RAYMONDREL|2": "2026-12-02",
+  "SYRMA|2": "2026-12-03",
+  "SYRMA|4": "2026-12-03",
+  "DIACABS|2": "2026-12-03",
+  "DIACABS|4": "2026-12-03",
+  "HAPPYFORGE|4": "2026-12-03",
+  "ROLEXRINGS|4": "2026-12-03",
+  "MARINE|2": "2026-12-03",
+  "EIMCOELECO|2": "2026-12-03",
+  "GALAPREC|4": "2026-12-03"
  },
  "summary": {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -1660,14 +1786,14 @@
     "group": "stop too wide",
     "momentum": {
      "matured": 9,
-     "open": 11,
+     "open": 13,
      "meanNet": 0.0884,
      "win": 0.889,
      "excess": 0.0282
     },
     "others": {
      "matured": 14,
-     "open": 38,
+     "open": 45,
      "meanNet": 0.0342,
      "win": 0.643,
      "excess": -0.03

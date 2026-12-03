@@ -1,7 +1,7 @@
 {
  "id": "fw-c166-turnmonth",
  "startAfter": "2026-11-10",
- "cash": 2.631011645392609,
+ "cash": 2.6314058449972206,
  "pos": {
   "HDFCBANK": {
    "sh": 0.005991177529708318,
@@ -98,7 +98,7 @@
    "sh": 0.0005342234828213636,
    "entry": 9343,
    "entryDate": "2026-11-25",
-   "high": 9343,
+   "high": 9384,
    "stop": 0.07055201469158473
   },
   "ADANIPORTS": {
@@ -159,7 +159,31 @@
   "SUNPHARMA": 3811024630,
   "LICI": 3634380200
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-03",
+  "buys": [],
+  "sells": [
+   "HDFCBANK",
+   "RELIANCE",
+   "ICICIBANK",
+   "SBIN",
+   "BHARTIARTL",
+   "KOTAKBANK",
+   "AXISBANK",
+   "LT",
+   "ETERNAL",
+   "M&M",
+   "MARUTI",
+   "ITC",
+   "INDHOTEL",
+   "APOLLOHOSP",
+   "ADANIPORTS",
+   "EICHERMOT",
+   "BAJAJ-AUTO",
+   "SUNPHARMA",
+   "LICI"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -207,6 +231,12 @@
    "d": "2026-12-02",
    "v": 96.7543,
    "vs": 96.6516,
+   "x": 0.9728
+  },
+  {
+   "d": "2026-12-03",
+   "v": 96.5802,
+   "vs": 96.4775,
    "x": 0.9728
   }
  ],
@@ -324,13 +354,13 @@
  ],
  "slipCum": 0.1026352180886519,
  "cashDays": {
-  "credited": 5,
+  "credited": 6,
   "missing": 1
  },
  "started": "2026-11-25",
- "lastSignal": "2026-11-23",
- "lastStep": "2026-12-02",
- "lastNavDate": "2026-11-30",
+ "lastSignal": "2026-12-03",
+ "lastStep": "2026-12-03",
+ "lastNavDate": "2026-12-01",
  "costs": {
   "2026-11": 0.1750000000000001,
   "2026-12": 0.00461163165514081

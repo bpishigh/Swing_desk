@@ -1,13 +1,13 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 94.1589702995407,
+ "cash": 92.17009955742058,
  "pos": {
   "GCSL": {
    "sh": 0.002334152334152334,
    "entry": 854.7,
    "entryDate": "2026-11-23",
-   "high": 860.65,
+   "high": 868.55,
    "stop": 0.35
   },
   "TFCILTD": {
@@ -23,24 +23,22 @@
    "entryDate": "2026-11-26",
    "high": 563,
    "stop": 0.35
+  },
+  "SHREEJISPG": {
+   "sh": 0.0021404389294786066,
+   "entry": 933.3,
+   "entryDate": "2026-12-03",
+   "high": 933.3,
+   "stop": 0.35
   }
  },
  "lastValue": {
   "GCSL": 257777782.17250004,
   "TFCILTD": 1724862022.9169998,
-  "SHIVAUM": 30229071.1475
+  "SHIVAUM": 30229071.1475,
+  "SHREEJISPG": 635583303.8425
  },
- "pending": {
-  "signalDate": "2026-12-02",
-  "buys": [
-   {
-    "sym": "SHREEJISPG",
-    "value": 635583303.8425,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -85,19 +83,25 @@
    "v": 100.1169,
    "vs": 100.1109,
    "x": 0.0595
+  },
+  {
+   "d": "2026-12-03",
+   "v": 100.1223,
+   "vs": 100.1143,
+   "x": 0.0794
   }
  ],
  "skipped": [],
- "slipCum": 0.006002607893496921,
+ "slipCum": 0.00800528624225119,
  "cashDays": {
-  "credited": 6,
+  "credited": 7,
   "missing": 1
  },
  "started": "2026-11-23",
  "lastSignal": "2026-12-02",
- "lastStep": "2026-12-02",
+ "lastStep": "2026-12-03",
  "weight": 0.02,
- "lastNavDate": "2026-11-30",
+ "lastNavDate": "2026-12-01",
  "signalLog": [
   {
    "date": "2026-11-20",
@@ -161,9 +165,17 @@
    "ret126": 0.985,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "GCSL",
+   "ret126": 1.091,
+   "taken": false,
+   "why": "already held"
   }
  ],
  "costs": {
-  "2026-11": 0.016507497693803646
+  "2026-11": 0.016507497693803646,
+  "2026-12": 0.005006695871885673
  }
 }

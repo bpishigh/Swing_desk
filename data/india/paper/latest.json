@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-02",
+ "asOf": "2026-12-03",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
   "orders": 1,
   "open": 0,
-  "pending": 1,
-  "notFilled": 0,
+  "pending": 0,
+  "notFilled": 1,
   "closed": 0,
   "meanR": null,
   "winRate": null
@@ -14,8 +14,8 @@
  "capwaived": {
   "orders": 33,
   "open": 8,
-  "pending": 1,
-  "notFilled": 12,
+  "pending": 0,
+  "notFilled": 13,
   "closed": 12,
   "meanR": 0.2624459597478724,
   "winRate": 0.5833333333333334
@@ -30,34 +30,5 @@
   "winRate": 0.8333333333333334
  },
  "light": "green",
- "newOrdersTonight": [
-  {
-   "stream": "official",
-   "sym": "GLAND",
-   "setup": "2",
-   "trigger": 3540.97,
-   "stop": 3300.6,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [],
-   "stopPct": 6.79,
-   "maxStopPct": 7,
-   "roomR": null
-  },
-  {
-   "stream": "capwaived",
-   "sym": "GLAND",
-   "setup": "2",
-   "trigger": 3540.97,
-   "stop": 3321.74,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [
-    "inside base"
-   ],
-   "stopPct": 6.19,
-   "maxStopPct": 7,
-   "roomR": null
-  }
- ]
+ "newOrdersTonight": []
 }
