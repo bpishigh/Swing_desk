@@ -1,82 +1,77 @@
 {
- "ts": "2026-12-03T00:38:32.513Z",
- "date": "2026-12-02",
+ "ts": "2026-12-04T00:08:16.006Z",
+ "date": "2026-12-03",
  "status": "written",
  "fetched": {
   "SPY": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "QQQ": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLK": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLF": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLE": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLV": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLI": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLY": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLP": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLU": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLB": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLRE": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "XLC": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "SMH": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "IGV": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   },
   "ITA": {
-   "rows": 5,
-   "added": 0
+   "rows": 6,
+   "added": 1
   }
  },
  "conflicts": [],
  "flags": [
-  "XLY: Tiingo close 121.36 and StockAnalysis 121.49 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLP: Tiingo close 91.67 and StockAnalysis 91.8 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLB: Tiingo close 51.56 and StockAnalysis 51.64 differ by more than 0.1%; 2026-12-02 not written for it",
-  "XLRE: Tiingo close 43.79 and StockAnalysis 43.74 differ by more than 0.1%; 2026-12-02 not written for it",
-  "VIX: Cboe has no row for 2026-12-02 yet",
-  "4 sector ETF(s) not updated for 2026-12-02 (XLY, XLP and 2 more): previous values kept with their own dates",
-  "14 of 14 sectors, SPY and QQQ written for 2026-12-02"
+  "VIX: Cboe has no row for 2026-12-03 yet",
+  "14 of 14 sectors, SPY and QQQ written for 2026-12-03"
  ],
  "backfilled": 0
 }
