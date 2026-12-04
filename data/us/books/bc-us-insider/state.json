@@ -47,9 +47,23 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-02",
- "blocks": {},
- "gaps": [],
+ "lastStep": "2026-12-03",
+ "blocks": {
+  "AI": {
+   "date": "2026-12-03",
+   "ratio": 0.6554,
+   "move": -0.3446
+  }
+ },
+ "gaps": [
+  {
+   "date": "2026-12-03",
+   "sym": "AI",
+   "kind": "blocked",
+   "move": -0.3446,
+   "state": "blocked"
+  }
+ ],
  "cashCarried": 0,
  "signalLog": [
   {
