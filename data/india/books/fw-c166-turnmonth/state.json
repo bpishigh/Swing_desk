@@ -1,142 +1,8 @@
 {
  "id": "fw-c166-turnmonth",
  "startAfter": "2026-11-10",
- "cash": 2.6314058449972206,
- "pos": {
-  "HDFCBANK": {
-   "sh": 0.005991177529708318,
-   "entry": 833.1,
-   "entryDate": "2026-11-25",
-   "high": 874.3,
-   "stop": 0.0706713132795304
-  },
-  "RELIANCE": {
-   "sh": 0.0036705765553757905,
-   "entry": 1359.8,
-   "entryDate": "2026-11-25",
-   "high": 1396.2,
-   "stop": 0.071180606957809
-  },
-  "ICICIBANK": {
-   "sh": 0.003086734693877551,
-   "entry": 1617,
-   "entryDate": "2026-11-25",
-   "high": 1685.1,
-   "stop": 0.0646452223273416
-  },
-  "SBIN": {
-   "sh": 0.004370621716287215,
-   "entry": 1142,
-   "entryDate": "2026-11-25",
-   "high": 1164.5,
-   "stop": 0.07120911137597663
-  },
-  "BHARTIARTL": {
-   "sh": 0.002316447765350165,
-   "entry": 2154.7,
-   "entryDate": "2026-11-25",
-   "high": 2154.7,
-   "stop": 0.06326286116983795
-  },
-  "KOTAKBANK": {
-   "sh": 0.009754250537424273,
-   "entry": 511.7,
-   "entryDate": "2026-11-25",
-   "high": 519.7,
-   "stop": 0.06766928507507207
-  },
-  "AXISBANK": {
-   "sh": 0.003544921875,
-   "entry": 1408,
-   "entryDate": "2026-11-25",
-   "high": 1418.1,
-   "stop": 0.06883191703874414
-  },
-  "LT": {
-   "sh": 0.0011969998561082065,
-   "entry": 4169.8,
-   "entryDate": "2026-11-25",
-   "high": 4200,
-   "stop": 0.06416497963364959
-  },
-  "ETERNAL": {
-   "sh": 0.013542938542938542,
-   "entry": 368.55,
-   "entryDate": "2026-11-25",
-   "high": 381.8,
-   "stop": 0.07961888980944487
-  },
-  "M&M": {
-   "sh": 0.0014330318690783806,
-   "entry": 3483,
-   "entryDate": "2026-11-25",
-   "high": 3509.5,
-   "stop": 0.07846246487354479
-  },
-  "MARUTI": {
-   "sh": 0.0003514964788732394,
-   "entry": 14200,
-   "entryDate": "2026-11-25",
-   "high": 14200,
-   "stop": 0.07467880085653104
-  },
-  "ITC": {
-   "sh": 0.01657671869810694,
-   "entry": 301.1,
-   "entryDate": "2026-11-25",
-   "high": 310.55,
-   "stop": 0.06897009966777398
-  },
-  "INDHOTEL": {
-   "sh": 0.005475263273365511,
-   "entry": 911.6,
-   "entryDate": "2026-11-25",
-   "high": 921,
-   "stop": 0.07274006622516557
-  },
-  "APOLLOHOSP": {
-   "sh": 0.0005342234828213636,
-   "entry": 9343,
-   "entryDate": "2026-11-25",
-   "high": 9384,
-   "stop": 0.07055201469158473
-  },
-  "ADANIPORTS": {
-   "sh": 0.0025663273175998763,
-   "entry": 1944.9,
-   "entryDate": "2026-11-25",
-   "high": 1944.9,
-   "stop": 0.07591453882230331
-  },
-  "EICHERMOT": {
-   "sh": 0.0006031722054380664,
-   "entry": 8275,
-   "entryDate": "2026-11-25",
-   "high": 8336,
-   "stop": 0.07614255123891099
-  },
-  "BAJAJ-AUTO": {
-   "sh": 0.00046795893493343333,
-   "entry": 10666,
-   "entryDate": "2026-11-25",
-   "high": 10868,
-   "stop": 0.06798834914967583
-  },
-  "SUNPHARMA": {
-   "sh": 0.0026482994641056933,
-   "entry": 1884.7,
-   "entryDate": "2026-11-25",
-   "high": 1970,
-   "stop": 0.07302419354838711
-  },
-  "LICI": {
-   "sh": 0.012144160583941606,
-   "entry": 411,
-   "entryDate": "2026-11-25",
-   "high": 411,
-   "stop": 0.06862877485882639
-  }
- },
+ "cash": 96.55685759957981,
+ "pos": {},
  "lastValue": {
   "HDFCBANK": 28037827936.575,
   "RELIANCE": 22592486969.5,
@@ -159,31 +25,7 @@
   "SUNPHARMA": 3811024630,
   "LICI": 3634380200
  },
- "pending": {
-  "signalDate": "2026-12-03",
-  "buys": [],
-  "sells": [
-   "HDFCBANK",
-   "RELIANCE",
-   "ICICIBANK",
-   "SBIN",
-   "BHARTIARTL",
-   "KOTAKBANK",
-   "AXISBANK",
-   "LT",
-   "ETERNAL",
-   "M&M",
-   "MARUTI",
-   "ITC",
-   "INDHOTEL",
-   "APOLLOHOSP",
-   "ADANIPORTS",
-   "EICHERMOT",
-   "BAJAJ-AUTO",
-   "SUNPHARMA",
-   "LICI"
-  ]
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [
   {
@@ -194,6 +36,177 @@
    "exit": 950.5,
    "ret": -0.472,
    "why": "stop"
+  },
+  {
+   "sym": "HDFCBANK",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 833.1,
+   "exit": 857.2,
+   "ret": 0.0289,
+   "why": "rule"
+  },
+  {
+   "sym": "RELIANCE",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 1359.8,
+   "exit": 1335.5,
+   "ret": -0.0179,
+   "why": "rule"
+  },
+  {
+   "sym": "ICICIBANK",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 1617,
+   "exit": 1646.9,
+   "ret": 0.0185,
+   "why": "rule"
+  },
+  {
+   "sym": "SBIN",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 1142,
+   "exit": 1115.2,
+   "ret": -0.0235,
+   "why": "rule"
+  },
+  {
+   "sym": "BHARTIARTL",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 2154.7,
+   "exit": 2053.7,
+   "ret": -0.0469,
+   "why": "rule"
+  },
+  {
+   "sym": "KOTAKBANK",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 511.7,
+   "exit": 519.35,
+   "ret": 0.015,
+   "why": "rule"
+  },
+  {
+   "sym": "AXISBANK",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 1408,
+   "exit": 1411.8,
+   "ret": 0.0027,
+   "why": "rule"
+  },
+  {
+   "sym": "LT",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 4169.8,
+   "exit": 4143,
+   "ret": -0.0064,
+   "why": "rule"
+  },
+  {
+   "sym": "ETERNAL",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 368.55,
+   "exit": 375,
+   "ret": 0.0175,
+   "why": "rule"
+  },
+  {
+   "sym": "M&M",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 3483,
+   "exit": 3404.9,
+   "ret": -0.0224,
+   "why": "rule"
+  },
+  {
+   "sym": "MARUTI",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 14200,
+   "exit": 13579,
+   "ret": -0.0437,
+   "why": "rule"
+  },
+  {
+   "sym": "ITC",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 301.1,
+   "exit": 299.9,
+   "ret": -0.004,
+   "why": "rule"
+  },
+  {
+   "sym": "INDHOTEL",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 911.6,
+   "exit": 903,
+   "ret": -0.0094,
+   "why": "rule"
+  },
+  {
+   "sym": "APOLLOHOSP",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 9343,
+   "exit": 9410,
+   "ret": 0.0072,
+   "why": "rule"
+  },
+  {
+   "sym": "ADANIPORTS",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 1944.9,
+   "exit": 1925.9,
+   "ret": -0.0098,
+   "why": "rule"
+  },
+  {
+   "sym": "EICHERMOT",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 8275,
+   "exit": 8160,
+   "ret": -0.0139,
+   "why": "rule"
+  },
+  {
+   "sym": "BAJAJ-AUTO",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 10666,
+   "exit": 10200,
+   "ret": -0.0437,
+   "why": "rule"
+  },
+  {
+   "sym": "SUNPHARMA",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 1884.7,
+   "exit": 1909,
+   "ret": 0.0129,
+   "why": "rule"
+  },
+  {
+   "sym": "LICI",
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-04",
+   "entry": 411,
+   "exit": 403.5,
+   "ret": -0.0182,
+   "why": "rule"
   }
  ],
  "daily": [
@@ -238,6 +251,12 @@
    "v": 96.5802,
    "vs": 96.4775,
    "x": 0.9728
+  },
+  {
+   "d": "2026-12-04",
+   "v": 96.5569,
+   "vs": 96.3602,
+   "x": 0
   }
  ],
  "skipped": [
@@ -352,17 +371,17 @@
    "width": 0.0815
   }
  ],
- "slipCum": 0.1026352180886519,
+ "slipCum": 0.19668441614573134,
  "cashDays": {
-  "credited": 6,
+  "credited": 7,
   "missing": 1
  },
  "started": "2026-11-25",
  "lastSignal": "2026-12-03",
- "lastStep": "2026-12-03",
- "lastNavDate": "2026-12-01",
+ "lastStep": "2026-12-04",
+ "lastNavDate": "2026-12-03",
  "costs": {
   "2026-11": 0.1750000000000001,
-  "2026-12": 0.00461163165514081
+  "2026-12": 0.16919772825502985
  }
 }

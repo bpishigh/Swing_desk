@@ -1,0 +1,89 @@
+{
+ "signalDate": "2026-12-04",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "AUROPHARMA",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 1906.41,
+   "limit": 1925.47,
+   "stop": 1801.46,
+   "atrPct": 2.21,
+   "tags": [
+    "inside base"
+   ]
+  },
+  {
+   "sym": "AUROPHARMA",
+   "setup": "2",
+   "stream": "official",
+   "trigger": 1906.41,
+   "limit": 1925.47,
+   "stop": 1792,
+   "atrPct": 2.21
+  },
+  {
+   "sym": "AUROPHARMA",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1906.41,
+   "limit": 1925.47,
+   "stop": 1792,
+   "atrPct": 2.21
+  },
+  {
+   "sym": "HAPPYFORGE",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1922.74,
+   "limit": 1941.97,
+   "stop": 1803.7,
+   "atrPct": 3.74
+  },
+  {
+   "sym": "KOVAI",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 6844.05,
+   "limit": 6912.49,
+   "stop": 6390,
+   "atrPct": 2.95
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4320.5,
+   "limit": 4363.7,
+   "stop": 4029.1,
+   "atrPct": 4.01
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 970.44,
+   "limit": 980.14,
+   "stop": 904.92,
+   "atrPct": 2.73,
+   "tags": [
+    "inside base",
+    "room fail"
+   ]
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "comparator",
+   "trigger": 958.5,
+   "limit": 968.09,
+   "stop": 892.98,
+   "atrPct": 2.73,
+   "tags": [
+    "inside base",
+    "room fail"
+   ]
+  }
+ ]
+}

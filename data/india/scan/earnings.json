@@ -1,13 +1,8 @@
 {
- "asOf": "2026-12-02",
+ "asOf": "2026-12-04",
  "source": "NSE event calendar",
  "dates": {
-  "GLAND": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "KPL": {
+  "AUROPHARMA": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -17,17 +12,12 @@
    "sessions": null,
    "inWindow": null
   },
-  "MACPOWER": {
+  "KPL": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "DIVISLAB": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "RUBICON": {
+  "HAPPYFORGE": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -37,35 +27,50 @@
    "sessions": null,
    "inWindow": null
   },
+  "RUBICON": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ICIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SANSERA": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "DIVISLAB": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SBCL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SONACOMS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "PTCIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "EIMCOELECO": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "SBC": {
    "date": "2029-05-29",
-   "sessions": 648,
+   "sessions": 646,
    "inWindow": false
-  },
-  "RAYMOND": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "NITINSPIN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "WELSPUNLIV": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "KRISHNADEF": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PVRINOX": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
   }
  }
 }

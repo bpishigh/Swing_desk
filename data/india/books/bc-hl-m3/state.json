@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m3",
  "startAfter": "2026-11-19",
- "cash": 0.08842955833968802,
+ "cash": 0.08846697642880244,
  "pos": {
   "TFCILTD": {
    "sh": 0.01156720741599073,
@@ -14,21 +14,21 @@
    "sh": 0.002334152334152334,
    "entry": 854.7,
    "entryDate": "2026-11-23",
-   "high": 868.55,
+   "high": 871.4,
    "stop": 0.35
   },
   "SANSERA": {
    "sh": 0.00041607619206402135,
    "entry": 4798.4,
    "entryDate": "2026-11-23",
-   "high": 5078.3,
+   "high": 5100.1,
    "stop": 0.35
   },
   "ICIL": {
    "sh": 0.003439655172413793,
    "entry": 580,
    "entryDate": "2026-11-23",
-   "high": 678.8,
+   "high": 681.5,
    "stop": 0.35
   },
   "WELSPUNLIV": {
@@ -98,7 +98,7 @@
    "sh": 0.007294031490296594,
    "entry": 273.1,
    "entryDate": "2026-11-23",
-   "high": 285.19,
+   "high": 287.05,
    "stop": 0.35
   },
   "LENSKART": {
@@ -126,14 +126,14 @@
    "sh": 0.004898393016768778,
    "entry": 405,
    "entryDate": "2026-11-25",
-   "high": 453.4,
+   "high": 480.05,
    "stop": 0.35
   },
   "SHALPAINTS": {
    "sh": 0.018327571167173942,
    "entry": 108,
    "entryDate": "2026-11-25",
-   "high": 117.68,
+   "high": 119.15,
    "stop": 0.35
   },
   "HMAAGRO": {
@@ -147,7 +147,7 @@
    "sh": 0.01123340327843731,
    "entry": 176.47,
    "entryDate": "2026-11-25",
-   "high": 177.3,
+   "high": 178.64,
    "stop": 0.35
   },
   "COFORGE": {
@@ -168,21 +168,21 @@
    "sh": 0.0036042885028106037,
    "entry": 550,
    "entryDate": "2026-11-25",
-   "high": 550,
+   "high": 554.7,
    "stop": 0.35
   },
   "LAURUSLABS": {
    "sh": 0.0008047727551530316,
    "entry": 2457.9,
    "entryDate": "2026-11-26",
-   "high": 2573.7,
+   "high": 2592,
    "stop": 0.35
   },
   "DIVISLAB": {
    "sh": 0.00016846663159652826,
    "entry": 11741.5,
    "entryDate": "2026-11-26",
-   "high": 12681,
+   "high": 12841,
    "stop": 0.35
   },
   "SHIVAUM": {
@@ -196,7 +196,7 @@
    "sh": 0.07535672157360046,
    "entry": 26.19,
    "entryDate": "2026-11-26",
-   "high": 28.37,
+   "high": 28.52,
    "stop": 0.35
   },
   "ARIS": {
@@ -217,7 +217,7 @@
    "sh": 0.0019227284201666242,
    "entry": 1028,
    "entryDate": "2026-11-26",
-   "high": 1070.7,
+   "high": 1119.5,
    "stop": 0.35
   },
   "ABDL": {
@@ -238,7 +238,7 @@
    "sh": 0.005104623800913897,
    "entry": 391.55,
    "entryDate": "2026-11-30",
-   "high": 431.55,
+   "high": 439.9,
    "stop": 0.35
   },
   "FILATEX": {
@@ -259,7 +259,7 @@
    "sh": 0.001051165149867382,
    "entry": 1900,
    "entryDate": "2026-11-30",
-   "high": 1971.9,
+   "high": 1980.2,
    "stop": 0.35
   },
   "KRISHANA": {
@@ -280,7 +280,7 @@
    "sh": 0.005087271570786747,
    "entry": 392,
    "entryDate": "2026-11-30",
-   "high": 398.7,
+   "high": 405.1,
    "stop": 0.35
   },
   "DBOL": {
@@ -294,7 +294,7 @@
    "sh": 0.0010028340242412065,
    "entry": 2010,
    "entryDate": "2026-12-01",
-   "high": 2017.7,
+   "high": 2058.8,
    "stop": 0.35
   },
   "EIMCOELECO": {
@@ -315,7 +315,7 @@
    "sh": 0.010768348807224827,
    "entry": 187.61,
    "entryDate": "2026-12-01",
-   "high": 195.89,
+   "high": 197.42,
    "stop": 0.35
   },
   "ZIMLAB": {
@@ -350,7 +350,7 @@
    "sh": 0.00003773699299007098,
    "entry": 53535,
    "entryDate": "2026-12-01",
-   "high": 53810,
+   "high": 53995,
    "stop": 0.35
   }
  },
@@ -457,19 +457,25 @@
    "v": 102.0307,
    "vs": 101.9307,
    "x": 0.9991
+  },
+  {
+   "d": "2026-12-04",
+   "v": 102.5702,
+   "vs": 102.4702,
+   "x": 0.9991
   }
  ],
  "skipped": [],
  "slipCum": 0.0999784179288875,
  "cashDays": {
-  "credited": 7,
+  "credited": 8,
   "missing": 1
  },
  "started": "2026-11-23",
  "lastSignal": "2026-11-30",
- "lastStep": "2026-12-03",
+ "lastStep": "2026-12-04",
  "weight": 0.02,
- "lastNavDate": "2026-12-01",
+ "lastNavDate": "2026-12-03",
  "signalLog": [
   {
    "date": "2026-11-20",
@@ -1868,6 +1874,237 @@
    "date": "2026-12-03",
    "sym": "MOTILALOFS",
    "ret126": 0.441,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "CUPID",
+   "ret126": 2.389,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "RATNAVEER",
+   "ret126": 1.863,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SHALPAINTS",
+   "ret126": 1.474,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "GCSL",
+   "ret126": 1.112,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "RPEL",
+   "ret126": 1.074,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SYNCOMF",
+   "ret126": 1.04,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SHREEJISPG",
+   "ret126": 1.009,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "ICIL",
+   "ret126": 0.977,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "DIVISLAB",
+   "ret126": 0.953,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SUDEEPPHRM",
+   "ret126": 0.934,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "KAPSTON",
+   "ret126": 0.899,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "NECCLTD",
+   "ret126": 0.881,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "LAURUSLABS",
+   "ret126": 0.859,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "PARAS",
+   "ret126": 0.827,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "AARTIPHARM",
+   "ret126": 0.8,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "UTTAMSUGAR",
+   "ret126": 0.756,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SANSERA",
+   "ret126": 0.75,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SAMBHV",
+   "ret126": 0.691,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "STYLEBAAZA",
+   "ret126": 0.689,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "MANOMAY",
+   "ret126": 0.65,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SBCL",
+   "ret126": 0.632,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "KOPRAN",
+   "ret126": 0.616,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "URBANCO",
+   "ret126": 0.598,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "DALMIASUG",
+   "ret126": 0.583,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "AKUMS",
+   "ret126": 0.574,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "INOXINDIA",
+   "ret126": 0.565,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "RUBICON",
+   "ret126": 0.557,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "MEESHO",
+   "ret126": 0.532,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "AVTNPL",
+   "ret126": 0.518,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "CYIENT",
+   "ret126": 0.47,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "PARAGMILK",
+   "ret126": 0.465,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "PTCIL",
+   "ret126": 0.46,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "MCX",
+   "ret126": 0.451,
    "taken": false,
    "why": "no slot"
   }

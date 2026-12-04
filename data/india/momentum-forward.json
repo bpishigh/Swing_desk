@@ -1610,6 +1610,162 @@
    "basis": 1168.53,
    "width": 7.71,
    "room": 1.68
+  },
+  "BOSCHLTD|2|2026-12-04": {
+   "sym": "BOSCHLTD",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 54198.18,
+   "stop": 49650,
+   "limit": 54740.16,
+   "basis": 54198.18,
+   "width": 8.39,
+   "room": 0.04
+  },
+  "BELRISE|1|2026-12-04": {
+   "sym": "BELRISE",
+   "id": "1",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 255.55,
+   "stop": 233.7,
+   "limit": 258.11,
+   "basis": 254.28,
+   "width": 8.55,
+   "room": 0.58
+  },
+  "PVRINOX|2|2026-12-04": {
+   "sym": "PVRINOX",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 1705.1,
+   "stop": 1612.51,
+   "limit": 1722.15,
+   "basis": 1705.1,
+   "width": 5.43,
+   "room": 0.45
+  },
+  "PDSL|2|2026-12-04": {
+   "sym": "PDSL",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 467.93,
+   "stop": 419.6,
+   "limit": 472.61,
+   "basis": 467.93,
+   "width": 10.33,
+   "room": 0.39
+  },
+  "ALIVUS|4|2026-12-04": {
+   "sym": "ALIVUS",
+   "id": "4",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 1430.56,
+   "stop": 1371.62,
+   "limit": 1444.87,
+   "basis": 1430.56,
+   "width": 4.12,
+   "room": 2.09
+  },
+  "TALBROAUTO|2|2026-12-04": {
+   "sym": "TALBROAUTO",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 422.34,
+   "stop": 380.15,
+   "limit": 426.56,
+   "basis": 422.34,
+   "width": 9.99,
+   "room": 1.5
+  },
+  "KROSS|2|2026-12-04": {
+   "sym": "KROSS",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 285.57,
+   "stop": 266.4,
+   "limit": 288.43,
+   "basis": 285.57,
+   "width": 6.71,
+   "room": 2.13
+  },
+  "KROSS|4|2026-12-04": {
+   "sym": "KROSS",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 285.57,
+   "stop": 266.4,
+   "limit": 288.43,
+   "basis": 285.57,
+   "width": 6.71,
+   "room": 2.13
+  },
+  "NRBBEARING|2|2026-12-04": {
+   "sym": "NRBBEARING",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 487.57,
+   "stop": 449,
+   "limit": 492.45,
+   "basis": 487.57,
+   "width": 7.91,
+   "room": 1.88
+  },
+  "NRBBEARING|4|2026-12-04": {
+   "sym": "NRBBEARING",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 487.57,
+   "stop": 449,
+   "limit": 492.45,
+   "basis": 487.57,
+   "width": 7.91,
+   "room": 1.88
+  },
+  "SAKAR|2|2026-12-04": {
+   "sym": "SAKAR",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 1039.27,
+   "stop": 951.5,
+   "limit": 1049.66,
+   "basis": 1039.27,
+   "width": 8.45,
+   "room": 2.17
+  },
+  "SAKAR|4|2026-12-04": {
+   "sym": "SAKAR",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-04",
+   "trigger": 1039.27,
+   "stop": 951.5,
+   "limit": 1049.66,
+   "basis": 1039.27,
+   "width": 8.45,
+   "room": 2.17
   }
  },
  "lastLogged": {
@@ -1717,10 +1873,22 @@
   "ROLEXRINGS|4": "2026-12-03",
   "MARINE|2": "2026-12-03",
   "EIMCOELECO|2": "2026-12-03",
-  "GALAPREC|4": "2026-12-03"
+  "GALAPREC|4": "2026-12-03",
+  "BOSCHLTD|2": "2026-12-04",
+  "BELRISE|1": "2026-12-04",
+  "PVRINOX|2": "2026-12-04",
+  "PDSL|2": "2026-12-04",
+  "ALIVUS|4": "2026-12-04",
+  "TALBROAUTO|2": "2026-12-04",
+  "KROSS|2": "2026-12-04",
+  "KROSS|4": "2026-12-04",
+  "NRBBEARING|2": "2026-12-04",
+  "NRBBEARING|4": "2026-12-04",
+  "SAKAR|2": "2026-12-04",
+  "SAKAR|4": "2026-12-04"
  },
  "summary": {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -1733,7 +1901,7 @@
     },
     "others": {
      "matured": 6,
-     "open": 19,
+     "open": 22,
      "meanNet": -0.0235,
      "win": 0.667,
      "excess": -0.0846
@@ -1773,7 +1941,7 @@
     },
     "others": {
      "matured": 6,
-     "open": 18,
+     "open": 21,
      "meanNet": -0.0235,
      "win": 0.667,
      "excess": -0.0846
@@ -1793,7 +1961,7 @@
     },
     "others": {
      "matured": 14,
-     "open": 45,
+     "open": 54,
      "meanNet": 0.0342,
      "win": 0.643,
      "excess": -0.03

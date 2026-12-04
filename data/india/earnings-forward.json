@@ -2794,7 +2794,11 @@
    "run": -0.0016,
    "rea": -0.1334,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": -0.0044,
+   "m": 0.031,
+   "done": true
   },
   "AADHARHFC|2026-11-05": {
    "s": "AADHARHFC",
@@ -2918,7 +2922,11 @@
    "run": 0.0448,
    "rea": 0.0372,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-04",
+   "r": 0.1735,
+   "m": 0.031,
+   "done": true
   },
   "APOLLOHOSP|2026-11-04": {
    "s": "APOLLOHOSP",
@@ -2958,7 +2966,11 @@
    "run": 0.0472,
    "rea": 0.0194,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1844,
+   "m": 0.031,
+   "done": true
   },
   "ASTRAL|2026-11-05": {
    "s": "ASTRAL",
@@ -2988,7 +3000,11 @@
    "run": -0.068,
    "rea": -0.0274,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0799,
+   "m": 0.031,
+   "done": true
   },
   "BEML|2026-11-05": {
    "s": "BEML",
@@ -3008,7 +3024,11 @@
    "run": -0.0054,
    "rea": -0.04,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0761,
+   "m": 0.031,
+   "done": true
   },
   "BSE|2026-11-04": {
    "s": "BSE",
@@ -3028,7 +3048,11 @@
    "run": 0.0069,
    "rea": 0.0124,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0114,
+   "m": 0.031,
+   "done": true
   },
   "BAJAJHLDNG|2026-11-03": {
    "s": "BAJAJHLDNG",
@@ -3038,7 +3062,11 @@
    "run": -0.0463,
    "rea": -0.019,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1516,
+   "m": 0.031,
+   "done": true
   },
   "BALKRISIND|2026-11-04": {
    "s": "BALKRISIND",
@@ -3082,7 +3110,11 @@
    "run": 0.0272,
    "rea": -0.0331,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": -0.0557,
+   "m": 0.031,
+   "done": true
   },
   "BERGEPAINT|2026-11-05": {
    "s": "BERGEPAINT",
@@ -3214,7 +3246,11 @@
    "run": -0.0226,
    "rea": 0.0443,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": -0.104,
+   "m": 0.031,
+   "done": true
   },
   "CHOICEIN|2026-11-02": {
    "s": "CHOICEIN",
@@ -3238,7 +3274,11 @@
    "run": 0.0102,
    "rea": -0.0287,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0333,
+   "m": 0.031,
+   "done": true
   },
   "CLEAN|2026-10-31": {
    "s": "CLEAN",
@@ -3372,7 +3412,11 @@
    "run": 0.0631,
    "rea": 0.121,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-04",
+   "r": 0.0232,
+   "m": 0.031,
+   "done": true
   },
   "ENDURANCE|2026-11-03": {
    "s": "ENDURANCE",
@@ -3382,7 +3426,11 @@
    "run": 0.005,
    "rea": 0.041,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0091,
+   "m": 0.031,
+   "done": true
   },
   "ENGINERSIN|2026-10-30": {
    "s": "ENGINERSIN",
@@ -3450,7 +3498,11 @@
    "run": 0.0356,
    "rea": 0.1001,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-04",
+   "r": -0.0157,
+   "m": 0.031,
+   "done": true
   },
   "GAIL|2026-10-30": {
    "s": "GAIL",
@@ -3526,7 +3578,11 @@
    "run": 0.0151,
    "rea": -0.0259,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1507,
+   "m": 0.031,
+   "done": true
   },
   "GLENMARK|2026-11-05": {
    "s": "GLENMARK",
@@ -3546,7 +3602,11 @@
    "run": 0.0757,
    "rea": 0.0538,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-04",
+   "r": 0.0443,
+   "m": 0.031,
+   "done": true
   },
   "GODFRYPHLP|2026-11-05": {
    "s": "GODFRYPHLP",
@@ -3580,7 +3640,11 @@
    "run": 0.0095,
    "rea": -0.0447,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1144,
+   "m": 0.031,
+   "done": true
   },
   "FLUOROCHEM|2026-11-03": {
    "s": "FLUOROCHEM",
@@ -3590,7 +3654,11 @@
    "run": 0.0107,
    "rea": 0.0409,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1229,
+   "m": 0.031,
+   "done": true
   },
   "GMDCLTD|2026-10-30": {
    "s": "GMDCLTD",
@@ -3614,7 +3682,11 @@
    "run": 0.1238,
    "rea": 0.1449,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-04",
+   "r": 0.2277,
+   "m": 0.031,
+   "done": true
   },
   "HUDCO|2026-11-04": {
    "s": "HUDCO",
@@ -3634,7 +3706,11 @@
    "run": -0.0438,
    "rea": 0.0243,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1929,
+   "m": 0.031,
+   "done": true
   },
   "IRB|2026-11-05": {
    "s": "IRB",
@@ -3750,7 +3826,11 @@
    "run": -0.0203,
    "rea": -0.0102,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": -0.0211,
+   "m": 0.031,
+   "done": true
   },
   "JYOTICNC|2026-11-03": {
    "s": "JYOTICNC",
@@ -3760,7 +3840,11 @@
    "run": -0.0273,
    "rea": 0.0733,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0815,
+   "m": 0.031,
+   "done": true
   },
   "KSB|2026-11-03": {
    "s": "KSB",
@@ -3770,7 +3854,11 @@
    "run": -0.1202,
    "rea": -0.0326,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": -0.0125,
+   "m": 0.031,
+   "done": true
   },
   "KPIL|2026-11-05": {
    "s": "KPIL",
@@ -3878,7 +3966,11 @@
    "run": -0.0404,
    "rea": 0.0838,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.031,
+   "m": 0.031,
+   "done": true
   },
   "LLOYDSME|2026-11-03": {
    "s": "LLOYDSME",
@@ -3888,7 +3980,11 @@
    "run": 0.0142,
    "rea": -0.04,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": -0.1589,
+   "m": 0.031,
+   "done": true
   },
   "LODHA|2026-10-30": {
    "s": "LODHA",
@@ -3912,7 +4008,11 @@
    "run": 0.0464,
    "rea": -0.0199,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.039,
+   "m": 0.031,
+   "done": true
   },
   "MGL|2026-11-03": {
    "s": "MGL",
@@ -3922,7 +4022,11 @@
    "run": 0.0133,
    "rea": -0.0055,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0149,
+   "m": 0.031,
+   "done": true
   },
   "M&M|2026-11-05": {
    "s": "M&M",
@@ -3970,7 +4074,11 @@
    "run": 0.0425,
    "rea": 0.0038,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0424,
+   "m": 0.031,
+   "done": true
   },
   "MSUMI|2026-10-30": {
    "s": "MSUMI",
@@ -4142,7 +4250,11 @@
    "run": 0.0235,
    "rea": -0.026,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1162,
+   "m": 0.031,
+   "done": true
   },
   "ONGC|2026-11-05": {
    "s": "ONGC",
@@ -4480,7 +4592,11 @@
    "run": -0.0001,
    "rea": -0.0283,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.0334,
+   "m": 0.031,
+   "done": true
   },
   "SBIN|2026-11-03": {
    "s": "SBIN",
@@ -4490,7 +4606,11 @@
    "run": 0.0539,
    "rea": -0.0341,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1511,
+   "m": 0.031,
+   "done": true
   },
   "SUNPHARMA|2026-10-30": {
    "s": "SUNPHARMA",
@@ -4736,7 +4856,11 @@
    "run": 0.0834,
    "rea": -0.0485,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": 0.1459,
+   "m": 0.031,
+   "done": true
   },
   "WELSPUNLIV|2026-10-30": {
    "s": "WELSPUNLIV",
@@ -4812,7 +4936,11 @@
    "run": -0.0289,
    "rea": -0.0146,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-04",
+   "r": -0.069,
+   "m": 0.031,
+   "done": true
   },
   "ACE|2026-11-12": {
    "s": "ACE",
@@ -5676,32 +5804,32 @@
   }
  },
  "summary": {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 40,
-    "open": 18,
-    "meanNet": 0.0384,
-    "win": 0.725,
-    "market": 0.0635
+    "matured": 45,
+    "open": 13,
+    "meanNet": 0.0438,
+    "win": 0.733,
+    "market": 0.0599
    },
    {
     "group": "ran up, any reaction",
-    "matured": 98,
-    "open": 77,
-    "meanNet": 0.0507,
-    "win": 0.755,
-    "market": 0.0622
+    "matured": 110,
+    "open": 65,
+    "meanNet": 0.0545,
+    "win": 0.764,
+    "market": 0.0588
    },
    {
     "group": "all results stocks",
-    "matured": 266,
-    "open": 195,
-    "meanNet": 0.0579,
-    "win": 0.744,
-    "market": 0.0634
+    "matured": 298,
+    "open": 163,
+    "meanNet": 0.0573,
+    "win": 0.745,
+    "market": 0.0599
    }
   ]
  }

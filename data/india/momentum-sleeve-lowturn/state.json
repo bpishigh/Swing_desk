@@ -267,17 +267,17 @@
    "SKYGOLD": 1050.05,
    "PVRINOX": 1714.4,
    "NAVINFLUOR": 10910,
-   "BOSCHLTD": 53810,
+   "BOSCHLTD": 53995,
    "ACUTAAS": 4190,
-   "AUROPHARMA": 1878.4,
+   "AUROPHARMA": 1901.6,
    "INDHOTEL": 921,
    "SYRMA": 1616,
-   "GLENMARK": 2932,
+   "GLENMARK": 3015.6,
    "FEDERALBNK": 377.6,
    "NYKAA": 365.2,
    "PNB": 155.33,
-   "STYLEBAAZA": 552.55,
-   "AEGISLOG": 1372.4,
+   "STYLEBAAZA": 555.35,
+   "AEGISLOG": 1399.5,
    "MAHABANK": 99.99,
    "RADICO": 4808.6,
    "TORNTPHARM": 5075,
@@ -434,6 +434,10 @@
   {
    "d": "2026-12-03",
    "v": 100.1193
+  },
+  {
+   "d": "2026-12-04",
+   "v": 99.755
   }
  ],
  "monthly": {
@@ -442,12 +446,12 @@
    "v": 99.547
   },
   "2026-12": {
-   "d": "2026-12-03",
-   "v": 100.1193
+   "d": "2026-12-04",
+   "v": 99.755
   }
  },
  "stops": [],
  "stopQueue": [],
- "stopChecked": "2026-12-03",
+ "stopChecked": "2026-12-04",
  "gone": []
 }

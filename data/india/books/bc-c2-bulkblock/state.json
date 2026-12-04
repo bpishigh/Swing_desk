@@ -1,7 +1,7 @@
 {
  "id": "bc-c2-bulkblock",
  "startAfter": "2026-11-15",
- "cash": 90.069900227635,
+ "cash": 90.10801241112345,
  "pos": {
   "SCHAEFFLER": {
    "sh": 0.0013664383561643836,
@@ -49,24 +49,30 @@
    "v": 100.1351,
    "vs": 100.1251,
    "x": 0.1005
+  },
+  {
+   "d": "2026-12-04",
+   "v": 100.0715,
+   "vs": 100.0615,
+   "x": 0.0996
   }
  ],
  "skipped": [],
  "slipCum": 0.01,
  "cashDays": {
-  "credited": 3,
+  "credited": 4,
   "missing": 1
  },
  "started": "2026-11-30",
  "lastSignal": "2026-11-27",
- "lastStep": "2026-12-03",
- "lastNavDate": "2026-12-01",
+ "lastStep": "2026-12-04",
+ "lastNavDate": "2026-12-03",
  "dealCounts": {
   "kept": 2,
-  "roundTrip": 92,
+  "roundTrip": 106,
   "keyword": 2,
   "promoter": 2,
-  "small": 32
+  "small": 34
  },
  "signalLog": [
   {
@@ -3106,9 +3112,205 @@
    "gap": null,
    "taken": false,
    "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "KAYNES",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "kind": "bulk",
+   "value": 1450925843,
+   "price": 2854.9,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "CROMPTON",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "kind": "bulk",
+   "value": 860542104,
+   "price": 198.05,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 676128092,
+   "price": 389.93,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 596535303,
+   "price": 390.24,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 559548025,
+   "price": 391.45,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 390782786,
+   "price": 384.55,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 378424668,
+   "price": 394.24,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 352058516,
+   "price": 389.65,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 317649114,
+   "price": 389.71,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 308266287,
+   "price": 390.61,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "BLITZQUANT RESEARCH LLP",
+   "kind": "bulk",
+   "value": 293291684,
+   "price": 393.5,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "kind": "bulk",
+   "value": 274878554,
+   "price": 389.31,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "HUBTOWN",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 259731065,
+   "price": 242.56,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-03",
+   "sym": "SHAKTIPUMP",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 241952294,
+   "price": 391.87,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 11,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
   }
  ],
- "dealsMissing": 8,
+ "dealsMissing": 9,
  "dealsMissingDates": [
   "2026-11-19",
   "2026-11-23",
@@ -3117,7 +3319,8 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "costs": {
   "2026-11": 0.025

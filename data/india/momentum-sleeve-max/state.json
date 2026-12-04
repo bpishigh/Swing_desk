@@ -277,7 +277,7 @@
   },
   "high": {
    "TFCILTD": 174.94,
-   "LAURUSLABS": 2573.7,
+   "LAURUSLABS": 2592,
    "STLTECH": 736.9,
    "ATHERENERG": 1978,
    "WELCORP": 2385.9,
@@ -286,19 +286,19 @@
    "PVRINOX": 1714.4,
    "LENSKART": 730,
    "NAVINFLUOR": 10910,
-   "BOSCHLTD": 53810,
+   "BOSCHLTD": 53995,
    "ACUTAAS": 4190,
-   "MCX": 4100.7,
-   "AUROPHARMA": 1878.4,
+   "MCX": 4112.3,
+   "AUROPHARMA": 1901.6,
    "INDHOTEL": 921,
    "SYRMA": 1616,
-   "KOTAKBANK": 519.7,
+   "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
    "NYKAA": 365.2,
    "PAYTM": 1939.9,
    "PNB": 155.33,
    "ETERNAL": 381.8,
-   "AEGISLOG": 1372.4,
+   "AEGISLOG": 1399.5,
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
    "HFCL": 215,
@@ -446,6 +446,10 @@
   {
    "d": "2026-12-03",
    "v": 103.0958
+  },
+  {
+   "d": "2026-12-04",
+   "v": 102.9495
   }
  ],
  "monthly": {
@@ -454,12 +458,12 @@
    "v": 102.9456
   },
   "2026-12": {
-   "d": "2026-12-03",
-   "v": 103.0958
+   "d": "2026-12-04",
+   "v": 102.9495
   }
  },
  "stops": [],
  "stopQueue": [],
- "stopChecked": "2026-12-03",
+ "stopChecked": "2026-12-04",
  "gone": []
 }

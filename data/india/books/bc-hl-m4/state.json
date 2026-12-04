@@ -1,13 +1,13 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 92.17009955742058,
+ "cash": 92.20910041939116,
  "pos": {
   "GCSL": {
    "sh": 0.002334152334152334,
    "entry": 854.7,
    "entryDate": "2026-11-23",
-   "high": 868.55,
+   "high": 871.4,
    "stop": 0.35
   },
   "TFCILTD": {
@@ -89,19 +89,25 @@
    "v": 100.1223,
    "vs": 100.1143,
    "x": 0.0794
+  },
+  {
+   "d": "2026-12-04",
+   "v": 100.1923,
+   "vs": 100.1843,
+   "x": 0.0797
   }
  ],
  "skipped": [],
  "slipCum": 0.00800528624225119,
  "cashDays": {
-  "credited": 7,
+  "credited": 8,
   "missing": 1
  },
  "started": "2026-11-23",
  "lastSignal": "2026-12-02",
- "lastStep": "2026-12-03",
+ "lastStep": "2026-12-04",
  "weight": 0.02,
- "lastNavDate": "2026-12-01",
+ "lastNavDate": "2026-12-03",
  "signalLog": [
   {
    "date": "2026-11-20",
@@ -170,6 +176,20 @@
    "date": "2026-12-03",
    "sym": "GCSL",
    "ret126": 1.091,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "GCSL",
+   "ret126": 1.112,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "SHREEJISPG",
+   "ret126": 1.009,
    "taken": false,
    "why": "already held"
   }
