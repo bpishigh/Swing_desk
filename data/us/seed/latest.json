@@ -1,30 +1,30 @@
 {
  "id": "seed-2026",
  "market": "us",
- "asOf": "2026-12-02",
+ "asOf": "2026-12-03",
  "state": "running",
  "entryDate": "2026-12-01",
  "horizon": "5 years, no rebalancing, entry at the first close after the signal date",
- "d": "2026-12-02",
+ "d": "2026-12-03",
  "n": 20,
- "mean": 0.0036,
- "median": 0.0112,
- "best": 0.031,
- "worst": -0.041,
+ "mean": 0.0001,
+ "median": -0.0009,
+ "best": 0.041,
+ "worst": -0.025,
  "ge2x": 0,
  "ge3x": 0,
  "ge5x": 0,
  "lose50": 0,
- "bench": -0.0003,
- "placeboMedian": -0.0003,
- "placeboP5": -0.0079,
- "placeboP95": 0.0065,
- "cohortPercentile": 0.828,
- "years": 0,
+ "bench": 0.0002,
+ "placeboMedian": 0.0046,
+ "placeboP5": -0.008,
+ "placeboP95": 0.0179,
+ "cohortPercentile": 0.279,
+ "years": 0.01,
  "monthsRead": 1,
  "confidence": 0.5,
- "ownDrawdown": 0,
- "maxDrawdown": 0,
+ "ownDrawdown": -0.0036,
+ "maxDrawdown": -0.0036,
  "trailing6VsIndex": null,
  "trail6Behind": false,
  "killStatus": "OK",
@@ -34,140 +34,140 @@
    "rank": 1,
    "score": 0.822,
    "ratio": 0.987,
-   "ret": 0.0163
+   "ret": 0.0082
   },
   {
    "sym": "V",
    "rank": 2,
    "score": 0.794,
    "ratio": 0.982,
-   "ret": 0.0192
+   "ret": 0.0126
   },
   {
    "sym": "MSFT",
    "rank": 3,
    "score": 0.792,
    "ratio": 0.877,
-   "ret": 0.0023
+   "ret": -0.0176
   },
   {
    "sym": "MSCI",
    "rank": 6,
    "score": 0.767,
    "ratio": 0.946,
-   "ret": 0.0349
+   "ret": 0.0168
   },
   {
    "sym": "IDXX",
    "rank": 7,
    "score": 0.758,
    "ratio": 0.942,
-   "ret": 0.0156
+   "ret": 0.0031
   },
   {
    "sym": "UTHR",
    "rank": 9,
    "score": 0.744,
    "ratio": 0.911,
-   "ret": 0.0234
+   "ret": 0.0449
   },
   {
    "sym": "FAST",
    "rank": 13,
    "score": 0.724,
    "ratio": 0.952,
-   "ret": -0.0043
+   "ret": 0.0022
   },
   {
    "sym": "TYL",
    "rank": 21,
    "score": 0.69,
    "ratio": 0.884,
-   "ret": 0.0239
+   "ret": 0.0169
   },
   {
    "sym": "VLTO",
    "rank": 22,
    "score": 0.688,
    "ratio": 0.99,
-   "ret": 0.0236
+   "ret": 0.021
   },
   {
    "sym": "ROP",
    "rank": 24,
    "score": 0.678,
    "ratio": 0.98,
-   "ret": 0.0118
+   "ret": 0.0056
   },
   {
    "sym": "APH",
    "rank": 26,
    "score": 0.667,
    "ratio": 0.895,
-   "ret": -0.0233
+   "ret": -0.0206
   },
   {
    "sym": "SPGI",
    "rank": 28,
    "score": 0.663,
    "ratio": 0.862,
-   "ret": 0.0164
+   "ret": 0.0013
   },
   {
    "sym": "ADP",
    "rank": 29,
    "score": 0.652,
    "ratio": 0.987,
-   "ret": 0.0152
+   "ret": 0.0089
   },
   {
    "sym": "TEL",
    "rank": 30,
    "score": 0.652,
    "ratio": 0.867,
-   "ret": -0.0369
+   "ret": -0.0214
   },
   {
    "sym": "WST",
    "rank": 32,
    "score": 0.645,
    "ratio": 0.887,
-   "ret": -0.014
+   "ret": -0.0106
   },
   {
    "sym": "MAR",
    "rank": 34,
    "score": 0.64,
    "ratio": 0.981,
-   "ret": -0.0011
+   "ret": -0.0084
   },
   {
    "sym": "PTC",
    "rank": 35,
    "score": 0.635,
    "ratio": 0.998,
-   "ret": 0.0027
+   "ret": 0.0013
   },
   {
    "sym": "AME",
    "rank": 37,
    "score": 0.62,
    "ratio": 0.913,
-   "ret": -0.003
+   "ret": 0.0008
   },
   {
    "sym": "ORLY",
    "rank": 38,
    "score": 0.613,
    "ratio": 0.93,
-   "ret": 0.0046
+   "ret": -0.0194
   },
   {
    "sym": "MSI",
    "rank": 40,
    "score": 0.609,
    "ratio": 1,
-   "ret": 0.0255
+   "ret": 0.0357
   }
  ]
 }
