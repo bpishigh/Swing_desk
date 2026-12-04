@@ -1,32 +1,32 @@
 {
- "ts": "2026-12-03T18:44:22.700Z",
- "date": "2026-12-03",
+ "ts": "2026-12-04T14:07:57.798Z",
+ "date": "2026-12-04",
  "status": "written",
- "fetched": [],
+ "fetched": [
+  "2026-12-04"
+ ],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 278,
- "stocks": 2966,
+ "sessionsStored": 279,
+ "stocks": 2963,
  "flags": [
-  "corporate-actions list not refreshed: corporate-actions list unavailable (403) (using the stored list)",
-  "circular list not refreshed: circular list unavailable for 2026-11-10 to 2026-11-24 (using the stored circulars)",
-  "2448 of 2966 stocks have a 200 SMA; 2677 have a warm EMA",
+  "2449 of 2963 stocks have a 200 SMA; 2673 have a warm EMA",
   "corporate actions: 103 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 1 unresolved (averages omitted), 1 older than the averages now reach",
   "NSE circulars: 50 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
  ],
  "circulars": {
-  "checked": 0,
+  "checked": 402,
   "newlyRead": 0,
   "unreadable": [],
-  "errors": 0,
-  "problem": "circular list not refreshed: circular list unavailable for 2026-11-10 to 2026-11-24 (using the stored circulars)"
+  "errors": 6,
+  "problem": null
  },
  "derivation": {
-  "tried": 0,
+  "tried": 2,
   "derived": [],
   "failed": [
-   "DCMSRIND 2025-12-26: no company name",
-   "BONLON-RE 2026-12-03: no company name"
+   "DCMSRIND 2025-12-26: Dhan page not found",
+   "BONLON-RE 2026-12-03: Dhan page not found"
   ]
  },
  "circularProblems": [],
