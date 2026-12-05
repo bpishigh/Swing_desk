@@ -10,7 +10,7 @@
   "withRs": 1470,
   "rsGate": 301,
   "template": 165,
-  "qualified": 38,
+  "qualified": 33,
   "baseQuality": 0,
   "withSetup": 0
  },
@@ -558,45 +558,6 @@
    ]
   },
   {
-   "sym": "SLAB",
-   "type": "CS",
-   "group": "Semiconductors and components",
-   "path": "main",
-   "rsPct": 83.87,
-   "close": 222.04,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 63.36,
-   "tightness": 1.23,
-   "distPivot": 0.65,
-   "setup": null,
-   "gb": {
-    "pct": 8.8,
-    "n": 68
-   },
-   "diag": {
-    "rs121": 61.24,
-    "rs6m2w": 1.95,
-    "atr14": 1.12,
-    "sma50": 221.68,
-    "sma200": 216.75,
-    "high52": 223.5,
-    "low52": 129.98,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 83.9th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.7% below its 52-week high (limit 25%) and 70.8% above its 52-week low (needs 30%).",
-    "Group: Semiconductors and components ranks 7 of 58 (median strength 70.2); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 8.8% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
-   ]
-  },
-  {
    "sym": "FTNT",
    "type": "CS",
    "group": "Computer hardware",
@@ -634,120 +595,40 @@
    ]
   },
   {
-   "sym": "SYNA",
-   "type": "CS",
-   "group": "Semiconductors and components",
-   "path": "main",
-   "rsPct": 90.4,
-   "close": 115.25,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 54.24,
-   "tightness": 0.76,
-   "distPivot": 5.52,
-   "setup": null,
-   "gb": {
-    "pct": 8.8,
-    "n": 68
-   },
-   "diag": {
-    "rs121": 54.76,
-    "rs6m2w": -11.65,
-    "atr14": 1.2,
-    "sma50": 116.1,
-    "sma200": 106.41,
-    "high52": 149.11,
-    "low52": 64.53,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 90.4th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 22.7% below its 52-week high (limit 25%) and 78.6% above its 52-week low (needs 30%).",
-    "Group: Semiconductors and components ranks 7 of 58 (median strength 70.2); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 8.8% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.8, needs under 0.7); price is 5.5% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
-   ]
-  },
-  {
-   "sym": "RCL",
+   "sym": "BIP",
    "type": "CS",
    "group": "Shipping",
    "path": "main",
-   "rsPct": 79.71,
-   "close": 329.62,
+   "rsPct": 81.82,
+   "close": 46.51,
    "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
+    "results date not checked"
    ],
    "clears50M": true,
-   "composite": 51.7,
-   "tightness": 1,
-   "distPivot": 3.71,
+   "composite": 49.09,
+   "tightness": 2.03,
+   "distPivot": 8.86,
    "setup": null,
    "gb": {
     "pct": 43.8,
     "n": 16
    },
    "diag": {
-    "rs121": 25.35,
-    "rs6m2w": 16.45,
-    "atr14": 12.41,
-    "sma50": 299.95,
-    "sma200": 287.44,
-    "high52": 356.39,
-    "low52": 222.22,
-    "failingNights": 1
+    "rs121": 4.83,
+    "rs6m2w": 3.32,
+    "atr14": 2.25,
+    "sma50": 39.19,
+    "sma200": 38.11,
+    "high52": 51.03,
+    "low52": 33.21,
+    "failingNights": 0
    },
    "why": [
-    "Strength: 79.7th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 7.5% below its 52-week high (limit 25%) and 48.3% above its 52-week low (needs 30%).",
+    "Strength: 81.8th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 8.9% below its 52-week high (limit 25%) and 40% above its 52-week low (needs 30%).",
     "Group: Shipping ranks 2 of 58 (median strength 80.4); the 4 strongest groups are traded in the red light.",
     "Sector breadth: 43.8% of the 16 stocks in Shipping are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1, needs under 0.7); price is 3.7% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
-   ]
-  },
-  {
-   "sym": "TXN",
-   "type": "CS",
-   "group": "Semiconductors and components",
-   "path": "main",
-   "rsPct": 85.77,
-   "close": 282.19,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 51.46,
-   "tightness": 1.46,
-   "distPivot": 11.04,
-   "setup": null,
-   "gb": {
-    "pct": 8.8,
-    "n": 68
-   },
-   "diag": {
-    "rs121": 70.59,
-    "rs6m2w": -4.24,
-    "atr14": 17.43,
-    "sma50": 289.28,
-    "sma200": 269.06,
-    "high52": 334.03,
-    "low52": 173.44,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 85.8th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 15.5% below its 52-week high (limit 25%) and 62.7% above its 52-week low (needs 30%).",
-    "Group: Semiconductors and components ranks 7 of 58 (median strength 70.2); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 8.8% of the 68 stocks in Semiconductors and components are above their 50-day (under 40%: a weak sector for finding rising stocks; information only, nothing is blocked).",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.5, needs under 0.7); price is 11% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 2, needs under 0.7); price is 8.9% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
    ]
   }
  ],
@@ -757,7 +638,7 @@
  "thinGroup": {
   "qualified": 4
  },
- "qualifiedTotal": 38,
+ "qualifiedTotal": 33,
  "notes": [
   "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
