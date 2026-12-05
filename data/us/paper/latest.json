@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "startDate": "2026-10-15",
  "version": "PAPER-1",
  "official": {
@@ -12,22 +12,22 @@
   "winRate": 1
  },
  "capwaived": {
-  "orders": 29,
+  "orders": 30,
   "open": 3,
-  "pending": 3,
-  "notFilled": 12,
-  "closed": 11,
-  "meanR": -0.5362942217303585,
-  "winRate": 0.36363636363636365
+  "pending": 1,
+  "notFilled": 14,
+  "closed": 12,
+  "meanR": -0.5218865483079737,
+  "winRate": 0.3333333333333333
  },
  "comparator": {
-  "orders": 21,
+  "orders": 22,
   "open": 2,
-  "pending": 2,
-  "notFilled": 2,
-  "closed": 15,
-  "meanR": -0.6362508891541813,
-  "winRate": 0.3333333333333333
+  "pending": 1,
+  "notFilled": 3,
+  "closed": 16,
+  "meanR": -0.6188608153781613,
+  "winRate": 0.3125
  },
  "light": "red",
  "newOrdersTonight": [
@@ -35,21 +35,9 @@
    "stream": "capwaived",
    "sym": "SLAB",
    "setup": "4",
-   "trigger": 223.15,
-   "stop": 220.72,
+   "trigger": 223.05,
+   "stop": 221.16,
    "tags": [
-    "room fail"
-   ]
-  },
-  {
-   "stream": "capwaived",
-   "sym": "FTNT",
-   "setup": "4",
-   "trigger": 170.65,
-   "stop": 151.22,
-   "tags": [
-    "inside base",
-    "over cap",
     "room fail"
    ]
   },
@@ -57,32 +45,10 @@
    "stream": "comparator",
    "sym": "FTNT",
    "setup": "4",
-   "trigger": 164.58,
-   "stop": 145.15,
+   "trigger": 178.25,
+   "stop": 157.37,
    "tags": [
     "inside base",
-    "over cap",
-    "room fail"
-   ]
-  },
-  {
-   "stream": "capwaived",
-   "sym": "TXN",
-   "setup": "4",
-   "trigger": 298.21,
-   "stop": 269.66,
-   "tags": [
-    "over cap",
-    "room fail"
-   ]
-  },
-  {
-   "stream": "comparator",
-   "sym": "TXN",
-   "setup": "4",
-   "trigger": 294.63,
-   "stop": 267.97,
-   "tags": [
     "over cap",
     "room fail"
    ]
@@ -97,20 +63,6 @@
    "stop": 156.14
   },
   {
-   "stream": "capwaived",
-   "sym": "COP",
-   "setup": "4",
-   "entry": 140.07,
-   "stop": 131.76
-  },
-  {
-   "stream": "comparator",
-   "sym": "COP",
-   "setup": "4",
-   "entry": 140,
-   "stop": 131.76
-  },
-  {
    "stream": "comparator",
    "sym": "SLAB",
    "setup": "4",
@@ -123,6 +75,20 @@
    "setup": "4",
    "entry": 30.6,
    "stop": 28.96
+  },
+  {
+   "stream": "capwaived",
+   "sym": "FTNT",
+   "setup": "4",
+   "entry": 170.65,
+   "stop": 151.22
+  },
+  {
+   "stream": "comparator",
+   "sym": "TXN",
+   "setup": "4",
+   "entry": 282.19,
+   "stop": 267.97
   }
  ]
 }

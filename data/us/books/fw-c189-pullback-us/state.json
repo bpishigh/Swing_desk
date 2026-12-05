@@ -1,7 +1,7 @@
 {
  "id": "fw-c189-pullback-us",
  "startAfter": "2026-11-12",
- "cash": 50.324347399827694,
+ "cash": 50.33041427948645,
  "pos": {
   "CVX": {
    "sh": 0.022701449802299687,
@@ -14,7 +14,7 @@
    "sh": 0.02055438691943535,
    "entry": 242.95,
    "entryDate": "2026-11-17",
-   "high": 250.74,
+   "high": 254.11,
    "stop": 0.0724469650521153
   },
   "UNP": {
@@ -49,7 +49,7 @@
    "sh": 0.01659255765533156,
    "entry": 299.67,
    "entryDate": "2026-11-23",
-   "high": 317.16,
+   "high": 320.06,
    "stop": 0.07239783235557319
   },
   "V": {
@@ -87,7 +87,17 @@
   "MAR": 678598853.2550001,
   "AAPL": 15081287204
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-04",
+  "buys": [
+   {
+    "sym": "GILD",
+    "value": 935419140.46,
+    "stop": 0.06992888177452555
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -172,6 +182,12 @@
    "v": 101.1693,
    "vs": 101.1094,
    "x": 0.5026
+  },
+  {
+   "d": "2026-12-04",
+   "v": 101.5189,
+   "vs": 101.459,
+   "x": 0.5042
   }
  ],
  "skipped": [
@@ -354,16 +370,31 @@
    "date": "2026-12-02",
    "sym": "LLY",
    "width": 0.0898
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "TMO",
+   "width": 0.0805
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "LLY",
+   "width": 0.0842
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "MRK",
+   "width": 0.0852
   }
  ],
  "slipCum": 0.05990040022783598,
  "cashDays": {
-  "credited": 12,
+  "credited": 13,
   "missing": 0
  },
  "started": "2026-11-16",
- "lastSignal": "2026-12-01",
- "lastStep": "2026-12-03",
+ "lastSignal": "2026-12-04",
+ "lastStep": "2026-12-04",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -380,7 +411,7 @@
    "state": "blocked"
   }
  ],
- "cashCarried": 2,
+ "cashCarried": 3,
  "signalLog": [
   {
    "date": "2026-11-13",
@@ -710,6 +741,34 @@
    "dip": "average",
    "volRatio": 1.0654,
    "tight": 0.045
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "GILD",
+   "dip": "run",
+   "volRatio": 1.2463,
+   "tight": 0.0678
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "TMO",
+   "dip": "average",
+   "volRatio": 0.9385,
+   "tight": 0.0515
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "LLY",
+   "dip": "average",
+   "volRatio": 0.9384,
+   "tight": 0.054
+  },
+  {
+   "date": "2026-12-04",
+   "sym": "MRK",
+   "dip": "average",
+   "volRatio": 1.0851,
+   "tight": 0.075
   }
  ],
  "costs": {
