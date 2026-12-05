@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-04T00:08:16.006Z",
- "date": "2026-12-03",
+ "ts": "2026-12-05T00:08:05.920Z",
+ "date": "2026-12-04",
  "status": "written",
  "fetched": {
   "SPY": {
@@ -70,8 +70,17 @@
  },
  "conflicts": [],
  "flags": [
-  "VIX: Cboe has no row for 2026-12-03 yet",
-  "14 of 14 sectors, SPY and QQQ written for 2026-12-03"
+  "XLK: Tiingo close 160.81 and StockAnalysis 160.28 differ by more than 0.1%; 2026-12-04 not written for it",
+  "XLF: Tiingo close 56.45 and StockAnalysis 56.3 differ by more than 0.1%; 2026-12-04 not written for it",
+  "XLE: Tiingo close 62.91 and StockAnalysis 62.79 differ by more than 0.1%; 2026-12-04 not written for it",
+  "XLV: Tiingo close 185.38 and StockAnalysis 184.92 differ by more than 0.1%; 2026-12-04 not written for it",
+  "XLY: Tiingo close 119.95 and StockAnalysis 119.67 differ by more than 0.1%; 2026-12-04 not written for it",
+  "XLU: Tiingo close 44.41 and StockAnalysis 44.33 differ by more than 0.1%; 2026-12-04 not written for it",
+  "XLB: Tiingo close 52.59 and StockAnalysis 52.45 differ by more than 0.1%; 2026-12-04 not written for it",
+  "IGV: Tiingo close 100.92 and StockAnalysis 100.62 differ by more than 0.1%; 2026-12-04 not written for it",
+  "VIX: Cboe has no row for 2026-12-04 yet",
+  "8 sector ETF(s) not updated for 2026-12-04 (XLK, XLF and 6 more): previous values kept with their own dates",
+  "14 of 14 sectors, SPY and QQQ written for 2026-12-04"
  ],
  "backfilled": 0
 }
