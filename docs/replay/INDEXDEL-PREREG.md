@@ -36,3 +36,13 @@ A candidate for a registered paper book (a calendar sleeve: buy the deletions af
 
 ## Not tested
 The inclusion-anticipation cell (buy ahead of additions: needs the announcement-to-effective window, separate registration); other holding periods (120 is the only one; 60 and 240 are not run); Nifty Smallcap 250 and sectoral index changes; the March 2019 review; pre-2018 reviews. One run; family of 1.
+
+## Results (one run; docs/replay/INDEXDEL-output.txt)
+17 reviews, 256 events after dropping 77 promotions, 7 corporate actions, 14 below the liquidity floor and 1 without an entry price; none censored, none unmatched; 4 stopped trading before day 120. Net return over 120 sessions after 1.3% cost: mean +4.0%, median +2.9%. Nifty 500 over the same windows +5.8%. Mean abnormal -1.8% (t -1.17), 44.9% of events positive; against the equal-weight liquid control -4.0%; ex best 2 -2.6%. Review-clustered: mean -1.3%, t -0.43, 7 of 17 reviews positive. Halves: before 2022 -1.8% (n 106), from 2022 -1.8% (n 150). By tier (information): Nifty 50 deletions -3.0% (n 17), Next 50 +1.1% (n 75), Midcap 150 -3.1% (n 164). The result swings by review (from -20.3% in Aug 2019 to +33.0% in Feb 2020), i.e. it follows the market regime, not the deletion.
+Bar: all five conditions fail. Verdict FAIL. No book.
+
+## Disclosure
+- The published +4 to +7% rebound is not reproduced on this list after costs and against the index. Deleted names are mostly Midcap 150 exits, which lag.
+- The event list came through a summarising reader and one third-party copy (Aug 2021); a misread symbol would add noise, not a rebound. Mar 2019, pre-2018 and the Aug 2026 review are missing.
+- Entry is the close after the effective date, so any gain captured before it (announcement to effective) is outside this cell by design.
+- The inclusion-anticipation cell was not run and is not implied by this result.

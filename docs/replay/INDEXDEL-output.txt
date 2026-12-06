@@ -1,0 +1,41 @@
+INDEXDEL | India | reviews 17 | events 256 | dropped: promotion 77, corporate action 7, liquidity 14, censored (exit after data end) 0, no entry price 1, unmatched symbol 0 | stopped trading before day 120: 4
+
+all events
+  ALL: n 256 | net 4.0% median 2.9% | Nifty 500 5.8% | abnormal vs index -1.8% t -1.17 | vs EW pool control -4.0% | positive 44.9% | ex best 2 -2.6%
+review-clustered: 17 reviews, mean of review means -1.3%, t -0.43, reviews positive 7/17
+
+halves (by effective date)
+  effective < 2022: n 106 | net 6.0% median 3.8% | Nifty 500 7.8% | abnormal vs index -1.8% t -0.62 | vs EW pool control -2.6% | positive 39.6% | ex best 2 -3.6%
+  effective >= 2022: n 150 | net 2.6% median 1.5% | Nifty 500 4.4% | abnormal vs index -1.8% t -1.07 | vs EW pool control -5.0% | positive 48.7% | ex best 2 -2.7%
+
+by tier (information)
+  N50: n 17 | net 1.2% median 5.3% | Nifty 500 4.2% | abnormal vs index -3.0% t -0.69 | vs EW pool control 1.3% | positive 52.9% | ex best 2 -6.7%
+  N2: n 75 | net 7.7% median 8.8% | Nifty 500 6.6% | abnormal vs index 1.1% t 0.43 | vs EW pool control -2.1% | positive 52.0% | ex best 2 -0.7%
+  MID: n 164 | net 2.6% median -1.0% | Nifty 500 5.7% | abnormal vs index -3.1% t -1.49 | vs EW pool control -5.4% | positive 40.9% | ex best 2 -4.2%
+
+by review
+  2018-02-21: n 21 | net -4.6% median 1.2% | Nifty 500 2.5% | abnormal vs index -7.1% t -1.34 | vs EW pool control 9.5% | positive 47.6% | ex best 2 -11.1%
+  2018-08-28: n 15 | net 13.9% median 9.5% | Nifty 500 3.7% | abnormal vs index 10.2% t 1.48 | vs EW pool control 11.6% | positive 60.0% | ex best 2 5.0%
+  2019-08-28: n 11 | net -52.2% median -57.0% | Nifty 500 -31.9% | abnormal vs index -20.3% t -3.05 | vs EW pool control -17.1% | positive 18.2% | ex best 2 -27.4%
+  2020-02-18: n 11 | net 69.5% median 67.7% | Nifty 500 36.5% | abnormal vs index 33.0% t 2.79 | vs EW pool control 16.4% | positive 81.8% | ex best 2 21.0%
+  2020-08-20: n 10 | net 40.1% median 28.7% | Nifty 500 31.2% | abnormal vs index 9.0% t 0.71 | vs EW pool control 3.5% | positive 50.0% | ex best 2 -6.0%
+  2021-02-23: n 18 | net 13.4% median 13.5% | Nifty 500 21.7% | abnormal vs index -8.3% t -1.66 | vs EW pool control -21.7% | positive 22.2% | ex best 2 -13.1%
+  2021-08-25: n 20 | net -15.3% median -17.1% | Nifty 500 -1.7% | abnormal vs index -13.7% t -4.11 | vs EW pool control -14.2% | positive 15.0% | ex best 2 -17.3%
+  2022-02-24: n 20 | net -8.3% median -11.8% | Nifty 500 -2.4% | abnormal vs index -5.9% t -1.64 | vs EW pool control -8.5% | positive 45.0% | ex best 2 -9.1%
+  2022-07-11: n 2
+  2022-09-01: n 14 | net 4.4% median 8.8% | Nifty 500 -2.0% | abnormal vs index 6.3% t 1.37 | vs EW pool control 10.0% | positive 71.4% | ex best 2 2.9%
+  2023-02-17: n 12 | net 25.3% median 25.1% | Nifty 500 18.8% | abnormal vs index 6.5% t 1.42 | vs EW pool control -12.8% | positive 66.7% | ex best 2 1.3%
+  2023-08-17: n 13 | net 1.6% median -8.0% | Nifty 500 15.9% | abnormal vs index -14.3% t -2.00 | vs EW pool control -12.0% | positive 30.8% | ex best 2 -22.1%
+  2024-02-28: n 15 | net 17.6% median 17.5% | Nifty 500 19.0% | abnormal vs index -1.4% t -0.23 | vs EW pool control -9.1% | positive 46.7% | ex best 2 -8.3%
+  2024-08-23: n 20 | net -14.6% median -15.1% | Nifty 500 -11.7% | abnormal vs index -2.9% t -0.66 | vs EW pool control 5.1% | positive 45.0% | ex best 2 -7.2%
+  2025-02-21: n 22 | net 14.5% median 11.6% | Nifty 500 10.0% | abnormal vs index 4.5% t 1.12 | vs EW pool control -1.3% | positive 63.6% | ex best 2 -0.2%
+  2025-08-22: n 14 | net -14.7% median -12.4% | Nifty 500 2.8% | abnormal vs index -17.5% t -3.07 | vs EW pool control 2.0% | positive 14.3% | ex best 2 -23.0%
+  2026-02-23: n 18 | net 5.5% median 3.8% | Nifty 500 0.0% | abnormal vs index 5.5% t 1.14 | vs EW pool control -19.9% | positive 50.0% | ex best 2 0.2%
+
+BAR
+  1 mean abnormal > 0 and t > 2: NO
+  2 review-clustered t > 1.65: NO
+  3 both halves positive: NO
+  4 vs EW liquid control > 0: NO
+  5 ex best 2 > 0: NO
+VERDICT: FAIL
