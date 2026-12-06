@@ -1,6 +1,6 @@
 # Repo Desk: scope of work and checks
 
-Status as at 30 Oct 2026 (sections A to I were written on 11 to 14 Oct and carry later "built" notes; section J lists what the 21 Oct audit found not built, with each item's status updated to 30 Oct; section K lists the decision gaps; section L, added 8 Nov 2026, is the strategy build programme). The Claude Desk (artifact and its three scheduled tasks) is untouched and its scheduled tasks have been paused since 17 Oct; the comparison tab was removed from the dashboard that day.
+Status as at 30 Oct 2026 (sections A to I were written on 11 to 14 Oct and carry later "built" notes; section J lists what the 21 Oct audit found not built, with each item's status updated to 30 Oct; section K lists the decision gaps; section L, added 8 Nov 2026, is the strategy build programme; section L5, added 6 Dec 2026, brings its status up to date). The Claude Desk (artifact and its three scheduled tasks) is untouched and its scheduled tasks have been paused since 17 Oct; the comparison tab was removed from the dashboard that day.
 
 ## Done
 - India index, whole-market stock store, NSE circular reading, corporate-action resolver, scheduled through the tick.
@@ -361,3 +361,37 @@ Owner decision: free route only. Probes ran on the GitHub runner on 8 Nov 2026 (
 Wave 3 items for the fundamentals family that did not need new data are built: the company-figures table, post-earnings drift, value-lite, quality-lite, fallen-and-rebuilding, compounder-lite, a Graham-lite list and forensic flags (rules in docs/BATCH_A_RULES.md, C-191 to C-198). The balance sheet and cash flow now exist in the stored filings for newer quarters, so Magic Formula, Piotroski F-score, full quality, EBIT/EV and cash-flow-yield value and the Compounder Seed (rows 27, 28 and 30a above) are no longer blocked on data; each still needs its own written rule and the owner's approval. US versions wait for the EDGAR facts (loader spec step 6).
 
 US versions (14 Nov 2026): the SEC facts loader and the five US books are built and wait for the owner's adoption of docs/BATCH_A_US_RULES.md; no US replay (survivor-only prices).
+
+### L5. Strategy programme status (6 Dec 2026, checked against the Test Register, C-1 to C-286)
+Method: each package matched to Test Register rows by name and number. A package with no row found is shown as "no row found", which means not tested under that name, not proof that nothing exists; check before building.
+
+**Closed by a registered test (no book, or book running paper only):**
+- 2, 16 multibagger base rate and price-only lift: C-251 to C-255. New-high rules M1 to M4 pass in India (books bc-hl-m3 and bc-hl-m4 running, C-257); fail in the US (C-252).
+- 9, 10, 11, 12, 15, 15b trend and momentum family: first-wave books and trend leaders (C-234 to C-237); Minervini book adopted (C-216).
+- 13 trend layer: C-273 (US passes on drawdown; India does not as a stand-alone); US paper book tl-us-trend running (C-275).
+- 14 volatility targeting: built (fw-c167-voltarget).
+- 17 turn-of-month: first-wave book.
+- 18 flags: 18a adopted (C-208), 18b report only (C-214).
+- 19 index inclusion and exclusion: **both cells FAIL**, deletion rebound (C-284) and announcement-to-effective run (C-286). Closed in India.
+- 20 bulk and block deals, 21 delivery accumulation: books bc-c2 and bc-c1 running.
+- 22 corporate actions: C-278. Buyback run-in cell passes historically but NSE's lead time is about 5 days against the 14 needed, so no book; weekly NSE pulls through Chrome are measuring lead time. Rights, bonus, split and demerger cells did not pass. Open offers and delistings: no row found.
+- 24 PEAD and results-day volume: Batch A book A1; C-244 (strong results event) and C-266 (acceleration) fail.
+- 25 promoter and insider buying: C-267 to C-270 fail the bar; C-269 L1 passes but is the new-high effect, exploratory book bc-ins-high running (C-271). SAST (C-272) fails.
+- 26 dilution flag: C-274 fails in both markets. Beneish, Altman, pledge history, auditor events: no row found.
+- 27, 28, 30 quality, value, Magic Formula, Piotroski, compounder: Batch A and B books running (A2, A3, A5, A6, B1 to B3); VALUE-1 (C-258 to C-260) thin, no new book; quiet compounders (C-263) fails; Compounder Seed forward log running (C-277).
+- 36, 36b VCP and flat-base SEPA: flat-base book paused (16 Nov); VCP as its own package: no row found.
+- US: short interest (C-276) fails; IPO base (C-225 to C-231) and lock-up (C-224) closed.
+
+**New since 16 Nov (not in the original package list):** short-horizon daily signals (C-279) and the opening-print check (C-280, edge is the unfillable open, closed); low-volatility sleeve (C-281 fails one condition, then adopted as a labelled exception, book lv-c285-lowvol from 7 Dec, C-285); episodic pivot (C-282, C-283, underpowered, parked); growth-factor and price-leak audit (C-256, C-261).
+
+**Open, no row found (candidates for the next tests; none needs new data except 13D):**
+- 23 US 13F best-ideas; 32 superinvestor follower (13F and 13D; investor list fixed by rule first).
+- 29 CAN SLIM composite (inputs exist: PEAD, momentum, 52-week high).
+- 31 growth and neglect variants as nested tests.
+- 5 passive factor funds in the fund universe; 4 index total-return series.
+- 6 verification of harvest, promote, trim, fund shortlist and the CG export against the 21 Oct list.
+- US net shareholder yield (dividends, buybacks, issuance): needs a new SEC XBRL pull in the GitHub runners; the cloud sandbox cannot reach EDGAR.
+
+**Not started:** 33 feature store, 34 composite v1 (price-only), 35 composite v2. They wait for the live books to age (first reads at 6 and 12 months; seed track monthly).
+
+**Time-gated:** buyback lead-time pulls (weekly); LOWVOL first fill 8 Dec; live book reads at 6 and 12 months; fund manager, size, turnover and cost tests about Oct 2027; 2027 holiday calendars (India after NSE's December circular; the NYSE list is staged).

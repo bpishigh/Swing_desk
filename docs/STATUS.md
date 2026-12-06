@@ -1,5 +1,11 @@
 # Swing Desk status: what is confident, what is not, what is left (17 Oct 2026)
 
+## Update 6 Dec 2026
+- Strategy programme status is in docs/SCOPE.md section L5 (checked against the Test Register to C-286).
+- 4 to 6 Dec: GAPFILL (C-280, the gap-fade edge is the unfillable opening print), LOWVOL (C-281 fail on one condition; C-285 paper book adopted as a labelled exception, starts 7 Dec), EPIVOT and EPIVOT2 (C-282, C-283, underpowered, parked), index deletion and addition (C-284, C-286, both fail). Live books have no meaningful read yet (docs in the Trading project: live-books-review).
+- Open: LOWVOL first fill check (8 Dec); weekly NSE corporate-actions pull for buyback lead time; US net shareholder yield (needs an SEC pull in the runners); 13F and 13D tests; CAN SLIM; SCOPE J items for INDmoney and US adapters.
+- The scripts and PREREG docs for each run are in docs/replay/; the Test Register is the single list of tests.
+
 Kept current with every change. Confident means built, checked, and I would stand behind it. Not confident means it needs evidence or work before it can be trusted.
 
 ## Confident
