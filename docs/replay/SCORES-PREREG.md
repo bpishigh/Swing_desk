@@ -45,3 +45,15 @@ US (needs a separate run; survivors-only data); a long price-only history before
 
 ## Known limits
 Filings may be missing for companies delisted since (survivorship); prices 2021 to 2026 were seen in other tests (no clean holdout); equal weights mean small names count as much as large ones within a quintile; the industry grouping is today's.
+
+## Results (one run; docs/replay/SCORES-output.txt)
+70 monthly signals, Jan 2021 to Oct 2026, about 450 eligible names a month; technical score scores about 455 names, fundamental and combined about 308 (the fundamental parts need filings, financials mostly drop out).
+All three primary scores rank stocks in the right order: Q1 to Q5 monthly returns rise almost step by step and the Q5 minus Q1 spread is positive (technical +1.39% a month, t 3.3; fundamental +0.88%, t 2.2; combined +1.76%, t 3.8). The technical and fundamental scores are nearly uncorrelated (mean monthly Spearman 0.10; top-quintile overlap 19.9% against 20% by chance).
+The tradable long-only read fails: Q5 minus the equal-weight universe, net of cost at 1.3% on the names that change each month (turnover 39%, 26% and 34% a month): technical +0.12% a month (t 0.5), fundamental +0.10% (t 0.4), combined +0.35% (t 1.3, about 4.2% a year, both halves positive, ex best 2 months +0.14%).
+Bar: condition 1 (net excess t > 2) fails for all three; technical also fails conditions 4 and 5, fundamental condition 5. Combined passes conditions 2 to 5 and beats technical, fundamental and the 52-week-high rank alone (which is negative net: -0.49% a month, t -2.5, turnover 58%). Verdicts: T FAIL, F FAIL, C FAIL (condition 1 only).
+Information, not part of the registered comparison: momentum alone (S2, 12-1 months) does about as well as the combined score (+0.42% a month net, t 1.5, Q5 minus Q1 +1.70%, t 3.5). The combined score does not clearly add to momentum on this sample.
+
+## Disclosure
+- One month is the only horizon run. The cost bites hard at monthly turnover; lower-turnover versions (quarterly review, a keep band) were not tested and would be a new registration. They are not implied to pass.
+- Prices 2021 to 2026 were seen in other tests; filings may be missing for delisted companies; the industry grouping is today's.
+- The first signal date was the first session in the file (1 Jan 2021 per the date list); no effect on the result seen.

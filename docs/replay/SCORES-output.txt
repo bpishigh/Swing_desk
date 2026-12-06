@@ -1,0 +1,39 @@
+SCORES | India | monthly signals 71 (2021-01-01 to 2026-11-02) | eligible per month 450
+
+T technical: months 70, scored names per month 455
+  quintile mean monthly returns Q1..Q5 (Q1 lowest score): 0.89%  1.22%  1.86%  2.03%  2.28% | universe EW 1.66%
+  Q5 minus EW: gross 0.62%, net of cost 0.12% (t 0.52) | Q5 minus Q1 1.39% (t 3.26) | Q5 turnover 38.66% a month | months Q5 beats EW 65.71%
+  halves net excess: before 2024 0.28% (n 35), from 2024 -0.04% (n 35) | ex best 2 months -0.01% | annualised net excess about 1.41%
+
+F fundamental: months 70, scored names per month 308
+  quintile mean monthly returns Q1..Q5 (Q1 lowest score): 1.23%  1.30%  1.70%  1.96%  2.10% | universe EW 1.66%
+  Q5 minus EW: gross 0.45%, net of cost 0.10% (t 0.38) | Q5 minus Q1 0.88% (t 2.21) | Q5 turnover 26.38% a month | months Q5 beats EW 58.57%
+  halves net excess: before 2024 0.00% (n 35), from 2024 0.21% (n 35) | ex best 2 months -0.10% | annualised net excess about 1.24%
+
+C combined: months 70, scored names per month 308
+  quintile mean monthly returns Q1..Q5 (Q1 lowest score): 0.68%  1.45%  1.71%  2.00%  2.44% | universe EW 1.66%
+  Q5 minus EW: gross 0.79%, net of cost 0.35% (t 1.31) | Q5 minus Q1 1.76% (t 3.80) | Q5 turnover 33.58% a month | months Q5 beats EW 65.71%
+  halves net excess: before 2024 0.50% (n 35), from 2024 0.20% (n 35) | ex best 2 months 0.14% | annualised net excess about 4.21%
+
+S1 52-week-high alone: months 70, scored names per month 455
+  quintile mean monthly returns Q1..Q5 (Q1 lowest score): 1.07%  1.45%  1.77%  2.07%  1.92% | universe EW 1.66%
+  Q5 minus EW: gross 0.26%, net of cost -0.49% (t -2.49) | Q5 minus Q1 0.85% (t 2.21) | Q5 turnover 58.35% a month | months Q5 beats EW 61.43%
+  halves net excess: before 2024 -0.46% (n 35), from 2024 -0.53% (n 35) | ex best 2 months -0.58% | annualised net excess about -5.93%
+
+S2 momentum alone: months 70, scored names per month 455
+  quintile mean monthly returns Q1..Q5 (Q1 lowest score): 0.78%  1.48%  1.81%  1.73%  2.48% | universe EW 1.66%
+  Q5 minus EW: gross 0.82%, net of cost 0.42% (t 1.49) | Q5 minus Q1 1.70% (t 3.51) | Q5 turnover 31.10% a month | months Q5 beats EW 61.43%
+  halves net excess: before 2024 0.59% (n 35), from 2024 0.25% (n 35) | ex best 2 months 0.25% | annualised net excess about 5.03%
+
+technical vs fundamental score: mean monthly Spearman 0.10; top-quintile overlap 19.94% (chance 20%)
+
+BAR (1 net excess t>2, 2 Q5-Q1 t>2, 3 monotone 3 of 4, 4 both halves, 5 ex best 2)
+  T technical: 1:NO 2:yes 3:yes 4:NO 5:NO
+  F fundamental: 1:NO 2:yes 3:yes 4:yes 5:NO
+  C combined: 1:NO 2:yes 3:yes 4:yes 5:yes
+  C beats T, F and the 52-week-high alone on net excess: yes (C 0.35%, T 0.12%, F 0.10%, S1 -0.49%, S2 0.42%)
+VERDICT T technical: FAIL
+VERDICT F fundamental: FAIL
+VERDICT C combined: FAIL
+
+information: benchmarks S1 and S2 are not part of the family; their bar rows: S1 1:NO 2:yes 3:yes 4:NO 5:NO | S2 1:NO 2:yes 3:yes 4:yes 5:yes
