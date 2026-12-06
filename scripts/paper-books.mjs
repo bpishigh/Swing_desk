@@ -13,6 +13,7 @@ import { high52, weekly121, donchian, turnOfMonth, sessionsLeftInMonth, watchRan
 import { overlapOf } from '../src/engine/overlap.ts';
 import { valueLite, qualityLite, fallen, compounder, pead, valueRanked, qualityRanked, fallenPassers, compounderPassers } from '../src/engine/batch-a.ts';
 import { magic, magicRanked, piotroski, piotroskiRanked, piotroskiPool, fullQuality, fullQualityRanked } from '../src/engine/batch-b.ts';
+import { lowVol } from '../src/engine/low-vol.ts';
 import { stepEw } from '../src/engine/equal-weight.ts';
 import { selectSleeve } from '../src/engine/momentum-sleeve.ts';
 import { trendTemplate } from '../src/engine/sleeve-filters.ts';
@@ -124,6 +125,7 @@ for (const b of books) {
       if (b.signal === 'deliveryAccum') return deliveryAccum({ el: el500, series, t, dates, held, fund: fundRows, st: stx, group: (sym) => industry[sym] ?? null }, delivEnv, plog);
     if (BA_SIGNALS.has(b.signal)) { if (!fundOk) { st.fundMissing = (st.fundMissing ?? 0) + 1; return null; } const bx = { el: el500, series, t, dates, held, fund: fundRows, st: stx, group: (sym) => industry[sym] ?? null };
       return b.signal === 'valueLite' ? valueLite(bx) : b.signal === 'qualityLite' ? qualityLite(bx) : b.signal === 'fallen' ? fallen(bx) : b.signal === 'compounder' ? compounder(bx) : b.signal === 'magic' ? magic(bx) : b.signal === 'piotroski' ? piotroski(bx) : b.signal === 'fullQuality' ? fullQuality(bx) : pead(bx, wide, plog); }
+    if (b.signal === 'lowVol') { const m = +D.slice(5, 7); return lowVol({ el: el500, series, t, dates, held }, { quarterEnd: [3, 6, 9, 12].includes(m) && sessionsLeftInMonth(D, cal.sessionsBetween.bind(cal)) === 0, started: !!stx.started }); }
     const x = ctxOf(held); if (b.signal === 'industry') return industryMomentum(x); if (b.signal === 'pullback') return pullback(pullCtx(held), wide, plog);
     if (b.signal === 'high52') return high52(x); if (b.signal === 'weekly121') return weekly121(x); if (b.signal === 'donchian') return donchian(x, wide);
     if (b.signal === 'turnOfMonth') return turnOfMonth(x, sessionsLeftInMonth(D, cal.sessionsBetween.bind(cal)), wide); return null; };

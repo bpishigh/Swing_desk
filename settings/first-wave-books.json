@@ -216,6 +216,15 @@
       "startAfter": "2026-11-19",
       "comparator": "n500",
       "batch": "C"
+    },
+    {
+      "id": "lv-c285-lowvol",
+      "rule": "C-285",
+      "name": "Low-volatility 30 (labelled exception)",
+      "signal": "lowVol",
+      "startAfter": "2026-12-06",
+      "comparator": "n500",
+      "batch": "A"
     }
   ],
   "navFunds": [

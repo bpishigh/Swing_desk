@@ -6,7 +6,7 @@ export const BOOK = { goneSessions: 5, startValue: 100, weight: 0.05, maxNames: 
 
 export interface Pos { sh: number; entry: number; entryDate: string; high: number; stop: number; fixStop?: number; stop0?: number; half?: boolean; m50?: number }   // fixStop..m50: only for SEPA-mode books (st.risk set): a fixed stop price, the first stop, the half-sale flag, last night's 50-day average
 export interface Closed { sym: string; entryDate: string; exitDate: string; entry: number; exit: number; ret: number; why: 'stop' | 'rule' | 'gone'; part?: boolean }
-export interface Buy { sym: string; value: number; stop: number; stopPx?: number }   // stopPx: absolute stop price (SEPA mode)
+export interface Buy { sym: string; value: number; stop: number; stopPx?: number; w?: number }   // w: target weight of the book for this name (LOWVOL); default is the book's own weight   // stopPx: absolute stop price (SEPA mode)
 export interface Pending { signalDate: string; buys: Buy[]; sells: string[] }
 export interface BookState {
   id: string; startAfter: string; cash: number; pos: Record<string, Pos>; lastValue: Record<string, number>;
@@ -61,7 +61,7 @@ export function stepBook(st: BookState, e: Env): BookState {
         if (st.risk) {   // SEPA mode: size = risk / stop width, capped; a signal that finds too little cash is skipped and logged, never cut down
           stopPx = Math.max(b.stopPx ?? 0, (1 - (st.stopCap ?? 0.1)) * x); width = (x - stopPx) / x; if (!(width > 0)) continue;
           amt = Math.min(st.risk * V / width, (st.posCap ?? 0.25) * V); if (st.cash / (1 - e.tier(b.value) / 2) < amt * 0.999) { st.skipped.push({ date: D, sym: b.sym, width, why: 'no cash' }); continue; }
-        } else amt = Math.min((st.weight ?? BOOK.weight) * V, st.cash / (1 - e.tier(b.value) / 2));
+        } else amt = Math.min((b.w ?? st.weight ?? BOOK.weight) * V, st.cash / (1 - e.tier(b.value) / 2));
         if (!(amt > 0)) continue;
         const cost = amt * e.tier(b.value) / 2; (st.costs ??= {})[D.slice(0, 7)] = ((st.costs ??= {})[D.slice(0, 7)] ?? 0) + cost; st.cash -= amt; traded += amt; st.slipCum += amt * BOOK.slipEachWay; st.lastValue[b.sym] = b.value;
         st.pos[b.sym] = { sh: (amt - cost) / x, entry: x, entryDate: D, high: x, stop: st.risk ? width : b.stop, ...(st.risk ? { fixStop: stopPx, stop0: stopPx } : {}) };
