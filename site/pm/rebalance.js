@@ -3,6 +3,7 @@
 // never ELSS inside its 3-year lock-in, never a holding with no asset class), cheapest in tax first. 3. A sale below the minimum trade, or whose cost is too large a share of it, is skipped.
 // Estimates exclude surcharge and cess; slab-rate lines are priced at the slab rate the person types (no figure while it is unset). Exit loads come from data/rules/exit-loads.json (typed, with evidence); a fund with no recorded load that was bought inside the usual window is flagged to check. At most one sale suggestion per class per quarter unless the drift passes twice the band.
 import { TARGET_CLASSES,                  } from './allocation.js';
+import { heldLong, shortUntil } from './ledger.js';
 
                                                                             
 /** Routes `amount` of new money. Classes in `exclude` (over their band, or being sold) do not receive the money left after every shortfall is filled, but still fill their own shortfall to target (C-87, C-89). Shortfall = target × (capital + amount) − what is held. Fills shortfalls in proportion; any surplus is spread by target weight. Sums to `amount`, never negative. */
@@ -49,7 +50,13 @@ const days = (a        , b        ) => Math.round((Date.parse(b) - Date.parse(a)
 export function isLong(rules       , l         , today        )                 {
   const r = rules.types[l.type]; if (!r || r.long_after_days === null || r.long_after_days === undefined) return null;
   if (r.deemed_short_if_bought_on_or_after && l.date >= r.deemed_short_if_bought_on_or_after) return false;
-  return days(l.date, today) > r.long_after_days;
+  return heldLong(l.date, today, r.long_after_days);
+}
+/** Days from `today` until a short-term lot turns long-term (the day after its 12- or 24-month date); 0 or less once long. */
+export function daysToLong(rules       , l         , today        )                {
+  const r = rules.types[l.type]; if (!r || r.long_after_days === null || r.long_after_days === undefined) return null;
+  if (r.deemed_short_if_bought_on_or_after && l.date >= r.deemed_short_if_bought_on_or_after) return null;
+  return days(today, shortUntil(l.date, r.long_after_days)) + 1;
 }
 /** Sale order from the design: Exit-verdict names, Weak-fund lots (C-90), loss lots, long-term equity (exemption applies), other long-term, short-term. */
 function groupOf(rules       , l         , today        , exit             , weak              = new Set())                                              {

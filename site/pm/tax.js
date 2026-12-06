@@ -1,6 +1,6 @@
 // Automatic tax view: per person, financial year and tax type. Realised gains from the FIFO replay, after deductible charges,
 // then same-year set-off, the equity exemption and estimated tax (before surcharge and cess). Breaks stay out of totals and raise a banner.
-                                                    
+import { heldLong,                            } from './ledger.js';
                                                
                                                         
 
@@ -21,7 +21,7 @@ export function taxView(rep        , typeOf                            , expense
     const rr0 = rule                                                                                   ;
     const longAfter = rr0.deemed_short_if_bought_on_or_after && r.buyDate >= rr0.deemed_short_if_bought_on_or_after ? 1e9 : rr0.long_after_days;
     if (longAfter === null) { line.unlabeled += gain; continue; }
-    if (r.days > longAfter) line.ltcg += gain; else line.stcg += gain;
+    if (heldLong(r.buyDate, r.sellDate, longAfter)) line.ltcg += gain; else line.stcg += gain;
   }
   return taxFromLines(new Map([...byFy].map(([f, m]) => [f, [...m.values()]])), rules, rep.breaks.length);
 }

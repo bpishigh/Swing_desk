@@ -199,7 +199,7 @@ import { sizeOrders, openRiskOf } from './pm/swingorders.js';
 import { journalReport } from './pm/swingjournal.js';
 import { acctAllocation, mergeHoldings, householdJournal, poolAccounts, poolInputs, candidatesFrom, orderRun, normName } from './pm/orderinputs.js';
 import { lookThrough, schemeBase } from './pm/lookthrough.js';
-import { isLong, applyQuarterCap } from './pm/rebalance.js';
+import { isLong, daysToLong, applyQuarterCap } from './pm/rebalance.js';
 import { switchCost } from './pm/switchcost.js';
 import { themeOf } from './pm/fundtheme.js';
 import { orderCharges } from './pm/charges.js';
@@ -967,7 +967,7 @@ function harvestRows(g) {
   const today = new Date().toISOString().slice(0, 10), rules = S.data.taxRules, cur = fy(today), y = g.years.find((v) => v.fy === cur);
   const latest = rules.types.listed_equity.rules.slice().sort((a, b) => b.transfer_from.localeCompare(a.transfer_from))[0], rate = { stcg: latest.stcg, ltcg: latest.ltcg };
   const pos = { stcg: Math.max(0, y?.equity.taxable.stcg ?? 0), ltcgTaxable: Math.max(0, y?.equity.taxable.ltcg ?? 0) }, exLeft = y ? Math.max(0, y.equity.exemption - y.equity.exemptionUsed) : latest.exemption;
-  const lots0 = g.list.flatMap((a) => { const sym = new Map(a.report.holdings.map((h) => [h.name, h.symbol])); return (a.report.openLots ?? []).filter((l) => l.kind === 'Stock' && l.type === 'listed_equity' && l.book === 'Legacy').map((l) => ({ account: a.label, name: l.name, symbol: sym.get(l.name), date: l.date, qty: l.qty, unitCost: l.unitCost, price: l.price, long: isLong(rules, l, today) === true, daysToLong: Math.round((Date.parse(l.date) + 366 * 86400000 - Date.parse(today)) / 86400000) })); });
+  const lots0 = g.list.flatMap((a) => { const sym = new Map(a.report.holdings.map((h) => [h.name, h.symbol])); return (a.report.openLots ?? []).filter((l) => l.kind === 'Stock' && l.type === 'listed_equity' && l.book === 'Legacy').map((l) => ({ account: a.label, name: l.name, symbol: sym.get(l.name), date: l.date, qty: l.qty, unitCost: l.unitCost, price: l.price, long: isLong(rules, l, today) === true, daysToLong: daysToLong(rules, l, today) ?? 0 })); });
   const exitN = new Set(g.list.flatMap((a) => a.report.holdings.filter((h) => h.kind === 'Stock' && svOf(h.symbol).label === 'Exit').map((h) => h.name)));
   const lots = lots0.filter((l) => !exitN.has(l.name));
   if (!lots0.length) return null;

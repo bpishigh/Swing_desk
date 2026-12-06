@@ -1,5 +1,5 @@
 // Schedule CG export: every realised sale row grouped the way the income-tax return asks for capital gains (design 7.1). Pure: rows in, CSV and totals out. Built in the browser; nothing is uploaded. A working aid to copy figures from, not a filed return.
-                                          
+import { heldLong,             } from './ledger.js';
                                                
 import { fy } from './tax.js';
                                                         
@@ -13,7 +13,7 @@ export function cgRows(rep        , typeOf                            , nameOf  
     const type = typeOf(r.key), rule = rules.types[type]                                                                                               ;
     const longAfter = !rule ? null : rule.deemed_short_if_bought_on_or_after && r.buyDate >= rule.deemed_short_if_bought_on_or_after ? 1e9 : rule.long_after_days;
     const exp = expense(r);
-    return { fy: fy(r.sellDate), name: nameOf(r.key), isin: KEY_ISIN.test(r.key) ? r.key : '', type, buyDate: r.buyDate, sellDate: r.sellDate, qty: r.qty, proceeds: r.proceeds, cost: r.cost, expenses: exp, gain: r.gain - exp, term: longAfter === null ? null : r.days > longAfter ? 'long' : 'short' };
+    return { fy: fy(r.sellDate), name: nameOf(r.key), isin: KEY_ISIN.test(r.key) ? r.key : '', type, buyDate: r.buyDate, sellDate: r.sellDate, qty: r.qty, proceeds: r.proceeds, cost: r.cost, expenses: exp, gain: r.gain - exp, term: longAfter === null ? null : heldLong(r.buyDate, r.sellDate, longAfter) ? 'long' : 'short' };
   });
 }
 

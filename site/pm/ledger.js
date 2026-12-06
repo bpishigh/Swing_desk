@@ -17,6 +17,16 @@
   
 
 const days = (a        , b        ) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+/** Last date a holding bought on `buy` is still short-term: the same calendar day 12 months on (24 months for 730 days), clamped to month end (29 Feb becomes 28 Feb). Long-term means sold after that date ("more than 12 months").
+ *  Counting 365 or 730 days is wrong by one day when the span contains a 29 February. A `longAfterDays` that is not 365 or 730 (for example the 1e9 "never long" marker) falls back to the day count. */
+export function shortUntil(buy        , longAfterDays        )         {
+  const months = longAfterDays === 365 ? 12 : longAfterDays === 730 ? 24 : null;
+  if (months === null && longAfterDays > 1e6) return '9999-12-31';   // never long
+  if (months === null) return new Date(Date.parse(buy) + longAfterDays * 86400000).toISOString().slice(0, 10);
+  const [y, m, d] = buy.split('-').map(Number), ty = y + months / 12, last = new Date(Date.UTC(ty, m, 0)).getUTCDate();
+  return `${ty}-${String(m).padStart(2, '0')}-${String(Math.min(d, last)).padStart(2, '0')}`;
+}
+export const heldLong = (buy        , sell        , longAfterDays        )          => sell > shortUntil(buy, longAfterDays);
 export const keyOf = (t       ) => t.isin || t.instrument.toUpperCase();
 
 // `longAfterDays`: 365 for listed equity and equity funds (design section 7 rules table); null leaves the label unset.
@@ -52,7 +62,7 @@ export function replay(trades         , longAfterDays                = 365, even
     while (left > 1e-9 && q.length) {
       const lot = q[0]; const take = Math.min(lot.qty, left);
       const d = days(lot.date, t.date);
-      realised.push({ key: k, buyDate: lot.date, sellDate: t.date, qty: take, cost: take * lot.unitCost, proceeds: take * t.price, gain: take * (t.price - lot.unitCost), days: d, long: longAfterDays === null ? null : d > longAfterDays });
+      realised.push({ key: k, buyDate: lot.date, sellDate: t.date, qty: take, cost: take * lot.unitCost, proceeds: take * t.price, gain: take * (t.price - lot.unitCost), days: d, long: longAfterDays === null ? null : heldLong(lot.date, t.date, longAfterDays) });
       lot.qty -= take; left -= take; if (lot.qty <= 1e-9) q.shift();
     }
     if (left > 1e-9) breaks.push({ key: k, instrument: t.instrument, date: t.date, qty: left, proceeds: left * t.price });
