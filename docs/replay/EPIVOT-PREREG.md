@@ -27,3 +27,14 @@ Family of 2 variants. A pass of both is one finding, not two; a pass of one only
 
 ## Not tested
 The 5-minute opening-range-high entry (needs intraday history; a forward 5-minute log is a separate, later step); portfolio-level sizing; the market filter alone; options. One run.
+
+## Results (one run per market; docs/replay/EPIVOT-output.txt)
+India: 48 signals in total (9 in 2019-2022, 39 from 2023); none in 2019 or 2020, so the results-filing catalyst filter, not the market, set the sample (the filings store gives usable as-of dates mainly from 2021). Variant A (exit below the 10-session mean): mean net +3.14% per trade (median -1.36%, 42% winners, profit factor 1.96, mean excluding the best two +1.31%, excess over the index +2.10%, average hold 10 sessions). Variant B (20-session mean): mean net +5.01% (median -1.92%, 44% winners, profit factor 2.42, excluding the best two +2.54%, excess +3.64%, average hold 17 sessions). Both are positive in both halves, but 2023 was flat (A +0.06%, B -0.58%) and 2026 weak for A (-0.29%).
+Bar: both variants FAIL, on sample size only: n 48 against 150 required (and 9 in the first half against 50). Every other condition (mean net above zero in both halves, profit factor at least 1.3, excess over the index above zero in both halves, mean excluding the best two above zero) is met on this small sample.
+US (information only; closes and volume only, no catalyst filter, survivors-only store): 2,767 signals, mean net +0.07% (median -1.60%, 42% winners, profit factor 1.02), excess over SPY -0.35%. The generic gap-plus-volume pivot has no edge after cost without the earnings filter and the range test.
+
+## Disclosure and verdict
+- Registered verdict: FAIL (underpowered, not a negative finding). The point estimates match the setup's published profile (low hit rate, a few large winners carrying the mean) but 48 trades cannot tell skill from luck; the mean excluding the best two is +1.3% (A) and +2.5% (B), against a trade standard error of several points.
+- The US run says the earnings gap alone is not enough; the extra filters (results within 3 sessions, neglected stock, upper-half close, market filter) are what a larger India sample would have to show matter, and the US store cannot test them.
+- Not done: the signal count without the results filter was not examined (that would be a second look at spent data); portfolio sizing; the 5-minute opening-range entry.
+- Next step if wanted: widen the sample on its own registration, either with a wider results-date source (NSE board-meeting dates exist for about 500 names, 2019 on, in data/india/results-dates.json) or a forward log from today with no change to the rules. The forward log needs about 150 signals; at about 2 a month that is years, so a wider historical sample is the only practical route.
