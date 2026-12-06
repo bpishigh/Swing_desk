@@ -1,0 +1,74 @@
+
+===== LOWVOL India | 4205 symbols, 4196 sessions 2010-01-04 to 2026-12-04 | cost 0.65% per side =====
+rebalances 59, first fill 2012-04-02, last window ends 2026-12-04; average one-way turnover LV 22.15%, EW 22.84%, MOM 52.88%
+
+whole
+  LV: CAGR 12.93% vol 12.59% Sharpe 1.03 max drawdown -27.26%
+  EW: CAGR 8.00% vol 19.43% Sharpe 0.49 max drawdown -54.20%
+  MOM: CAGR 8.44% vol 23.28% Sharpe 0.47 max drawdown -55.24%
+
+first half (to 2019-01-01)
+  LV: CAGR 13.64% vol 11.23% Sharpe 1.19 max drawdown -16.24%
+  EW: CAGR 5.91% vol 18.54% Sharpe 0.40 max drawdown -31.16%
+  MOM: CAGR 4.88% vol 20.93% Sharpe 0.33 max drawdown -39.27%
+
+second half (from 2019-01-01)
+  LV: CAGR 12.29% vol 13.64% Sharpe 0.92 max drawdown -27.26%
+  EW: CAGR 9.79% vol 20.16% Sharpe 0.57 max drawdown -45.31%
+  MOM: CAGR 11.40% vol 25.10% Sharpe 0.56 max drawdown -45.73%
+
+Nifty-500-or-SPY index over the same dates: total 450.16% CAGR 12.33%
+correlation of daily returns: LV vs MOM 0.74, LV vs EW 0.84
+
+by calendar year (LV / EW / MOM, excess LV minus EW):
+  2012: 13.96% / 8.31% / 11.55% excess 5.65%
+  2013: 9.48% / -11.81% / -20.72% excess 21.29%
+  2014: 29.82% / 37.33% / 34.60% excess -7.51%
+  2015: 2.77% / -3.34% / 10.98% excess 6.11%
+  2016: 4.26% / -1.48% / -16.50% excess 5.75%
+  2017: 29.11% / 40.02% / 53.62% excess -10.91%
+  2018: 4.43% / -16.27% / -18.20% excess 20.70%
+  2019: 6.64% / -7.09% / 3.00% excess 13.72%
+  2020: 27.23% / 14.15% / 15.05% excess 13.08%
+  2021: 18.67% / 33.46% / 40.14% excess -14.79%
+  2022: 3.13% / -5.49% / -16.08% excess 8.62%
+  2023: 23.24% / 33.42% / 42.67% excess -10.18%
+  2024: 7.04% / 15.51% / 29.74% excess -8.47%
+  2025: 11.26% / -0.81% / -13.86% excess 12.06%
+  2026: 1.19% / 1.19% / 4.36% excess 0.00%
+
+BAR: (1) Sharpe higher in both halves yes; (2) smaller max drawdown yes; (3) correlation vs MOM below 0.6 no; (4) CAGR within 1 point of EW yes => FAIL
+
+===== LOWVOL US (information only) | 2367 symbols, 2548 sessions 2016-10-17 to 2026-12-04 | cost 0.20% per side =====
+rebalances 36, first fill 2018-01-02, last window ends 2026-12-04; average one-way turnover LV 21.94%, EW 19.96%, MOM 50.10%
+
+whole
+  LV: CAGR 6.63% vol 15.30% Sharpe 0.50 max drawdown -33.42%
+  EW: CAGR 10.11% vol 22.42% Sharpe 0.54 max drawdown -36.58%
+  MOM: CAGR 16.17% vol 35.86% Sharpe 0.60 max drawdown -49.29%
+
+first half (to 2022-01-01)
+  LV: CAGR 10.29% vol 18.47% Sharpe 0.62 max drawdown -33.42%
+  EW: CAGR 13.64% vol 22.86% Sharpe 0.67 max drawdown -36.28%
+  MOM: CAGR 19.55% vol 31.88% Sharpe 0.72 max drawdown -34.61%
+
+second half (from 2022-01-01)
+  LV: CAGR 3.74% vol 12.13% Sharpe 0.36 max drawdown -17.74%
+  EW: CAGR 7.31% vol 22.05% Sharpe 0.43 max drawdown -33.38%
+  MOM: CAGR 13.49% vol 38.81% Sharpe 0.52 max drawdown -47.45%
+
+Nifty-500-or-SPY index over the same dates: total 169.19% CAGR 11.75%
+correlation of daily returns: LV vs MOM 0.40, LV vs EW 0.68
+
+by calendar year (LV / EW / MOM, excess LV minus EW):
+  2018: -3.93% / -9.51% / -11.28% excess 5.58%
+  2019: 24.52% / 27.46% / 32.44% excess -2.95%
+  2020: 4.20% / 26.54% / 67.99% excess -22.34%
+  2021: 18.66% / 14.23% / 3.41% excess 4.44%
+  2022: -4.41% / -27.06% / -25.09% excess 22.65%
+  2023: -3.47% / 25.19% / 14.25% excess -28.66%
+  2024: 11.81% / 17.87% / 46.20% excess -6.06%
+  2025: 6.50% / 24.13% / 34.71% excess -17.63%
+  2026: 8.98% / 5.79% / 10.37% excess 3.19%
+
+US is information only: no pass or fail.
