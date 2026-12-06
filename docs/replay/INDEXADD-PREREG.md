@@ -32,3 +32,12 @@ A candidate for a registered calendar sleeve (buy additions the session after ea
 
 ## Not tested
 Selling short deletions (not possible in the cash book); holding past the effective date; Nifty Next 50 or Midcap 150 additions that follow a mid-cycle replacement; the March 2019 review and pre-2018 reviews; sectoral and smallcap index changes. One run; family of 1 (one cell: the C-284 deletion cell is the other, already closed).
+
+## Results (one run; docs/replay/INDEXADD-output.txt)
+17 reviews, 190 events after dropping 91 demotions, 64 with under 260 sessions of history, 6 below the liquidity floor, 2 unmatched symbols and 1 without a price. Mean window 22.5 sessions. Net after 1.3% cost: mean -2.1%, median -2.9%; Nifty 500 over the same windows -1.5%; mean abnormal -0.6% (t -0.70); 41% of events positive; ex best 2 -1.1%. Review-clustered t -0.82, 5 of 17 reviews positive. Halves: before 2022 +0.3% (n 86), from 2022 -1.3% (n 104). Against the equal-weight liquid control +1.0% (only condition 4 holds). Gross of the 1.3% cost the cell is about -0.8%, level with the index: the announcement jump is already in the price (0.5% left on average at the entry close), and the run into the effective date is not there on this list.
+Bar: conditions 1, 2, 3 and 5 fail; 4 holds. Verdict FAIL. No book.
+
+## Disclosure
+- 64 additions were dropped for short history (new listings and recent re-entries), so the cell speaks for seasoned additions only.
+- Same data limits as C-284 (summarising reader, one third-party copy, missing reviews). A misread symbol adds noise.
+- The 1.3% cost is conservative for a 22-session hold; at 0.4% (intraday-style) the cell would be about +0.1% abnormal, still not near t 2. Not used for the verdict.
