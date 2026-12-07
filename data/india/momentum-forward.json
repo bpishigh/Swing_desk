@@ -1766,6 +1766,32 @@
    "basis": 1039.27,
    "width": 8.45,
    "room": 2.17
+  },
+  "CYIENTDLM|2|2026-12-07": {
+   "sym": "CYIENTDLM",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-07",
+   "trigger": 884.72,
+   "stop": 813.1,
+   "limit": 893.57,
+   "basis": 884.72,
+   "width": 8.09,
+   "room": 2.46
+  },
+  "CYIENTDLM|4|2026-12-07": {
+   "sym": "CYIENTDLM",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-07",
+   "trigger": 884.72,
+   "stop": 813.1,
+   "limit": 893.57,
+   "basis": 884.72,
+   "width": 8.09,
+   "room": 2.46
   }
  },
  "lastLogged": {
@@ -1885,10 +1911,12 @@
   "NRBBEARING|2": "2026-12-04",
   "NRBBEARING|4": "2026-12-04",
   "SAKAR|2": "2026-12-04",
-  "SAKAR|4": "2026-12-04"
+  "SAKAR|4": "2026-12-04",
+  "CYIENTDLM|2": "2026-12-07",
+  "CYIENTDLM|4": "2026-12-07"
  },
  "summary": {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -1961,7 +1989,7 @@
     },
     "others": {
      "matured": 14,
-     "open": 54,
+     "open": 56,
      "meanNet": 0.0342,
      "win": 0.643,
      "excess": -0.03

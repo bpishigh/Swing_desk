@@ -1,34 +1,34 @@
 {
  "id": "bc-hl-m3",
  "startAfter": "2026-11-19",
- "cash": 0.08846697642880244,
+ "cash": 0.08851566547914676,
  "pos": {
   "TFCILTD": {
    "sh": 0.01156720741599073,
    "entry": 172.6,
    "entryDate": "2026-11-23",
-   "high": 174.94,
+   "high": 175.82,
    "stop": 0.35
   },
   "GCSL": {
    "sh": 0.002334152334152334,
    "entry": 854.7,
    "entryDate": "2026-11-23",
-   "high": 871.4,
+   "high": 881.7,
    "stop": 0.35
   },
   "SANSERA": {
    "sh": 0.00041607619206402135,
    "entry": 4798.4,
    "entryDate": "2026-11-23",
-   "high": 5100.1,
+   "high": 5132.6,
    "stop": 0.35
   },
   "ICIL": {
    "sh": 0.003439655172413793,
    "entry": 580,
    "entryDate": "2026-11-23",
-   "high": 681.5,
+   "high": 688.3,
    "stop": 0.35
   },
   "WELSPUNLIV": {
@@ -49,7 +49,7 @@
    "sh": 0.001383495145631068,
    "entry": 1442,
    "entryDate": "2026-11-23",
-   "high": 1544.6,
+   "high": 1545,
    "stop": 0.35
   },
   "SGMART": {
@@ -63,7 +63,7 @@
    "sh": 0.0006880733944954129,
    "entry": 2899.4,
    "entryDate": "2026-11-23",
-   "high": 2996.9,
+   "high": 3025,
    "stop": 0.35
   },
   "THELEELA": {
@@ -133,7 +133,7 @@
    "sh": 0.018327571167173942,
    "entry": 108,
    "entryDate": "2026-11-25",
-   "high": 119.15,
+   "high": 122.94,
    "stop": 0.35
   },
   "HMAAGRO": {
@@ -147,14 +147,14 @@
    "sh": 0.01123340327843731,
    "entry": 176.47,
    "entryDate": "2026-11-25",
-   "high": 178.64,
+   "high": 184.16,
    "stop": 0.35
   },
   "COFORGE": {
    "sh": 0.0009150595810845734,
    "entry": 2168,
    "entryDate": "2026-11-25",
-   "high": 2168,
+   "high": 2252,
    "stop": 0.35
   },
   "SPORTKING": {
@@ -175,14 +175,14 @@
    "sh": 0.0008047727551530316,
    "entry": 2457.9,
    "entryDate": "2026-11-26",
-   "high": 2592,
+   "high": 2752,
    "stop": 0.35
   },
   "DIVISLAB": {
    "sh": 0.00016846663159652826,
    "entry": 11741.5,
    "entryDate": "2026-11-26",
-   "high": 12841,
+   "high": 12875,
    "stop": 0.35
   },
   "SHIVAUM": {
@@ -210,14 +210,14 @@
    "sh": 0.004694928303874797,
    "entry": 421,
    "entryDate": "2026-11-26",
-   "high": 478,
+   "high": 489.05,
    "stop": 0.35
   },
   "AARTIPHARM": {
    "sh": 0.0019227284201666242,
    "entry": 1028,
    "entryDate": "2026-11-26",
-   "high": 1119.5,
+   "high": 1134.6,
    "stop": 0.35
   },
   "ABDL": {
@@ -238,7 +238,7 @@
    "sh": 0.005104623800913897,
    "entry": 391.55,
    "entryDate": "2026-11-30",
-   "high": 439.9,
+   "high": 453.75,
    "stop": 0.35
   },
   "FILATEX": {
@@ -252,7 +252,7 @@
    "sh": 0.002159383484428615,
    "entry": 924.9,
    "entryDate": "2026-11-30",
-   "high": 929.7,
+   "high": 929.9,
    "stop": 0.35
   },
   "RUBICON": {
@@ -280,7 +280,7 @@
    "sh": 0.005087271570786747,
    "entry": 392,
    "entryDate": "2026-11-30",
-   "high": 405.1,
+   "high": 408.7,
    "stop": 0.35
   },
   "DBOL": {
@@ -294,21 +294,21 @@
    "sh": 0.0010028340242412065,
    "entry": 2010,
    "entryDate": "2026-12-01",
-   "high": 2058.8,
+   "high": 2127.6,
    "stop": 0.35
   },
   "EIMCOELECO": {
    "sh": 0.0006929172872893863,
    "entry": 2909,
    "entryDate": "2026-12-01",
-   "high": 2909,
+   "high": 2910.7,
    "stop": 0.35
   },
   "TIMEX": {
    "sh": 0.002633873150312795,
    "entry": 766.45,
    "entryDate": "2026-12-01",
-   "high": 789.75,
+   "high": 798.8,
    "stop": 0.35
   },
   "URBANCO": {
@@ -322,7 +322,7 @@
    "sh": 0.013004492830482741,
    "entry": 155,
    "entryDate": "2026-12-01",
-   "high": 156.11,
+   "high": 156.15,
    "stop": 0.35
   },
   "GLAND": {
@@ -350,7 +350,7 @@
    "sh": 0.00003773699299007098,
    "entry": 53535,
    "entryDate": "2026-12-01",
-   "high": 53995,
+   "high": 56300,
    "stop": 0.35
   }
  },
@@ -463,19 +463,25 @@
    "v": 102.5702,
    "vs": 102.4702,
    "x": 0.9991
+  },
+  {
+   "d": "2026-12-07",
+   "v": 103.5742,
+   "vs": 103.4742,
+   "x": 0.9991
   }
  ],
  "skipped": [],
  "slipCum": 0.0999784179288875,
  "cashDays": {
-  "credited": 8,
+  "credited": 9,
   "missing": 1
  },
  "started": "2026-11-23",
  "lastSignal": "2026-11-30",
- "lastStep": "2026-12-04",
+ "lastStep": "2026-12-07",
  "weight": 0.02,
- "lastNavDate": "2026-12-03",
+ "lastNavDate": "2026-12-06",
  "signalLog": [
   {
    "date": "2026-11-20",
@@ -2105,6 +2111,314 @@
    "date": "2026-12-04",
    "sym": "MCX",
    "ret126": 0.451,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "CUPID",
+   "ret126": 2.409,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "MACPOWER",
+   "ret126": 1.766,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "RAYMOND",
+   "ret126": 1.651,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SHALPAINTS",
+   "ret126": 1.454,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "TFCILTD",
+   "ret126": 1.326,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "GCSL",
+   "ret126": 1.139,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "RPEL",
+   "ret126": 1.106,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SYNCOMF",
+   "ret126": 1.095,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "KAPSTON",
+   "ret126": 1.068,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "ICIL",
+   "ret126": 1.066,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SHREEJISPG",
+   "ret126": 1.033,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "JYOTICNC",
+   "ret126": 0.979,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SBC",
+   "ret126": 0.965,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "GMMPFAUDLR",
+   "ret126": 0.957,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "DIVISLAB",
+   "ret126": 0.952,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "LAURUSLABS",
+   "ret126": 0.928,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "EIMCOELECO",
+   "ret126": 0.893,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "PGIL",
+   "ret126": 0.841,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "TIMEX",
+   "ret126": 0.836,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "AARTIPHARM",
+   "ret126": 0.762,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "UTTAMSUGAR",
+   "ret126": 0.761,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SANSERA",
+   "ret126": 0.754,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "STYLEBAAZA",
+   "ret126": 0.749,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SAMBHV",
+   "ret126": 0.745,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SAILIFE",
+   "ret126": 0.71,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SBCL",
+   "ret126": 0.708,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SCPL",
+   "ret126": 0.662,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SONACOMS",
+   "ret126": 0.629,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "NEOGEN",
+   "ret126": 0.607,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "DALMIASUG",
+   "ret126": 0.601,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "PARAGMILK",
+   "ret126": 0.585,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "COFORGE",
+   "ret126": 0.568,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "AKUMS",
+   "ret126": 0.565,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "RACLGEAR",
+   "ret126": 0.563,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "NAVINFLUOR",
+   "ret126": 0.558,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "CYIENT",
+   "ret126": 0.552,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "INOXINDIA",
+   "ret126": 0.541,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "PDSL",
+   "ret126": 0.528,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "BOSCHLTD",
+   "ret126": 0.522,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "CORONA",
+   "ret126": 0.514,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "PPLPHARMA",
+   "ret126": 0.504,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "FLUOROCHEM",
+   "ret126": 0.502,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "ANTHEM",
+   "ret126": 0.478,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "RKFORGE",
+   "ret126": 0.458,
    "taken": false,
    "why": "no slot"
   }

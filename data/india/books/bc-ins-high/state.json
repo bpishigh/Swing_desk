@@ -1,7 +1,7 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 92.05271890837612,
+ "cash": 92.10338142275366,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
@@ -21,14 +21,14 @@
    "sh": 0.002466007416563659,
    "entry": 809,
    "entryDate": "2026-12-03",
-   "high": 817.75,
+   "high": 820.25,
    "stop": 0.35
   },
   "SANGAMIND": {
    "sh": 0.0027475862068965518,
    "entry": 725,
    "entryDate": "2026-12-03",
-   "high": 727.4,
+   "high": 740.75,
    "stop": 0.35
   }
  },
@@ -38,7 +38,17 @@
   "RKFORGE": 786984308.4799999,
   "SANGAMIND": 91876104.8475
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-07",
+  "buys": [
+   {
+    "sym": "UDS",
+    "value": 33286839.496999998,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -53,19 +63,25 @@
    "v": 99.9203,
    "vs": 99.9123,
    "x": 0.0787
+  },
+  {
+   "d": "2026-12-07",
+   "v": 100.0422,
+   "vs": 100.0342,
+   "x": 0.0794
   }
  ],
  "skipped": [],
  "slipCum": 0.008,
  "cashDays": {
-  "credited": 2,
+  "credited": 3,
   "missing": 0
  },
  "started": "2026-12-03",
- "lastSignal": "2026-12-02",
- "lastStep": "2026-12-04",
+ "lastSignal": "2026-12-07",
+ "lastStep": "2026-12-07",
  "weight": 0.02,
- "lastNavDate": "2026-12-03",
+ "lastNavDate": "2026-12-06",
  "signalLog": [
   {
    "date": "2026-12-02",
@@ -150,6 +166,41 @@
    "ret126": 0.364,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "ARIS",
+   "ret126": 0.74,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "DBOL",
+   "ret126": 0.47,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "RKFORGE",
+   "ret126": 0.458,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SANGAMIND",
+   "ret126": 0.405,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "UDS",
+   "ret126": 0.242,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
   "orders": 2,
-  "open": 0,
-  "pending": 1,
+  "open": 1,
+  "pending": 0,
   "notFilled": 1,
   "closed": 0,
   "meanR": null,
@@ -13,8 +13,8 @@
  },
  "capwaived": {
   "orders": 35,
-  "open": 8,
-  "pending": 2,
+  "open": 10,
+  "pending": 0,
   "notFilled": 13,
   "closed": 12,
   "meanR": 0.2624459597478724,
@@ -22,74 +22,13 @@
  },
  "comparator": {
   "orders": 11,
-  "open": 3,
-  "pending": 1,
+  "open": 4,
+  "pending": 0,
   "notFilled": 1,
   "closed": 6,
   "meanR": 0.295182236423746,
   "winRate": 0.8333333333333334
  },
  "light": "green",
- "newOrdersTonight": [
-  {
-   "stream": "capwaived",
-   "sym": "SONACOMS",
-   "setup": "2",
-   "trigger": 970.44,
-   "stop": 904.92,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [
-    "inside base",
-    "room fail"
-   ],
-   "stopPct": 6.75,
-   "maxStopPct": 7,
-   "roomR": -0.02
-  },
-  {
-   "stream": "comparator",
-   "sym": "SONACOMS",
-   "setup": "2",
-   "trigger": 958.5,
-   "stop": 892.98,
-   "status": "pending",
-   "kind": "close",
-   "tags": [
-    "inside base",
-    "room fail"
-   ],
-   "stopPct": 6.84,
-   "maxStopPct": 7,
-   "roomR": 0.16
-  },
-  {
-   "stream": "official",
-   "sym": "AUROPHARMA",
-   "setup": "2",
-   "trigger": 1906.41,
-   "stop": 1792,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [],
-   "stopPct": 6,
-   "maxStopPct": 7,
-   "roomR": null
-  },
-  {
-   "stream": "capwaived",
-   "sym": "AUROPHARMA",
-   "setup": "2",
-   "trigger": 1906.41,
-   "stop": 1801.46,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [
-    "inside base"
-   ],
-   "stopPct": 5.5,
-   "maxStopPct": 7,
-   "roomR": null
-  }
- ]
+ "newOrdersTonight": []
 }

@@ -1,40 +1,30 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "rows": {
   "AUROPHARMA": {
    "date": "2026-11-04",
    "move": 0.0534,
    "excess": 0.02
   },
-  "LAURUSLABS": {
-   "date": "2026-10-29",
-   "move": 0.1025,
-   "excess": 0.1101
-  },
-  "RUBICON": {
-   "date": "2026-11-05",
-   "move": -0.0335,
-   "excess": -0.0433
-  },
   "SANSERA": {
    "date": "2026-11-05",
    "move": -0.0244,
    "excess": -0.0342
   },
+  "LAURUSLABS": {
+   "date": "2026-10-29",
+   "move": 0.1025,
+   "excess": 0.1101
+  },
+  "ACUTAAS": {
+   "date": "2026-10-27",
+   "move": 0.1079,
+   "excess": 0.0927
+  },
   "DIVISLAB": {
    "date": "2026-11-07",
    "move": 0.1014,
    "excess": 0.0817
-  },
-  "SONACOMS": {
-   "date": "2026-10-26",
-   "move": 0.1315,
-   "excess": 0.1086
-  },
-  "PTCIL": {
-   "date": "2026-11-14",
-   "move": -0.017,
-   "excess": -0.0118
   }
  }
 }

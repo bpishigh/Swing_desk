@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "source": "NSE event calendar",
  "dates": {
   "AUROPHARMA": {
@@ -22,17 +22,7 @@
    "sessions": null,
    "inWindow": null
   },
-  "LAURUSLABS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "RUBICON": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "ICIL": {
+  "RAYMOND": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -42,35 +32,45 @@
    "sessions": null,
    "inWindow": null
   },
-  "DIVISLAB": {
+  "LAURUSLABS": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SBCL": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SONACOMS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PTCIL": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "EIMCOELECO": {
+  "MACPOWER": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
   "SBC": {
    "date": "2029-05-29",
-   "sessions": 646,
+   "sessions": 645,
    "inWindow": false
+  },
+  "ACUTAAS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "DIVISLAB": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "PGIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ICIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "INDOMIM": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
   }
  }
 }

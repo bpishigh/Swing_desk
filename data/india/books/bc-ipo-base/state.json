@@ -43,6 +43,11 @@
    "date": "2026-12-04",
    "sym": "KRISHNADEF",
    "width": 0.1485
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "CORONA",
+   "width": 0.1396
   }
  ],
  "slipCum": 0,
@@ -52,8 +57,8 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-04",
- "lastNavDate": "2026-12-03",
+ "lastStep": "2026-12-07",
+ "lastNavDate": "2026-12-06",
  "signalLog": [
   {
    "date": "2026-11-30",
@@ -108,6 +113,14 @@
    "sym": "KRISHNADEF",
    "sessions": 229,
    "volRatio": 4.04,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "CORONA",
+   "sessions": 240,
+   "volRatio": 7.51,
    "taken": false,
    "why": "stop too wide"
   }

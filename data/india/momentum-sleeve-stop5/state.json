@@ -2,19 +2,17 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 2.4043084157425025,
+  "cash": 7.524057159792666,
   "shares": {
    "CUPID": 0.011590525541841498,
    "TFCILTD": 0.021820655411204752,
    "LAURUSLABS": 0.001987667428824301,
-   "STLTECH": 0.0058172140262776235,
    "DIVISLAB": 0.0004142748415606278,
    "ATHERENERG": 0.002571258786443303,
    "WELSPUNLIV": 0.0094439879083493,
    "WELCORP": 0.001423768572473536,
    "SAILIFE": 0.0009762725940994883,
    "SONACOMS": 0.0026843543252378023,
-   "SKYGOLD": 0.0017464064513173737,
    "PVRINOX": 0.0009536475152436303,
    "LENSKART": 0.005286094196275424,
    "NAVINFLUOR": 0.00026229201139485675,
@@ -569,14 +567,12 @@
    "CUPID": 433.7,
    "TFCILTD": 158.16,
    "LAURUSLABS": 2529,
-   "STLTECH": 655,
    "DIVISLAB": 9965,
    "ATHERENERG": 1955,
    "WELSPUNLIV": 283,
    "WELCORP": 2375,
    "SAILIFE": 1860.4,
    "SONACOMS": 939.55,
-   "SKYGOLD": 950,
    "PVRINOX": 1520,
    "LENSKART": 730,
    "NAVINFLUOR": 10563,
@@ -597,35 +593,33 @@
    "AEGISLOG": 1280.7
   },
   "high": {
-   "CUPID": 439.9,
-   "TFCILTD": 174.94,
-   "LAURUSLABS": 2592,
-   "STLTECH": 674.65,
-   "DIVISLAB": 12841,
+   "CUPID": 453.75,
+   "TFCILTD": 175.82,
+   "LAURUSLABS": 2752,
+   "DIVISLAB": 12875,
    "ATHERENERG": 1978,
    "WELSPUNLIV": 291.05,
-   "WELCORP": 2385.9,
-   "SAILIFE": 1877.5,
-   "SONACOMS": 969,
-   "SKYGOLD": 950.4,
+   "WELCORP": 2391.4,
+   "SAILIFE": 1982.3,
+   "SONACOMS": 979,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
-   "NAVINFLUOR": 10910,
-   "BOSCHLTD": 53995,
-   "ACUTAAS": 4190,
+   "NAVINFLUOR": 11049,
+   "BOSCHLTD": 56300,
+   "ACUTAAS": 4337,
    "MCX": 4112.3,
-   "AUROPHARMA": 1901.6,
+   "AUROPHARMA": 1915,
    "INDHOTEL": 921,
-   "SYRMA": 1624.5,
+   "SYRMA": 1660,
    "KALYANKJIL": 710.95,
    "GLENMARK": 3015.6,
    "KOTAKBANK": 529.95,
-   "PNB": 150,
+   "PNB": 151.8,
    "PAYTM": 1784,
    "NYKAA": 365.2,
-   "ETERNAL": 375.95,
-   "STYLEBAAZA": 555.35,
-   "AEGISLOG": 1399.5
+   "ETERNAL": 379,
+   "STYLEBAAZA": 589.7,
+   "AEGISLOG": 1408.6
   },
   "startedFill": "2026-11-03"
  },
@@ -812,6 +806,10 @@
   {
    "d": "2026-12-04",
    "v": 100.98
+  },
+  {
+   "d": "2026-12-07",
+   "v": 102.1572
   }
  ],
  "monthly": {
@@ -820,8 +818,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-04",
-   "v": 100.98
+   "d": "2026-12-07",
+   "v": 102.1572
   }
  },
  "stops": [
@@ -1008,18 +1006,25 @@
    "entry": 337,
    "price": 358.25,
    "ret": 0.0631
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "STLTECH",
-   "on": "2026-12-04"
+   "signalDate": "2026-12-04",
+   "fillDate": "2026-12-07",
+   "entry": 655,
+   "price": 613,
+   "ret": -0.0641
   },
   {
    "sym": "SKYGOLD",
-   "on": "2026-12-04"
+   "signalDate": "2026-12-04",
+   "fillDate": "2026-12-07",
+   "entry": 950,
+   "price": 894.85,
+   "ret": -0.0581
   }
  ],
- "stopChecked": "2026-12-04",
+ "stopQueue": [],
+ "stopChecked": "2026-12-07",
  "gone": []
 }

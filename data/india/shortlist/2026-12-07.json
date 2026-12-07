@@ -1,0 +1,42 @@
+{
+ "signalDate": "2026-12-07",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "AUROPHARMA",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1918.83,
+   "limit": 1938.02,
+   "stop": 1805.8,
+   "atrPct": 2.09
+  },
+  {
+   "sym": "HAPPYFORGE",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1951.8,
+   "limit": 1971.31,
+   "stop": 1848.3,
+   "atrPct": 3.55
+  },
+  {
+   "sym": "KOVAI",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 6935,
+   "limit": 7004.35,
+   "stop": 6471,
+   "atrPct": 2.78
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4320.5,
+   "limit": 4363.7,
+   "stop": 4029.1,
+   "atrPct": 3.57
+  }
+ ]
+}

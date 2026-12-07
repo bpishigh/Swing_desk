@@ -599,36 +599,36 @@
    "COFORGE": 2104.9
   },
   "high": {
-   "CUPID": 439.9,
-   "TFCILTD": 174.94,
-   "LAURUSLABS": 2592,
+   "CUPID": 453.75,
+   "TFCILTD": 175.82,
+   "LAURUSLABS": 2752,
    "STLTECH": 674.65,
-   "DIVISLAB": 12841,
+   "DIVISLAB": 12875,
    "ATHERENERG": 2002.8,
    "WELSPUNLIV": 291.05,
-   "WELCORP": 2385.9,
-   "SAILIFE": 1877.5,
-   "SONACOMS": 969,
+   "WELCORP": 2391.4,
+   "SAILIFE": 1982.3,
+   "SONACOMS": 979,
    "SKYGOLD": 950.4,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
-   "NAVINFLUOR": 10910,
-   "BOSCHLTD": 53995,
-   "ACUTAAS": 4190,
+   "NAVINFLUOR": 11049,
+   "BOSCHLTD": 56300,
+   "ACUTAAS": 4337,
    "MCX": 4112.3,
-   "AUROPHARMA": 1901.6,
+   "AUROPHARMA": 1915,
    "INDHOTEL": 921,
-   "SYRMA": 1616,
+   "SYRMA": 1660,
    "KALYANKJIL": 710.95,
    "GLENMARK": 3015.6,
    "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
-   "PNB": 150,
+   "PNB": 151.8,
    "PAYTM": 1784,
    "NYKAA": 365.2,
-   "ETERNAL": 375.95,
-   "STYLEBAAZA": 555.35,
-   "COFORGE": 2142.3
+   "ETERNAL": 379,
+   "STYLEBAAZA": 589.7,
+   "COFORGE": 2252
   },
   "startedFill": "2026-11-03"
  },
@@ -813,6 +813,10 @@
   {
    "d": "2026-12-04",
    "v": 104.4286
+  },
+  {
+   "d": "2026-12-07",
+   "v": 105.9023
   }
  ],
  "monthly": {
@@ -821,8 +825,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-04",
-   "v": 104.4286
+   "d": "2026-12-07",
+   "v": 105.9023
   }
  },
  "stops": [
@@ -907,7 +911,12 @@
    "ret": 0.0511
   }
  ],
- "stopQueue": [],
- "stopChecked": "2026-12-04",
+ "stopQueue": [
+  {
+   "sym": "STLTECH",
+   "on": "2026-12-07"
+  }
+ ],
+ "stopChecked": "2026-12-07",
  "gone": []
 }
