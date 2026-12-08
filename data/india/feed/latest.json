@@ -1,181 +1,181 @@
 {
- "date": "2026-12-07",
- "fetchedAt": "2026-12-07T14:08:14.755Z",
+ "date": "2026-12-08",
+ "fetchedAt": "2026-12-08T15:07:58.611Z",
  "bench": {
-  "r1m": 3.56,
-  "r3m": 9.01
+  "r1m": 3.62,
+  "r3m": 9.73
  },
  "sectors": {
   "Nifty IT": {
-   "close": 34443.95,
-   "date": "2026-12-07",
-   "sma50": 30971.95,
-   "sma200": 30036.78,
-   "r1m": 4.45,
-   "r3m": 14.83,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 34655.9,
+   "date": "2026-12-08",
+   "sma50": 31089.19,
+   "sma200": 30033.53,
+   "r1m": 5.09,
+   "r3m": 15.97,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Bank": {
-   "close": 64265.6,
-   "date": "2026-12-07",
-   "sma50": 57970.19,
-   "sma200": 56915.97,
-   "r1m": 8.77,
-   "r3m": 12.57,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 64155.65,
+   "date": "2026-12-08",
+   "sma50": 58131.19,
+   "sma200": 56933.57,
+   "r1m": 8.58,
+   "r3m": 12.99,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Financial Services": {
-   "close": 28805.4,
-   "date": "2026-12-07",
-   "sma50": 26213.81,
-   "sma200": 26168.97,
-   "r1m": 5.58,
-   "r3m": 11.07,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 28775.4,
+   "date": "2026-12-08",
+   "sma50": 26281.56,
+   "sma200": 26171.61,
+   "r1m": 5.47,
+   "r3m": 11.99,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty PSU Bank": {
-   "close": 9701.05,
-   "date": "2026-12-07",
-   "sma50": 8649.32,
-   "sma200": 8603.25,
-   "r1m": 12.63,
-   "r3m": 15.15,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 9667.5,
+   "date": "2026-12-08",
+   "sma50": 8677.91,
+   "sma200": 8605.51,
+   "r1m": 12.24,
+   "r3m": 14.92,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Auto": {
-   "close": 28119.35,
-   "date": "2026-12-07",
-   "sma50": 26689.46,
-   "sma200": 26892.4,
-   "r1m": 1.11,
-   "r3m": 1.52,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 28404.8,
+   "date": "2026-12-08",
+   "sma50": 26710.12,
+   "sma200": 26890.31,
+   "r1m": 2.13,
+   "r3m": 2.27,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Pharma": {
-   "close": 30338.6,
-   "date": "2026-12-07",
-   "sma50": 27334.46,
-   "sma200": 25213.03,
-   "r1m": 8.58,
-   "r3m": 13.73,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 30304.95,
+   "date": "2026-12-08",
+   "sma50": 27403.04,
+   "sma200": 25252.55,
+   "r1m": 8.46,
+   "r3m": 12.74,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty FMCG": {
-   "close": 49623.45,
-   "date": "2026-12-07",
-   "sma50": 45974.43,
-   "sma200": 48213.97,
-   "r1m": 6.07,
-   "r3m": 8.84,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 49675.6,
+   "date": "2026-12-08",
+   "sma50": 46053.74,
+   "sma200": 48201.33,
+   "r1m": 6.18,
+   "r3m": 8.58,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Metal": {
-   "close": 11977.4,
-   "date": "2026-12-07",
-   "sma50": 12244.12,
-   "sma200": 12553.38,
-   "r1m": -5.53,
-   "r3m": -8.94,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 11999.2,
+   "date": "2026-12-08",
+   "sma50": 12223.86,
+   "sma200": 12551.89,
+   "r1m": -5.36,
+   "r3m": -8.79,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Realty": {
-   "close": 935,
-   "date": "2026-12-07",
-   "sma50": 870.11,
-   "sma200": 831.55,
-   "r1m": 4.27,
-   "r3m": 4.76,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 953.95,
+   "date": "2026-12-08",
+   "sma50": 871.58,
+   "sma200": 831.95,
+   "r1m": 6.38,
+   "r3m": 6.94,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Energy": {
-   "close": 37127.95,
-   "date": "2026-12-07",
-   "sma50": 36561.73,
-   "sma200": 37966.98,
-   "r1m": 0.71,
-   "r3m": -2.23,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 37168,
+   "date": "2026-12-08",
+   "sma50": 36549.75,
+   "sma200": 37969.33,
+   "r1m": 0.82,
+   "r3m": -2.43,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Infrastructure": {
-   "close": 9475.85,
-   "date": "2026-12-07",
-   "sma50": 9073.11,
-   "sma200": 9226.14,
-   "r1m": 0.31,
-   "r3m": 3.13,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 9457.3,
+   "date": "2026-12-08",
+   "sma50": 9082.21,
+   "sma200": 9225.11,
+   "r1m": 0.11,
+   "r3m": 3.43,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty PSE": {
-   "close": 9630.4,
-   "date": "2026-12-07",
-   "sma50": 9353.62,
-   "sma200": 9901.46,
-   "r1m": 1.04,
-   "r3m": -0.51,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 9606,
+   "date": "2026-12-08",
+   "sma50": 9353.89,
+   "sma200": 9897.68,
+   "r1m": 0.78,
+   "r3m": -1.06,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Media": {
-   "close": 1695.6,
-   "date": "2026-12-07",
-   "sma50": 1644.48,
-   "sma200": 1509.99,
-   "r1m": 1.5,
-   "r3m": 11.5,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 1679.05,
+   "date": "2026-12-08",
+   "sma50": 1646.89,
+   "sma200": 1511,
+   "r1m": 0.51,
+   "r3m": 8.99,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty India Defence": {
-   "close": 9672.15,
-   "date": "2026-12-07",
-   "sma50": 9112.94,
-   "sma200": 9014.3,
-   "r1m": 8.32,
-   "r3m": -0.84,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 9784.05,
+   "date": "2026-12-08",
+   "sma50": 9116.96,
+   "sma200": 9022.63,
+   "r1m": 9.57,
+   "r3m": -2.15,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Healthcare": {
-   "close": 18479.05,
-   "date": "2026-12-07",
-   "sma50": 16677.1,
-   "sma200": 15848.47,
-   "r1m": 9.14,
-   "r3m": 11.86,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 18467.8,
+   "date": "2026-12-08",
+   "sma50": 16712.28,
+   "sma200": 15868.33,
+   "r1m": 9.08,
+   "r3m": 11.09,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Oil & Gas": {
-   "close": 11363.5,
-   "date": "2026-12-07",
-   "sma50": 10906.95,
-   "sma200": 11201.13,
-   "r1m": 0.67,
-   "r3m": 2.2,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 11401.1,
+   "date": "2026-12-08",
+   "sma50": 10915.05,
+   "sma200": 11196.18,
+   "r1m": 1,
+   "r3m": 3.23,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Consumer Durables": {
-   "close": 38323.95,
-   "date": "2026-12-07",
-   "sma50": 36971.69,
-   "sma200": 37270.07,
-   "r1m": 0.84,
-   "r3m": -2.53,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 39164.25,
+   "date": "2026-12-08",
+   "sma50": 36978.92,
+   "sma200": 37271.9,
+   "r1m": 3.05,
+   "r3m": -0.15,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Chemicals": {
-   "close": 29423.75,
-   "date": "2026-12-07",
-   "sma50": 28168.17,
-   "sma200": 28712.3,
-   "r1m": 6.1,
-   "r3m": -1.8,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "close": 29953.35,
+   "date": "2026-12-08",
+   "sma50": 28168.03,
+   "sma200": 28714.37,
+   "r1m": 8.01,
+   "r3m": -0.71,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   },
   "Nifty Capital Markets": {
-   "close": 6056.35,
-   "date": "2026-12-07",
-   "sma50": 5466.25,
-   "sma200": 5248.51,
+   "close": 6056.6,
+   "date": "2026-12-08",
+   "sma50": 5481.74,
+   "sma200": 5254.19,
    "r1m": 6.66,
-   "r3m": 10.97,
-   "src": "NSE index close file (07-Dec-2026) + computed averages/returns"
+   "r3m": 11.52,
+   "src": "NSE index close file (08-Dec-2026) + computed averages/returns"
   }
  },
  "flags": []
