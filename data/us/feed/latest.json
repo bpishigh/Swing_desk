@@ -1,162 +1,153 @@
 {
- "date": "2026-12-04",
- "fetchedAt": "2026-12-05T00:08:20.444Z",
+ "date": "2026-12-07",
+ "fetchedAt": "2026-12-08T00:08:31.978Z",
  "bench": {
-  "r1m": -5.05,
-  "r3m": -5.47
+  "r1m": -1.92,
+  "r3m": -6.37
  },
  "sectors": {
+  "Technology (XLK)": {
+   "date": "2026-12-07",
+   "close": 157.23,
+   "r1m": -4.56,
+   "r3m": -16.05,
+   "sma50": 178.51,
+   "sma200": 172.31,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
+  "Financials (XLF)": {
+   "date": "2026-12-07",
+   "close": 56.25,
+   "r1m": -1.59,
+   "r3m": -3.18,
+   "sma50": 56.06,
+   "sma200": 54.21,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
+  "Energy (XLE)": {
+   "date": "2026-12-07",
+   "close": 62.49,
+   "r1m": 1.41,
+   "r3m": -2.45,
+   "sma50": 64.41,
+   "sma200": 60.12,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
+  "Health Care (XLV)": {
+   "date": "2026-12-07",
+   "close": 185.34,
+   "r1m": 0.29,
+   "r3m": 8.1,
+   "sma50": 179.39,
+   "sma200": 162.2,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
   "Industrials (XLI)": {
-   "date": "2026-12-04",
-   "close": 170.65,
-   "r1m": 0.7,
-   "r3m": -2.64,
-   "sma50": 167.49,
-   "sma200": 172.99,
+   "date": "2026-12-07",
+   "close": 166.91,
+   "r1m": 2.61,
+   "r3m": -4.77,
+   "sma50": 167.41,
+   "sma200": 172.94,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
+  "Consumer Discretionary (XLY)": {
+   "date": "2026-12-07",
+   "close": 117.33,
+   "r1m": -0.21,
+   "r3m": 2.11,
+   "sma50": 115.77,
+   "sma200": 115.46,
    "sma200Src": "computed from stored closes",
    "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
   },
   "Consumer Staples (XLP)": {
-   "date": "2026-12-04",
-   "close": 92.62,
-   "r1m": 0.74,
-   "r3m": 9.51,
-   "sma50": 87.96,
-   "sma200": 85.18,
+   "date": "2026-12-07",
+   "close": 92.45,
+   "r1m": 2.63,
+   "r3m": 9.3,
+   "sma50": 88.17,
+   "sma200": 85.21,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
+  "Utilities (XLU)": {
+   "date": "2026-12-07",
+   "close": 44.16,
+   "r1m": 2.39,
+   "r3m": 2.51,
+   "sma50": 42.58,
+   "sma200": 44.27,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
+  "Materials (XLB)": {
+   "date": "2026-12-07",
+   "close": 51.72,
+   "r1m": -0.44,
+   "r3m": -1.37,
+   "sma50": 51.04,
+   "sma200": 51.17,
    "sma200Src": "computed from stored closes",
    "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
   },
   "Real Estate (XLRE)": {
-   "date": "2026-12-04",
-   "close": 44.36,
-   "r1m": -1.68,
-   "r3m": 0.98,
-   "sma50": 42.79,
+   "date": "2026-12-07",
+   "close": 44.19,
+   "r1m": 0.43,
+   "r3m": 0.59,
+   "sma50": 42.84,
    "sma200": 43.58,
    "sma200Src": "computed from stored closes",
    "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
   },
   "Communication (XLC)": {
-   "date": "2026-12-04",
-   "close": 108.03,
-   "r1m": 2.92,
-   "r3m": -3.57,
-   "sma50": 107.59,
-   "sma200": 111.66,
+   "date": "2026-12-07",
+   "close": 109.91,
+   "r1m": 4.89,
+   "r3m": -1.89,
+   "sma50": 107.53,
+   "sma200": 111.62,
    "sma200Src": "computed from stored closes",
    "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
   },
   "Semiconductors (SMH)": {
-   "date": "2026-12-04",
-   "close": 440.79,
-   "r1m": -12.59,
-   "r3m": -22.26,
-   "sma50": 524.77,
-   "sma200": 526.97,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Aerospace & Defense (ITA)": {
-   "date": "2026-12-04",
-   "close": 73.17,
-   "r1m": 3.13,
-   "r3m": -2.7,
-   "sma50": 69.8,
-   "sma200": 75.37,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Technology (XLK)": {
-   "date": "2026-12-03",
-   "close": 167.09,
-   "r1m": -5.34,
-   "r3m": -10.15,
-   "sma50": 179.97,
-   "sma200": 172.12,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Financials (XLF)": {
-   "date": "2026-12-03",
-   "close": 56.6,
-   "r1m": -1.03,
-   "r3m": -3.35,
-   "sma50": 55.99,
-   "sma200": 54.17,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Energy (XLE)": {
-   "date": "2026-12-03",
-   "close": 62.83,
-   "r1m": -5.77,
-   "r3m": -2.77,
-   "sma50": 64.39,
-   "sma200": 60.05,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Health Care (XLV)": {
-   "date": "2026-12-03",
-   "close": 182.52,
-   "r1m": -0.82,
-   "r3m": 5.34,
-   "sma50": 178.79,
-   "sma200": 161.91,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Consumer Discretionary (XLY)": {
-   "date": "2026-12-03",
-   "close": 120.77,
-   "r1m": 2.93,
-   "r3m": 3.7,
-   "sma50": 115.45,
-   "sma200": 115.44,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Utilities (XLU)": {
-   "date": "2026-12-03",
-   "close": 44.65,
-   "r1m": 2.83,
-   "r3m": 3.76,
-   "sma50": 42.39,
-   "sma200": 44.29,
-   "sma200Src": "computed from stored closes",
-   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
-  },
-  "Materials (XLB)": {
-   "date": "2026-12-03",
-   "close": 52.2,
-   "r1m": -0.74,
-   "r3m": -0.8,
-   "sma50": 50.94,
-   "sma200": 51.18,
+   "date": "2026-12-07",
+   "close": 423.32,
+   "r1m": -8.76,
+   "r3m": -25.34,
+   "sma50": 521.1,
+   "sma200": 527.01,
    "sma200Src": "computed from stored closes",
    "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
   },
   "Software (IGV)": {
-   "date": "2026-12-03",
-   "close": 102.25,
-   "r1m": -0.4,
-   "r3m": -4.39,
-   "sma50": 104.17,
-   "sma200": 95.04,
+   "date": "2026-12-07",
+   "close": 98.76,
+   "r1m": -0.12,
+   "r3m": -5.56,
+   "sma50": 103.9,
+   "sma200": 95.22,
+   "sma200Src": "computed from stored closes",
+   "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
+  },
+  "Aerospace & Defense (ITA)": {
+   "date": "2026-12-07",
+   "close": 71.94,
+   "r1m": 4.29,
+   "r3m": -4.34,
+   "sma50": 69.81,
+   "sma200": 75.32,
    "sma200Src": "computed from stored closes",
    "src": "Tiingo EOD, split-adjusted; close checked against StockAnalysis"
   }
  },
  "flags": [
-  "XLK: Tiingo close 160.81 and StockAnalysis 160.28 differ by more than 0.1%; 2026-12-04 not written for it",
-  "XLF: Tiingo close 56.45 and StockAnalysis 56.3 differ by more than 0.1%; 2026-12-04 not written for it",
-  "XLE: Tiingo close 62.91 and StockAnalysis 62.79 differ by more than 0.1%; 2026-12-04 not written for it",
-  "XLV: Tiingo close 185.38 and StockAnalysis 184.92 differ by more than 0.1%; 2026-12-04 not written for it",
-  "XLY: Tiingo close 119.95 and StockAnalysis 119.67 differ by more than 0.1%; 2026-12-04 not written for it",
-  "XLU: Tiingo close 44.41 and StockAnalysis 44.33 differ by more than 0.1%; 2026-12-04 not written for it",
-  "XLB: Tiingo close 52.59 and StockAnalysis 52.45 differ by more than 0.1%; 2026-12-04 not written for it",
-  "IGV: Tiingo close 100.92 and StockAnalysis 100.62 differ by more than 0.1%; 2026-12-04 not written for it",
-  "VIX: Cboe has no row for 2026-12-04 yet",
-  "8 sector ETF(s) not updated for 2026-12-04 (XLK, XLF and 6 more): previous values kept with their own dates"
+  "VIX: Cboe has no row for 2026-12-07 yet"
  ]
 }
