@@ -1792,6 +1792,32 @@
    "basis": 884.72,
    "width": 8.09,
    "room": 2.46
+  },
+  "VIJAYA|2|2026-12-08": {
+   "sym": "VIJAYA",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-08",
+   "trigger": 1661.32,
+   "stop": 1532.2,
+   "limit": 1677.93,
+   "basis": 1661.32,
+   "width": 7.77,
+   "room": -0.01
+  },
+  "GALAPREC|2|2026-12-08": {
+   "sym": "GALAPREC",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-08",
+   "trigger": 1184.36,
+   "stop": 1082,
+   "limit": 1196.2,
+   "basis": 1184.36,
+   "width": 8.64,
+   "room": 1.32
   }
  },
  "lastLogged": {
@@ -1827,7 +1853,7 @@
   "LLOYDSME|2": "2026-10-30",
   "LLOYDSME|4": "2026-10-30",
   "AJANTPHARM|2": "2026-10-30",
-  "VIJAYA|2": "2026-11-06",
+  "VIJAYA|2": "2026-12-08",
   "VIJAYA|4": "2026-11-06",
   "IPCALAB|4": "2026-11-09",
   "RUBICON|2": "2026-11-09",
@@ -1913,10 +1939,11 @@
   "SAKAR|2": "2026-12-04",
   "SAKAR|4": "2026-12-04",
   "CYIENTDLM|2": "2026-12-07",
-  "CYIENTDLM|4": "2026-12-07"
+  "CYIENTDLM|4": "2026-12-07",
+  "GALAPREC|2": "2026-12-08"
  },
  "summary": {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -1982,14 +2009,14 @@
     "group": "stop too wide",
     "momentum": {
      "matured": 9,
-     "open": 13,
+     "open": 14,
      "meanNet": 0.0884,
      "win": 0.889,
      "excess": 0.0282
     },
     "others": {
      "matured": 14,
-     "open": 56,
+     "open": 57,
      "meanNet": 0.0342,
      "win": 0.643,
      "excess": -0.03

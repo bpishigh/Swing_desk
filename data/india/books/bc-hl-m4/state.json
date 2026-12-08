@@ -1,20 +1,20 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 92.25984900054266,
+ "cash": 92.28298236842585,
  "pos": {
   "GCSL": {
    "sh": 0.002334152334152334,
    "entry": 854.7,
    "entryDate": "2026-11-23",
-   "high": 881.7,
+   "high": 886.75,
    "stop": 0.35
   },
   "TFCILTD": {
    "sh": 0.011504098035481115,
    "entry": 173.66,
    "entryDate": "2026-11-26",
-   "high": 175.82,
+   "high": 176.52,
    "stop": 0.35
   },
   "SHIVAUM": {
@@ -38,7 +38,17 @@
   "SHIVAUM": 30229071.1475,
   "SHREEJISPG": 635583303.8425
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-08",
+  "buys": [
+   {
+    "sym": "ANANDRATHI",
+    "value": 526073405.41,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -101,19 +111,25 @@
    "v": 100.2762,
    "vs": 100.2682,
    "x": 0.0799
+  },
+  {
+   "d": "2026-12-08",
+   "v": 100.3039,
+   "vs": 100.2959,
+   "x": 0.08
   }
  ],
  "skipped": [],
  "slipCum": 0.00800528624225119,
  "cashDays": {
-  "credited": 9,
+  "credited": 10,
   "missing": 1
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-02",
- "lastStep": "2026-12-07",
+ "lastSignal": "2026-12-08",
+ "lastStep": "2026-12-08",
  "weight": 0.02,
- "lastNavDate": "2026-12-06",
+ "lastNavDate": "2026-12-07",
  "signalLog": [
   {
    "date": "2026-11-20",
@@ -219,6 +235,27 @@
    "ret126": 1.033,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "TFCILTD",
+   "ret126": 1.346,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "GCSL",
+   "ret126": 1.091,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "ANANDRATHI",
+   "ret126": 0.393,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

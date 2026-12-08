@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
@@ -12,23 +12,41 @@
   "winRate": null
  },
  "capwaived": {
-  "orders": 35,
-  "open": 10,
-  "pending": 0,
+  "orders": 36,
+  "open": 8,
+  "pending": 1,
   "notFilled": 13,
-  "closed": 12,
-  "meanR": 0.2624459597478724,
-  "winRate": 0.5833333333333334
+  "closed": 14,
+  "meanR": 0.2973578885884689,
+  "winRate": 0.6428571428571429
  },
  "comparator": {
   "orders": 11,
-  "open": 4,
+  "open": 3,
   "pending": 0,
   "notFilled": 1,
-  "closed": 6,
-  "meanR": 0.295182236423746,
-  "winRate": 0.8333333333333334
+  "closed": 7,
+  "meanR": 0.30519037107004426,
+  "winRate": 0.8571428571428571
  },
  "light": "green",
- "newOrdersTonight": []
+ "newOrdersTonight": [
+  {
+   "stream": "capwaived",
+   "sym": "CPPLUS",
+   "setup": "2",
+   "trigger": 4559.1,
+   "stop": 4210.42,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [
+    "inside base",
+    "over cap",
+    "room fail"
+   ],
+   "stopPct": 7.65,
+   "maxStopPct": 7,
+   "roomR": 0.17
+  }
+ ]
 }

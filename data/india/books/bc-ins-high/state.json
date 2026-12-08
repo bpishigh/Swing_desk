@@ -1,7 +1,7 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 92.10338142275366,
+ "cash": 90.12461579616527,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
@@ -30,25 +30,23 @@
    "entryDate": "2026-12-03",
    "high": 740.75,
    "stop": 0.35
+  },
+  "UDS": {
+   "sh": 0.008742774151009724,
+   "entry": 228,
+   "entryDate": "2026-12-08",
+   "high": 228,
+   "stop": 0.35
   }
  },
  "lastValue": {
   "ARIS": 536116088.9269999,
   "DBOL": 52918372.149500005,
   "RKFORGE": 786984308.4799999,
-  "SANGAMIND": 91876104.8475
+  "SANGAMIND": 91876104.8475,
+  "UDS": 33286839.496999998
  },
- "pending": {
-  "signalDate": "2026-12-07",
-  "buys": [
-   {
-    "sym": "UDS",
-    "value": 33286839.496999998,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -69,19 +67,25 @@
    "v": 100.0422,
    "vs": 100.0342,
    "x": 0.0794
+  },
+  {
+   "d": "2026-12-08",
+   "v": 99.9126,
+   "vs": 99.9026,
+   "x": 0.098
   }
  ],
  "skipped": [],
- "slipCum": 0.008,
+ "slipCum": 0.010001357938182949,
  "cashDays": {
-  "credited": 3,
+  "credited": 4,
   "missing": 0
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-07",
- "lastStep": "2026-12-07",
+ "lastStep": "2026-12-08",
  "weight": 0.02,
- "lastNavDate": "2026-12-06",
+ "lastNavDate": "2026-12-07",
  "signalLog": [
   {
    "date": "2026-12-02",
@@ -201,9 +205,37 @@
    "ret126": 0.242,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "ARIS",
+   "ret126": 0.716,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "DBOL",
+   "ret126": 0.476,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "RKFORGE",
+   "ret126": 0.473,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SANGAMIND",
+   "ret126": 0.369,
+   "taken": false,
+   "why": "already held"
   }
  ],
  "costs": {
-  "2026-12": 0.026000000000000002
+  "2026-12": 0.034005431752731796
  }
 }

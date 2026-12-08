@@ -258,27 +258,27 @@
    "ZYDUSLIFE": 1199.4
   },
   "high": {
-   "TFCILTD": 175.82,
+   "TFCILTD": 176.52,
    "STLTECH": 736.9,
    "WELSPUNLIV": 291.05,
    "WELCORP": 2391.4,
-   "SAILIFE": 1982.3,
+   "SAILIFE": 2007.7,
    "SONACOMS": 979,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1714.4,
-   "NAVINFLUOR": 11049,
-   "BOSCHLTD": 56300,
+   "NAVINFLUOR": 11410,
+   "BOSCHLTD": 56475,
    "ACUTAAS": 4337,
    "AUROPHARMA": 1915,
    "INDHOTEL": 921,
-   "SYRMA": 1660,
+   "SYRMA": 1667,
    "GLENMARK": 3015.6,
    "FEDERALBNK": 377.6,
-   "NYKAA": 365.2,
+   "NYKAA": 370.4,
    "PNB": 155.33,
    "STYLEBAAZA": 589.7,
    "AEGISLOG": 1408.6,
-   "MAHABANK": 99.99,
+   "MAHABANK": 100.12,
    "RADICO": 4808.6,
    "TORNTPHARM": 5075,
    "UNIONBANK": 218.85,
@@ -442,6 +442,10 @@
   {
    "d": "2026-12-07",
    "v": 101.0784
+  },
+  {
+   "d": "2026-12-08",
+   "v": 101.0956
   }
  ],
  "monthly": {
@@ -450,12 +454,12 @@
    "v": 99.547
   },
   "2026-12": {
-   "d": "2026-12-07",
-   "v": 101.0784
+   "d": "2026-12-08",
+   "v": 101.0956
   }
  },
  "stops": [],
  "stopQueue": [],
- "stopChecked": "2026-12-07",
+ "stopChecked": "2026-12-08",
  "gone": []
 }

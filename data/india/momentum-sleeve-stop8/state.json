@@ -2,12 +2,11 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 0,
+  "cash": 3.351277183090172,
   "shares": {
    "CUPID": 0.011985602868982911,
    "TFCILTD": 0.0211751180779131,
    "LAURUSLABS": 0.0020554195192874214,
-   "STLTECH": 0.005645118882527645,
    "DIVISLAB": 0.000428395909368542,
    "ATHERENERG": 0.0026589033065360043,
    "WELSPUNLIV": 0.009164599106541636,
@@ -570,7 +569,6 @@
    "CUPID": 344.9,
    "TFCILTD": 158.16,
    "LAURUSLABS": 2529,
-   "STLTECH": 655,
    "DIVISLAB": 9965,
    "ATHERENERG": 1774.6,
    "WELSPUNLIV": 283,
@@ -600,35 +598,34 @@
   },
   "high": {
    "CUPID": 453.75,
-   "TFCILTD": 175.82,
+   "TFCILTD": 176.52,
    "LAURUSLABS": 2752,
-   "STLTECH": 674.65,
    "DIVISLAB": 12875,
-   "ATHERENERG": 2002.8,
+   "ATHERENERG": 2032.9,
    "WELSPUNLIV": 291.05,
    "WELCORP": 2391.4,
-   "SAILIFE": 1982.3,
+   "SAILIFE": 2007.7,
    "SONACOMS": 979,
    "SKYGOLD": 950.4,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
-   "NAVINFLUOR": 11049,
-   "BOSCHLTD": 56300,
+   "NAVINFLUOR": 11410,
+   "BOSCHLTD": 56475,
    "ACUTAAS": 4337,
-   "MCX": 4112.3,
+   "MCX": 4116,
    "AUROPHARMA": 1915,
    "INDHOTEL": 921,
-   "SYRMA": 1660,
+   "SYRMA": 1667,
    "KALYANKJIL": 710.95,
    "GLENMARK": 3015.6,
    "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
    "PNB": 151.8,
    "PAYTM": 1784,
-   "NYKAA": 365.2,
-   "ETERNAL": 379,
+   "NYKAA": 370.4,
+   "ETERNAL": 379.4,
    "STYLEBAAZA": 589.7,
-   "COFORGE": 2252
+   "COFORGE": 2268.5
   },
   "startedFill": "2026-11-03"
  },
@@ -817,6 +814,10 @@
   {
    "d": "2026-12-07",
    "v": 105.9023
+  },
+  {
+   "d": "2026-12-08",
+   "v": 106.1614
   }
  ],
  "monthly": {
@@ -825,8 +826,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-07",
-   "v": 105.9023
+   "d": "2026-12-08",
+   "v": 106.1614
   }
  },
  "stops": [
@@ -909,14 +910,17 @@
    "entry": 880,
    "price": 925,
    "ret": 0.0511
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "STLTECH",
-   "on": "2026-12-07"
+   "signalDate": "2026-12-07",
+   "fillDate": "2026-12-08",
+   "entry": 655,
+   "price": 594.7,
+   "ret": -0.0921
   }
  ],
- "stopChecked": "2026-12-07",
+ "stopQueue": [],
+ "stopChecked": "2026-12-08",
  "gone": []
 }

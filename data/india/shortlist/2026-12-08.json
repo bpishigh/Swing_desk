@@ -1,0 +1,56 @@
+{
+ "signalDate": "2026-12-08",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "CPPLUS",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 4559.1,
+   "limit": 4604.69,
+   "stop": 4210.42,
+   "atrPct": 3.08,
+   "tags": [
+    "inside base",
+    "over cap",
+    "room fail"
+   ]
+  },
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1802.97,
+   "limit": 1821,
+   "stop": 1623,
+   "atrPct": 4.08
+  },
+  {
+   "sym": "HAPPYFORGE",
+   "setup": "4",
+   "stream": "ready",
+   "trigger": 1985.26,
+   "limit": 2005.12,
+   "stop": 1870,
+   "atrPct": 3.43
+  },
+  {
+   "sym": "KOVAI",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 7110.37,
+   "limit": 7181.48,
+   "stop": 6504.5,
+   "atrPct": 2.66
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4320.5,
+   "limit": 4363.7,
+   "stop": 4047.1,
+   "atrPct": 3.56
+  }
+ ]
+}

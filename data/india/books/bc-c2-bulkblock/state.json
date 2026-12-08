@@ -1,7 +1,7 @@
 {
  "id": "bc-c2-bulkblock",
  "startAfter": "2026-11-15",
- "cash": 90.1576046288053,
+ "cash": 90.18021087689631,
  "pos": {
   "SCHAEFFLER": {
    "sh": 0.0013664383561643836,
@@ -61,24 +61,30 @@
    "v": 100.1126,
    "vs": 100.1026,
    "x": 0.0994
+  },
+  {
+   "d": "2026-12-08",
+   "v": 100.1421,
+   "vs": 100.1321,
+   "x": 0.0995
   }
  ],
  "skipped": [],
  "slipCum": 0.01,
  "cashDays": {
-  "credited": 5,
+  "credited": 6,
   "missing": 1
  },
  "started": "2026-11-30",
  "lastSignal": "2026-11-27",
- "lastStep": "2026-12-07",
- "lastNavDate": "2026-12-06",
+ "lastStep": "2026-12-08",
+ "lastNavDate": "2026-12-07",
  "dealCounts": {
   "kept": 2,
-  "roundTrip": 120,
+  "roundTrip": 132,
   "keyword": 2,
   "promoter": 2,
-  "small": 40
+  "small": 46
  },
  "signalLog": [
   {
@@ -3524,9 +3530,177 @@
    "gap": null,
    "taken": false,
    "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "TATAELXSI",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "kind": "bulk",
+   "value": 1870781798,
+   "price": 4066.97,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "KPITTECH",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "kind": "bulk",
+   "value": 770752896,
+   "price": 542.38,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "PARAGMILK",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 309707713,
+   "price": 380.83,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "DELTACORP",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 280179460,
+   "price": 86.28,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "RATNAVEER",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 277134029,
+   "price": 478.45,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SYNCOMF",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 187467904,
+   "price": 30.12,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "DELTACORP",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 186333456,
+   "price": 86.35,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SHALPAINTS",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 176710162,
+   "price": 122.69,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SYNCOMF",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 166720194,
+   "price": 30.12,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "DELTACORP",
+   "client": "ALGOCORE TRADING LLP",
+   "kind": "bulk",
+   "value": 165843670,
+   "price": 87.01,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "DELTACORP",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 134888547,
+   "price": 87.1,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-07",
+   "sym": "SHALPAINTS",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 117464411,
+   "price": 123.8,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
   }
  ],
- "dealsMissing": 10,
+ "dealsMissing": 11,
  "dealsMissingDates": [
   "2026-11-19",
   "2026-11-23",
@@ -3537,7 +3711,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "costs": {
   "2026-11": 0.025
