@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-07",
  "source": "Nasdaq earnings-date (estimates)",
  "dates": {
   "XERS": {
@@ -7,12 +7,18 @@
    "sessions": null,
    "inWindow": null
   },
-  "ETON": {
+  "OGN": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "VCEL": {
+  "REGN": {
+   "date": "2027-01-29",
+   "sessions": 38,
+   "inWindow": false,
+   "estimated": true
+  },
+  "ZIM": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -22,12 +28,7 @@
    "sessions": null,
    "inWindow": null
   },
-  "ZIM": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SLAB": {
+  "FRO": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -37,21 +38,10 @@
    "sessions": null,
    "inWindow": null
   },
-  "SYNA": {
+  "INSW": {
    "date": null,
    "sessions": null,
    "inWindow": null
-  },
-  "RCL": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "TXN": {
-   "date": "2027-01-26",
-   "sessions": 36,
-   "inWindow": false,
-   "estimated": true
   }
  }
 }
