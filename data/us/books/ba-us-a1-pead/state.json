@@ -23,6 +23,11 @@
    "date": "2026-12-02",
    "sym": "MDT",
    "width": 0.0859
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "DELL",
+   "width": 0.2968
   }
  ],
  "slipCum": 0,
@@ -32,12 +37,17 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-07",
+ "lastStep": "2026-12-08",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
    "ratio": 0.6554,
    "move": -0.3446
+  },
+  "COGT": {
+   "date": "2026-12-08",
+   "ratio": 0.6811,
+   "move": -0.3189
   }
  },
  "gaps": [
@@ -46,6 +56,13 @@
    "sym": "AI",
    "kind": "blocked",
    "move": -0.3446,
+   "state": "blocked"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "COGT",
+   "kind": "blocked",
+   "move": -0.3189,
    "state": "blocked"
   }
  ],
@@ -569,7 +586,8 @@
    "2026-12-02": 101.0838,
    "2026-12-03": 101.6559,
    "2026-12-04": 100.6098,
-   "2026-12-07": 99.1137
+   "2026-12-07": 99.1137,
+   "2026-12-08": 99.4393
   }
  },
  "signalLog": [
@@ -605,6 +623,17 @@
    "taken": false,
    "why": "stop too wide",
    "gapDays": 8
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "DELL",
+   "sue": 3.92,
+   "epsChange": 6.540000000000001,
+   "reaction": 0.0235,
+   "volRatio": 0.6,
+   "taken": false,
+   "why": "stop too wide",
+   "gapDays": 14
   }
  ]
 }

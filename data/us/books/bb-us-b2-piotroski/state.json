@@ -1,7 +1,7 @@
 {
  "id": "bb-us-b2-piotroski",
  "startAfter": "2026-11-18",
- "cash": 29.78378220839243,
+ "cash": 29.787397628621616,
  "pos": {
   "LHX": {
    "sh": 0.01930957167156332,
@@ -202,22 +202,33 @@
    "v": 103.0966,
    "vs": 103.0061,
    "x": 0.7111
+  },
+  {
+   "d": "2026-12-08",
+   "v": 102.7853,
+   "vs": 102.6948,
+   "x": 0.7102
   }
  ],
  "skipped": [],
  "slipCum": 0.09050588101799233,
  "cashDays": {
-  "credited": 10,
+  "credited": 11,
   "missing": 0
  },
  "started": "2026-11-20",
  "lastSignal": "2026-12-01",
- "lastStep": "2026-12-07",
+ "lastStep": "2026-12-08",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
    "ratio": 0.6554,
    "move": -0.3446
+  },
+  "COGT": {
+   "date": "2026-12-08",
+   "ratio": 0.6811,
+   "move": -0.3189
   }
  },
  "gaps": [
@@ -226,6 +237,13 @@
    "sym": "AI",
    "kind": "blocked",
    "move": -0.3446,
+   "state": "blocked"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "COGT",
+   "kind": "blocked",
+   "move": -0.3189,
    "state": "blocked"
   }
  ],

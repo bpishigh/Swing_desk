@@ -1,7 +1,7 @@
 {
  "id": "fw-c186-turnmonth-us",
  "startAfter": "2026-11-15",
- "cash": 102.42610302856053,
+ "cash": 102.43853641940039,
  "pos": {},
  "lastValue": {
   "AAPL": 15081287204,
@@ -256,6 +256,12 @@
    "d": "2026-12-07",
    "v": 102.4261,
    "vs": 102.2236,
+   "x": 0
+  },
+  {
+   "d": "2026-12-08",
+   "v": 102.4385,
+   "vs": 102.2361,
    "x": 0
   }
  ],
@@ -678,17 +684,22 @@
  ],
  "slipCum": 0.20247895333516586,
  "cashDays": {
-  "credited": 8,
+  "credited": 9,
   "missing": 0
  },
  "started": "2026-11-24",
  "lastSignal": "2026-12-03",
- "lastStep": "2026-12-07",
+ "lastStep": "2026-12-08",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
    "ratio": 0.6554,
    "move": -0.3446
+  },
+  "COGT": {
+   "date": "2026-12-08",
+   "ratio": 0.6811,
+   "move": -0.3189
   }
  },
  "gaps": [
@@ -697,6 +708,13 @@
    "sym": "AI",
    "kind": "blocked",
    "move": -0.3446,
+   "state": "blocked"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "COGT",
+   "kind": "blocked",
+   "move": -0.3189,
    "state": "blocked"
   }
  ],
