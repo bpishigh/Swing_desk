@@ -1,7 +1,7 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 90.12461579616527,
+ "cash": 90.14232616789538,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
@@ -73,19 +73,25 @@
    "v": 99.9126,
    "vs": 99.9026,
    "x": 0.098
+  },
+  {
+   "d": "2026-12-09",
+   "v": 99.9191,
+   "vs": 99.9091,
+   "x": 0.0978
   }
  ],
  "skipped": [],
  "slipCum": 0.010001357938182949,
  "cashDays": {
-  "credited": 4,
+  "credited": 5,
   "missing": 0
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-07",
- "lastStep": "2026-12-08",
+ "lastStep": "2026-12-09",
  "weight": 0.02,
- "lastNavDate": "2026-12-07",
+ "lastNavDate": "2026-12-08",
  "signalLog": [
   {
    "date": "2026-12-02",
@@ -231,6 +237,34 @@
    "date": "2026-12-08",
    "sym": "SANGAMIND",
    "ret126": 0.369,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "ARIS",
+   "ret126": 0.731,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "RKFORGE",
+   "ret126": 0.53,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "DBOL",
+   "ret126": 0.452,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "SANGAMIND",
+   "ret126": 0.377,
    "taken": false,
    "why": "already held"
   }

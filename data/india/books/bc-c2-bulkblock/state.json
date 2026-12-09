@@ -1,7 +1,7 @@
 {
  "id": "bc-c2-bulkblock",
  "startAfter": "2026-11-15",
- "cash": 90.18021087689631,
+ "cash": 90.19793217360554,
  "pos": {
   "SCHAEFFLER": {
    "sh": 0.0013664383561643836,
@@ -67,24 +67,30 @@
    "v": 100.1421,
    "vs": 100.1321,
    "x": 0.0995
+  },
+  {
+   "d": "2026-12-09",
+   "v": 100.1355,
+   "vs": 100.1255,
+   "x": 0.0992
   }
  ],
  "skipped": [],
  "slipCum": 0.01,
  "cashDays": {
-  "credited": 6,
+  "credited": 7,
   "missing": 1
  },
  "started": "2026-11-30",
  "lastSignal": "2026-11-27",
- "lastStep": "2026-12-08",
- "lastNavDate": "2026-12-07",
+ "lastStep": "2026-12-09",
+ "lastNavDate": "2026-12-08",
  "dealCounts": {
   "kept": 2,
-  "roundTrip": 132,
+  "roundTrip": 142,
   "keyword": 2,
   "promoter": 2,
-  "small": 46
+  "small": 51
  },
  "signalLog": [
   {
@@ -3698,9 +3704,191 @@
    "gap": null,
    "taken": false,
    "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SHILPAMED",
+   "client": "HDFC MUTUAL FUND",
+   "kind": "bulk",
+   "value": 3003065856,
+   "price": 896,
+   "buyer": "fund",
+   "promoterTag": false,
+   "sameDaySells": 6,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "DATAPATTNS",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "kind": "bulk",
+   "value": 2405988003,
+   "price": 4899.81,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SHILPAMED",
+   "client": "SBI LIFE INSURANCE COMPANY LIMITED",
+   "kind": "block",
+   "value": 688983680,
+   "price": 896,
+   "buyer": "fund",
+   "promoterTag": false,
+   "sameDaySells": 6,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "VIKRAMSOLR",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 505025314,
+   "price": 161.65,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "VIKRAMSOLR",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 433682470,
+   "price": 164.59,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "VIKRAMSOLR",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 420206089,
+   "price": 162.85,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SHILPAMED",
+   "client": "ABU DHABI INVESTMENT AUTHORITY",
+   "kind": "block",
+   "value": 394240000,
+   "price": 896,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 6,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "VIKRAMSOLR",
+   "client": "ALGOCORE TRADING LLP",
+   "kind": "bulk",
+   "value": 344532420,
+   "price": 162.47,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SHALPAINTS",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 201238151,
+   "price": 126.88,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "HUBTOWN",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 162529845,
+   "price": 233.3,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SHALPAINTS",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 117662605,
+   "price": 127.45,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SHALPAINTS",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 114278918,
+   "price": 127.65,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "SHALPAINTS",
+   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 106991994,
+   "price": 125.72,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 4,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
   }
  ],
- "dealsMissing": 11,
+ "dealsMissing": 12,
  "dealsMissingDates": [
   "2026-11-19",
   "2026-11-23",
@@ -3712,7 +3900,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "costs": {
   "2026-11": 0.025

@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 92.28298236842585,
+ "cash": 90.29446536588537,
  "pos": {
   "GCSL": {
    "sh": 0.002334152334152334,
@@ -14,7 +14,7 @@
    "sh": 0.011504098035481115,
    "entry": 173.66,
    "entryDate": "2026-11-26",
-   "high": 176.52,
+   "high": 176.67,
    "stop": 0.35
   },
   "SHIVAUM": {
@@ -30,25 +30,23 @@
    "entryDate": "2026-12-03",
    "high": 933.3,
    "stop": 0.35
+  },
+  "ANANDRATHI": {
+   "sh": 0.0008155683519763297,
+   "entry": 2453.8,
+   "entryDate": "2026-12-09",
+   "high": 2453.8,
+   "stop": 0.35
   }
  },
  "lastValue": {
   "GCSL": 257777782.17250004,
   "TFCILTD": 1724862022.9169998,
   "SHIVAUM": 30229071.1475,
-  "SHREEJISPG": 635583303.8425
+  "SHREEJISPG": 635583303.8425,
+  "ANANDRATHI": 526073405.41
  },
- "pending": {
-  "signalDate": "2026-12-08",
-  "buys": [
-   {
-    "sym": "ANANDRATHI",
-    "value": 526073405.41,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -117,19 +115,25 @@
    "v": 100.3039,
    "vs": 100.2959,
    "x": 0.08
+  },
+  {
+   "d": "2026-12-09",
+   "v": 100.3113,
+   "vs": 100.3013,
+   "x": 0.0999
   }
  ],
  "skipped": [],
- "slipCum": 0.00800528624225119,
+ "slipCum": 0.010011543507493816,
  "cashDays": {
-  "credited": 10,
+  "credited": 11,
   "missing": 1
  },
  "started": "2026-11-23",
  "lastSignal": "2026-12-08",
- "lastStep": "2026-12-08",
+ "lastStep": "2026-12-09",
  "weight": 0.02,
- "lastNavDate": "2026-12-07",
+ "lastNavDate": "2026-12-08",
  "signalLog": [
   {
    "date": "2026-11-20",
@@ -256,10 +260,24 @@
    "ret126": 0.393,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "TFCILTD",
+   "ret126": 1.382,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "ANANDRATHI",
+   "ret126": 0.397,
+   "taken": false,
+   "why": "already held"
   }
  ],
  "costs": {
   "2026-11": 0.016507497693803646,
-  "2026-12": 0.005006695871885673
+  "2026-12": 0.010022339034992235
  }
 }

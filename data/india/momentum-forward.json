@@ -556,7 +556,11 @@
    "limit": 1495.77,
    "basis": 1480.96,
    "width": 6.72,
-   "room": 1.13
+   "room": 1.13,
+   "exit": "2026-12-09",
+   "net": 0.0734,
+   "mkt": 0.0214,
+   "done": true
   },
   "VIJAYA|4|2026-11-06": {
    "sym": "VIJAYA",
@@ -569,7 +573,11 @@
    "limit": 1495.77,
    "basis": 1480.96,
    "width": 6.72,
-   "room": 1.13
+   "room": 1.13,
+   "exit": "2026-12-09",
+   "net": 0.0734,
+   "mkt": 0.0214,
+   "done": true
   },
   "IPCALAB|4|2026-11-09": {
    "sym": "IPCALAB",
@@ -1818,6 +1826,97 @@
    "basis": 1184.36,
    "width": 8.64,
    "room": 1.32
+  },
+  "APARINDS|2|2026-12-09": {
+   "sym": "APARINDS",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-09",
+   "trigger": 16196.33,
+   "stop": 15000,
+   "limit": 16358.29,
+   "basis": 16196.33,
+   "width": 7.39,
+   "room": 2.57
+  },
+  "APARINDS|4|2026-12-09": {
+   "sym": "APARINDS",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-09",
+   "trigger": 16196.33,
+   "stop": 15000,
+   "limit": 16358.29,
+   "basis": 16196.33,
+   "width": 7.39,
+   "room": 2.57
+  },
+  "AZAD|2|2026-12-09": {
+   "sym": "AZAD",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-09",
+   "trigger": 2751.29,
+   "stop": 2492,
+   "limit": 2778.8,
+   "basis": 2751.29,
+   "width": 9.42,
+   "room": 1.45
+  },
+  "SAILIFE|2|2026-12-09": {
+   "sym": "SAILIFE",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-09",
+   "trigger": 2035.36,
+   "stop": 1835,
+   "limit": 2055.71,
+   "basis": 2035.36,
+   "width": 9.84,
+   "room": null
+  },
+  "JYOTICNC|2|2026-12-09": {
+   "sym": "JYOTICNC",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-09",
+   "trigger": 1214.42,
+   "stop": 1096,
+   "limit": 1226.56,
+   "basis": 1214.42,
+   "width": 9.75,
+   "room": 0.07
+  },
+  "GRAPHITE|1|2026-12-09": {
+   "sym": "GRAPHITE",
+   "id": "1",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-09",
+   "trigger": 865.81,
+   "stop": 783.95,
+   "limit": 874.47,
+   "basis": 861.5,
+   "width": 9.45,
+   "room": 0.1
+  },
+  "ALICON|2|2026-12-09": {
+   "sym": "ALICON",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-09",
+   "trigger": 1081.16,
+   "stop": 982.9,
+   "limit": 1091.97,
+   "basis": 1081.16,
+   "width": 9.09,
+   "room": 0.31
   }
  },
  "lastLogged": {
@@ -1940,10 +2039,17 @@
   "SAKAR|4": "2026-12-04",
   "CYIENTDLM|2": "2026-12-07",
   "CYIENTDLM|4": "2026-12-07",
-  "GALAPREC|2": "2026-12-08"
+  "GALAPREC|2": "2026-12-08",
+  "APARINDS|2": "2026-12-09",
+  "APARINDS|4": "2026-12-09",
+  "AZAD|2": "2026-12-09",
+  "SAILIFE|2": "2026-12-09",
+  "JYOTICNC|2": "2026-12-09",
+  "GRAPHITE|1": "2026-12-09",
+  "ALICON|2": "2026-12-09"
  },
  "summary": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -1955,14 +2061,14 @@
      "excess": 0.0743
     },
     "others": {
-     "matured": 6,
-     "open": 22,
-     "meanNet": -0.0235,
-     "win": 0.667,
-     "excess": -0.0846
+     "matured": 7,
+     "open": 21,
+     "meanNet": -0.0096,
+     "win": 0.714,
+     "excess": -0.0651
     },
-    "diffNet": 0.1616,
-    "diffWin": 0.333,
+    "diffNet": 0.1477,
+    "diffWin": 0.286,
     "t": null
    },
    {
@@ -1995,34 +2101,34 @@
      "excess": 0.0743
     },
     "others": {
-     "matured": 6,
-     "open": 21,
-     "meanNet": -0.0235,
-     "win": 0.667,
-     "excess": -0.0846
+     "matured": 7,
+     "open": 20,
+     "meanNet": -0.0096,
+     "win": 0.714,
+     "excess": -0.0651
     },
-    "diffNet": 0.1616,
-    "diffWin": 0.333,
+    "diffNet": 0.1477,
+    "diffWin": 0.286,
     "t": null
    },
    {
     "group": "stop too wide",
     "momentum": {
      "matured": 9,
-     "open": 14,
+     "open": 18,
      "meanNet": 0.0884,
      "win": 0.889,
      "excess": 0.0282
     },
     "others": {
-     "matured": 14,
-     "open": 57,
-     "meanNet": 0.0342,
-     "win": 0.643,
-     "excess": -0.03
+     "matured": 15,
+     "open": 59,
+     "meanNet": 0.0368,
+     "win": 0.667,
+     "excess": -0.0246
     },
-    "diffNet": 0.0542,
-    "diffWin": 0.246,
+    "diffNet": 0.0516,
+    "diffWin": 0.222,
     "t": null
    }
   ]

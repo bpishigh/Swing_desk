@@ -1,0 +1,36 @@
+{
+ "signalDate": "2026-12-09",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1802.97,
+   "limit": 1821,
+   "stop": 1633,
+   "atrPct": 3.97
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4394.87,
+   "limit": 4438.81,
+   "stop": 4047.1,
+   "atrPct": 3.31
+  },
+  {
+   "sym": "SAILIFE",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 2035.36,
+   "limit": 2055.72,
+   "stop": 1897.72,
+   "atrPct": 2.75,
+   "tags": [
+    "inside base"
+   ]
+  }
+ ]
+}
