@@ -28,6 +28,11 @@
    "date": "2026-12-08",
    "sym": "DELL",
    "width": 0.2968
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "NVDA",
+   "width": 0.2819
   }
  ],
  "slipCum": 0,
@@ -37,7 +42,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-08",
+ "lastStep": "2026-12-09",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -587,7 +592,8 @@
    "2026-12-03": 101.6559,
    "2026-12-04": 100.6098,
    "2026-12-07": 99.1137,
-   "2026-12-08": 99.4393
+   "2026-12-08": 99.4393,
+   "2026-12-09": 100.1334
   }
  },
  "signalLog": [
@@ -634,6 +640,17 @@
    "taken": false,
    "why": "stop too wide",
    "gapDays": 14
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "NVDA",
+   "sue": 2.85,
+   "epsChange": 1.4000000000000001,
+   "reaction": 0.0228,
+   "volRatio": 0.73,
+   "taken": false,
+   "why": "stop too wide",
+   "gapDays": 22
   }
  ]
 }

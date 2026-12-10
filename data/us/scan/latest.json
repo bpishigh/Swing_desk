@@ -1,1 +1,763 @@
-{"version":"US-SCAN-1","asOf":"2026-12-08","light":"red","funnel":{"tickers":2367,"passFloors":2152,"universe":1500,"universeFloorDollarVolumeM":36.9,"withRs":1469,"rsGate":300,"template":173,"qualified":36,"baseQuality":0,"withSetup":0},"groups":[{"group":"Computer hardware","members":19,"medianRs":88.42,"passes":true},{"group":"Shipping","members":16,"medianRs":82.53,"passes":true},{"group":"Pharma and biotech","members":110,"medianRs":78.75,"passes":true},{"group":"Petroleum refining","members":16,"medianRs":73.19,"passes":true},{"group":"Logistics services","members":9,"medianRs":72.96,"passes":false},{"group":"Restaurants","members":17,"medianRs":68.87,"passes":false},{"group":"Healthcare services","members":28,"medianRs":67.27,"passes":false},{"group":"Instruments, other","members":5,"medianRs":65.87,"passes":false},{"group":"Fabricated metal","members":12,"medianRs":65.12,"passes":false},{"group":"Specialty chemicals","members":22,"medianRs":65.02,"passes":false},{"group":"Pipelines","members":5,"medianRs":64.99,"passes":false},{"group":"General merchandise retail","members":11,"medianRs":64.37,"passes":false},{"group":"Engineering and research services","members":17,"medianRs":63.22,"passes":false},{"group":"Textiles and apparel","members":13,"medianRs":61.24,"passes":false},{"group":"Railroads","members":5,"medianRs":61.1,"passes":false},{"group":"Media and cable","members":15,"medianRs":61.04,"passes":false},{"group":"Leisure and gaming","members":10,"medianRs":60.63,"passes":false},{"group":"Instruments and test equipment","members":35,"medianRs":60.15,"passes":false},{"group":"Hotels and lodging","members":17,"medianRs":60.08,"passes":false},{"group":"Insurance brokers","members":8,"medianRs":58.65,"passes":false},{"group":"Electrical equipment","members":14,"medianRs":57.6,"passes":false},{"group":"Aerospace and defense","members":21,"medianRs":56.06,"passes":false},{"group":"Business services","members":56,"medianRs":55.93,"passes":false},{"group":"Software and IT services","members":131,"medianRs":55.72,"passes":false},{"group":"Chemicals","members":10,"medianRs":55.21,"passes":false},{"group":"Semiconductors and components","members":66,"medianRs":54.56,"passes":false},{"group":"Insurance","members":54,"medianRs":54.36,"passes":false},{"group":"Wood and furniture","members":6,"medianRs":54.33,"passes":false},{"group":"Communications equipment","members":9,"medianRs":53.47,"passes":false},{"group":"Food and beverages","members":34,"medianRs":52.72,"passes":false},{"group":"Specialty retail","members":17,"medianRs":51.29,"passes":false},{"group":"Waste and environmental","members":6,"medianRs":50.07,"passes":false},{"group":"Wholesale","members":29,"medianRs":49.25,"passes":false},{"group":"Medical devices","members":37,"medianRs":49.05,"passes":false},{"group":"Trucking and transit","members":7,"medianRs":48.98,"passes":false},{"group":"Paper and packaging","members":7,"medianRs":46.32,"passes":false},{"group":"Oilfield services","members":7,"medianRs":45.98,"passes":false},{"group":"Oil and gas production","members":28,"medianRs":44.96,"passes":false},{"group":"Home improvement retail","members":7,"medianRs":44.82,"passes":false},{"group":"Electric and gas utilities","members":62,"medianRs":44.65,"passes":false},{"group":"Airlines","members":9,"medianRs":44.48,"passes":false},{"group":"REITs and trusts","members":75,"medianRs":44.28,"passes":false},{"group":"Steel and metals","members":13,"medianRs":43.94,"passes":false},{"group":"Real estate services","members":8,"medianRs":41.79,"passes":false},{"group":"Industrial machinery","members":53,"medianRs":39.31,"passes":false},{"group":"Glass and building materials","members":6,"medianRs":37.16,"passes":false},{"group":"Rubber, plastics and leather","members":14,"medianRs":36.61,"passes":false},{"group":"Apparel retail","members":8,"medianRs":34.95,"passes":false},{"group":"Homebuilding","members":11,"medianRs":31.34,"passes":false},{"group":"Construction and engineering","members":17,"medianRs":30.86,"passes":false},{"group":"Banks","members":63,"medianRs":29.43,"passes":false},{"group":"Telecom","members":10,"medianRs":28.27,"passes":false},{"group":"Capital markets","members":46,"medianRs":27.62,"passes":false},{"group":"Autos and parts","members":23,"medianRs":27.32,"passes":false},{"group":"Metal mining","members":28,"medianRs":24.39,"passes":false},{"group":"Auto retail","members":13,"medianRs":20.44,"passes":false},{"group":"Nonmetallic mining","members":6,"medianRs":19.35,"passes":false},{"group":"Consumer and specialty finance","members":26,"medianRs":9.88,"passes":false}],"ready":[],"watch":[{"sym":"OGN","type":"CS","group":"Pharma and biotech","path":"main","rsPct":94.69,"close":13.93,"tags":["results date not checked","below $50M a day"],"clears50M":false,"composite":70.95,"tightness":0.91,"distPivot":0.29,"setup":null,"gb":{"pct":72.9,"n":107},"diag":{"rs121":94.26,"rs6m2w":3.65,"atr14":0.03,"sma50":13.83,"sma200":12.24,"high52":13.97,"low52":5.69,"failingNights":0},"why":["Strength: 94.7th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.3% below its 52-week high (limit 25%) and 144.8% above its 52-week low (needs 30%).","Group: Pharma and biotech ranks 3 of 58 (median strength 78.8); the 4 strongest groups are traded in the red light.","Sector breadth: 72.9% of the 107 stocks in Pharma and biotech are above their 50-day.","Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.9, needs under 0.7); price is 0.3% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."]},{"sym":"VCEL","type":"CS","group":"Pharma and biotech","path":"main","rsPct":96.39,"close":62.91,"tags":["results date not checked","below $50M a day","extended: more than 25% above the 50-day"],"clears50M":false,"composite":70.33,"tightness":0.96,"distPivot":0.84,"setup":null,"gb":{"pct":72.9,"n":107},"diag":{"rs121":50.76,"rs6m2w":68.72,"atr14":1.93,"sma50":49.46,"sma200":41.32,"high52":63.44,"low52":28.95,"failingNights":0},"why":["Strength: 96.4th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.8% below its 52-week high (limit 25%) and 117.3% above its 52-week low (needs 30%).","Group: Pharma and biotech ranks 3 of 58 (median strength 78.8); the 4 strongest groups are traded in the red light.","Sector breadth: 72.9% of the 107 stocks in Pharma and biotech are above their 50-day.","Watch: extended, 27.2% above its 50-day (limit 25%). Wait for a pullback."]},{"sym":"REGN","type":"CS","group":"Pharma and biotech","path":"main","rsPct":90.94,"close":1060.48,"tags":["results date not checked"],"clears50M":true,"composite":69.15,"tightness":0.97,"distPivot":0.14,"setup":null,"gb":{"pct":72.9,"n":107},"diag":{"rs121":25.89,"rs6m2w":48.47,"atr14":27.71,"sma50":875.92,"sma200":763.13,"high52":1061.95,"low52":591.52,"failingNights":0},"why":["Strength: 90.9th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.1% below its 52-week high (limit 25%) and 79.3% above its 52-week low (needs 30%).","Group: Pharma and biotech ranks 3 of 58 (median strength 78.8); the 4 strongest groups are traded in the red light.","Sector breadth: 72.9% of the 107 stocks in Pharma and biotech are above their 50-day.","Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1, needs under 0.7); price is 0.1% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."]},{"sym":"ZIM","type":"CS","group":"Shipping","path":"main","rsPct":88.56,"close":32.53,"tags":["results date not checked"],"clears50M":true,"composite":67.95,"tightness":1.04,"distPivot":0.06,"setup":null,"gb":{"pct":73.3,"n":15},"diag":{"rs121":39.54,"rs6m2w":18.57,"atr14":0.82,"sma50":29.61,"sma200":27.32,"high52":32.55,"low52":18.56,"failingNights":0},"why":["Strength: 88.6th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.1% below its 52-week high (limit 25%) and 75.3% above its 52-week low (needs 30%).","Group: Shipping ranks 2 of 58 (median strength 82.5); the 4 strongest groups are traded in the red light.","Sector breadth: 73.3% of the 15 stocks in Shipping are above their 50-day.","Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1, needs under 0.7); price is 0.1% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."]},{"sym":"PANW","type":"CS","group":"Computer hardware","path":"main","rsPct":97.21,"close":471.11,"tags":["results date not checked","extended: more than 25% above the 50-day"],"clears50M":true,"composite":67.01,"tightness":1.36,"distPivot":2.1,"setup":null,"gb":{"pct":52.6,"n":19},"diag":{"rs121":57.84,"rs6m2w":37.66,"atr14":28.84,"sma50":374.03,"sma200":295.11,"high52":481.24,"low52":139.57,"failingNights":0},"why":["Strength: 97.2th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 2.1% below its 52-week high (limit 25%) and 237.5% above its 52-week low (needs 30%).","Group: Computer hardware ranks 1 of 58 (median strength 88.4); the 4 strongest groups are traded in the red light.","Sector breadth: 52.6% of the 19 stocks in Computer hardware are above their 50-day.","Watch: extended, 26% above its 50-day (limit 25%). Wait for a pullback."]},{"sym":"FTNT","type":"CS","group":"Computer hardware","path":"main","rsPct":95.16,"close":184.56,"tags":["results date not checked"],"clears50M":true,"composite":57.1,"tightness":1.3,"distPivot":6.38,"setup":null,"gb":{"pct":52.6,"n":19},"diag":{"rs121":36.72,"rs6m2w":-2.13,"atr14":10.07,"sma50":156.64,"sma200":135.68,"high52":197.13,"low52":73.55,"failingNights":0},"why":["Strength: 95.2th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 6.4% below its 52-week high (limit 25%) and 150.9% above its 52-week low (needs 30%).","Group: Computer hardware ranks 1 of 58 (median strength 88.4); the 4 strongest groups are traded in the red light.","Sector breadth: 52.6% of the 19 stocks in Computer hardware are above their 50-day.","Watch: a pattern is forming but the stop would be wider than the setup allows."]},{"sym":"FRO","type":"CS","group":"Shipping","path":"main","rsPct":94.62,"close":51.58,"tags":["results date not checked"],"clears50M":true,"composite":56.77,"tightness":0.77,"distPivot":13.67,"setup":null,"gb":{"pct":73.3,"n":15},"diag":{"rs121":94.27,"rs6m2w":27.02,"atr14":1.71,"sma50":50.35,"sma200":41.59,"high52":59.75,"low52":20.47,"failingNights":0},"why":["Strength: 94.6th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 13.7% below its 52-week high (limit 25%) and 152% above its 52-week low (needs 30%).","Group: Shipping ranks 2 of 58 (median strength 82.5); the 4 strongest groups are traded in the red light.","Sector breadth: 73.3% of the 15 stocks in Shipping are above their 50-day.","Watch: a pattern is forming but the stop would be wider than the setup allows."]},{"sym":"INSW","type":"CS","group":"Shipping","path":"main","rsPct":93.39,"close":109.95,"tags":["results date not checked"],"clears50M":true,"composite":56.04,"tightness":0.77,"distPivot":12.93,"setup":null,"gb":{"pct":73.3,"n":15},"diag":{"rs121":91.71,"rs6m2w":21.1,"atr14":3.55,"sma50":107.78,"sma200":91.17,"high52":126.27,"low52":46.09,"failingNights":0},"why":["Strength: 93.4th percentile on the weighted four-quarter return (needs 80 or more).","Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 12.9% below its 52-week high (limit 25%) and 138.6% above its 52-week low (needs 30%).","Group: Shipping ranks 2 of 58 (median strength 82.5); the 4 strongest groups are traded in the red light.","Sector breadth: 73.3% of the 15 stocks in Shipping are above their 50-day.","Watch: a pattern is forming but the stop would be wider than the setup allows."]}],"noGroup":{"qualified":1},"thinGroup":{"qualified":4},"qualifiedTotal":36,"notes":["C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.","Setup detection definitions are provisional (see us-scan-settings.ts).","Composite weights 60/25/15 signed off 16 Oct 2026; settings frozen (US-SCAN-1), forward-test clock running."],"source":"nasdaq","regimeDate":"2026-12-08","sicCovered":2407}
+{
+ "version": "US-SCAN-1",
+ "asOf": "2026-12-09",
+ "light": "red",
+ "funnel": {
+  "tickers": 2367,
+  "passFloors": 2161,
+  "universe": 1500,
+  "universeFloorDollarVolumeM": 37.3,
+  "withRs": 1469,
+  "rsGate": 300,
+  "template": 169,
+  "qualified": 42,
+  "baseQuality": 1,
+  "withSetup": 0
+ },
+ "groups": [
+  {
+   "group": "Computer hardware",
+   "members": 20,
+   "medianRs": 87.87,
+   "passes": true
+  },
+  {
+   "group": "Shipping",
+   "members": 16,
+   "medianRs": 83.82,
+   "passes": true
+  },
+  {
+   "group": "Pharma and biotech",
+   "members": 111,
+   "medianRs": 80.25,
+   "passes": true
+  },
+  {
+   "group": "Logistics services",
+   "members": 9,
+   "medianRs": 74.8,
+   "passes": true
+  },
+  {
+   "group": "Petroleum refining",
+   "members": 16,
+   "medianRs": 72.96,
+   "passes": false
+  },
+  {
+   "group": "Restaurants",
+   "members": 17,
+   "medianRs": 69.28,
+   "passes": false
+  },
+  {
+   "group": "Fabricated metal",
+   "members": 12,
+   "medianRs": 66.93,
+   "passes": false
+  },
+  {
+   "group": "Textiles and apparel",
+   "members": 13,
+   "medianRs": 64.85,
+   "passes": false
+  },
+  {
+   "group": "Pipelines",
+   "members": 5,
+   "medianRs": 63.56,
+   "passes": false
+  },
+  {
+   "group": "Instruments and test equipment",
+   "members": 35,
+   "medianRs": 63.49,
+   "passes": false
+  },
+  {
+   "group": "Leisure and gaming",
+   "members": 10,
+   "medianRs": 62.5,
+   "passes": false
+  },
+  {
+   "group": "Wood and furniture",
+   "members": 6,
+   "medianRs": 62.36,
+   "passes": false
+  },
+  {
+   "group": "Engineering and research services",
+   "members": 17,
+   "medianRs": 62.33,
+   "passes": false
+  },
+  {
+   "group": "Healthcare services",
+   "members": 27,
+   "medianRs": 62.26,
+   "passes": false
+  },
+  {
+   "group": "Specialty chemicals",
+   "members": 21,
+   "medianRs": 61.31,
+   "passes": false
+  },
+  {
+   "group": "Railroads",
+   "members": 5,
+   "medianRs": 60.42,
+   "passes": false
+  },
+  {
+   "group": "Electrical equipment",
+   "members": 14,
+   "medianRs": 59.47,
+   "passes": false
+  },
+  {
+   "group": "Hotels and lodging",
+   "members": 17,
+   "medianRs": 59.47,
+   "passes": false
+  },
+  {
+   "group": "General merchandise retail",
+   "members": 11,
+   "medianRs": 58.99,
+   "passes": false
+  },
+  {
+   "group": "Aerospace and defense",
+   "members": 21,
+   "medianRs": 58.51,
+   "passes": false
+  },
+  {
+   "group": "Instruments, other",
+   "members": 6,
+   "medianRs": 57.87,
+   "passes": false
+  },
+  {
+   "group": "Chemicals",
+   "members": 10,
+   "medianRs": 57.63,
+   "passes": false
+  },
+  {
+   "group": "Airlines",
+   "members": 9,
+   "medianRs": 57.56,
+   "passes": false
+  },
+  {
+   "group": "Wholesale",
+   "members": 28,
+   "medianRs": 56.54,
+   "passes": false
+  },
+  {
+   "group": "Business services",
+   "members": 55,
+   "medianRs": 56.27,
+   "passes": false
+  },
+  {
+   "group": "Semiconductors and components",
+   "members": 66,
+   "medianRs": 56.16,
+   "passes": false
+  },
+  {
+   "group": "Insurance brokers",
+   "members": 8,
+   "medianRs": 54.43,
+   "passes": false
+  },
+  {
+   "group": "Media and cable",
+   "members": 15,
+   "medianRs": 54.36,
+   "passes": false
+  },
+  {
+   "group": "Software and IT services",
+   "members": 130,
+   "medianRs": 52.38,
+   "passes": false
+  },
+  {
+   "group": "Food and beverages",
+   "members": 33,
+   "medianRs": 51.29,
+   "passes": false
+  },
+  {
+   "group": "Insurance",
+   "members": 54,
+   "medianRs": 50.54,
+   "passes": false
+  },
+  {
+   "group": "Communications equipment",
+   "members": 9,
+   "medianRs": 49.25,
+   "passes": false
+  },
+  {
+   "group": "Home improvement retail",
+   "members": 7,
+   "medianRs": 49.05,
+   "passes": false
+  },
+  {
+   "group": "Waste and environmental",
+   "members": 6,
+   "medianRs": 48.98,
+   "passes": false
+  },
+  {
+   "group": "Real estate services",
+   "members": 8,
+   "medianRs": 48.13,
+   "passes": false
+  },
+  {
+   "group": "Specialty retail",
+   "members": 17,
+   "medianRs": 48.09,
+   "passes": false
+  },
+  {
+   "group": "Oilfield services",
+   "members": 7,
+   "medianRs": 47.75,
+   "passes": false
+  },
+  {
+   "group": "Medical devices",
+   "members": 38,
+   "medianRs": 47.31,
+   "passes": false
+  },
+  {
+   "group": "Paper and packaging",
+   "members": 7,
+   "medianRs": 45.98,
+   "passes": false
+  },
+  {
+   "group": "Trucking and transit",
+   "members": 7,
+   "medianRs": 45.78,
+   "passes": false
+  },
+  {
+   "group": "Rubber, plastics and leather",
+   "members": 14,
+   "medianRs": 44.79,
+   "passes": false
+  },
+  {
+   "group": "Electric and gas utilities",
+   "members": 63,
+   "medianRs": 44.69,
+   "passes": false
+  },
+  {
+   "group": "Oil and gas production",
+   "members": 28,
+   "medianRs": 44.28,
+   "passes": false
+  },
+  {
+   "group": "REITs and trusts",
+   "members": 73,
+   "medianRs": 42.44,
+   "passes": false
+  },
+  {
+   "group": "Industrial machinery",
+   "members": 53,
+   "medianRs": 42.37,
+   "passes": false
+  },
+  {
+   "group": "Homebuilding",
+   "members": 11,
+   "medianRs": 40.26,
+   "passes": false
+  },
+  {
+   "group": "Steel and metals",
+   "members": 13,
+   "medianRs": 39.58,
+   "passes": false
+  },
+  {
+   "group": "Apparel retail",
+   "members": 8,
+   "medianRs": 34.06,
+   "passes": false
+  },
+  {
+   "group": "Construction and engineering",
+   "members": 17,
+   "medianRs": 32.7,
+   "passes": false
+  },
+  {
+   "group": "Metal mining",
+   "members": 29,
+   "medianRs": 31.4,
+   "passes": false
+  },
+  {
+   "group": "Telecom",
+   "members": 10,
+   "medianRs": 29.46,
+   "passes": false
+  },
+  {
+   "group": "Glass and building materials",
+   "members": 7,
+   "medianRs": 28.54,
+   "passes": false
+  },
+  {
+   "group": "Autos and parts",
+   "members": 23,
+   "medianRs": 26.91,
+   "passes": false
+  },
+  {
+   "group": "Banks",
+   "members": 63,
+   "medianRs": 26.02,
+   "passes": false
+  },
+  {
+   "group": "Capital markets",
+   "members": 47,
+   "medianRs": 24.52,
+   "passes": false
+  },
+  {
+   "group": "Nonmetallic mining",
+   "members": 6,
+   "medianRs": 23.81,
+   "passes": false
+  },
+  {
+   "group": "Auto retail",
+   "members": 13,
+   "medianRs": 23.23,
+   "passes": false
+  },
+  {
+   "group": "Consumer and specialty finance",
+   "members": 26,
+   "medianRs": 10.18,
+   "passes": false
+  }
+ ],
+ "ready": [],
+ "watch": [
+  {
+   "sym": "LIND",
+   "type": "CS",
+   "group": "Logistics services",
+   "path": "main",
+   "rsPct": 98.71,
+   "close": 40.41,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 71.72,
+   "tightness": 0.75,
+   "distPivot": 0.83,
+   "setup": null,
+   "gb": {
+    "pct": 77.8,
+    "n": 9
+   },
+   "diag": {
+    "rs121": 185.83,
+    "rs6m2w": 45.5,
+    "atr14": 1.52,
+    "sma50": 35.38,
+    "sma200": 26.74,
+    "high52": 40.75,
+    "low52": 12.25,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 98.7th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.8% below its 52-week high (limit 25%) and 229.9% above its 52-week low (needs 30%).",
+    "Group: Logistics services ranks 4 of 58 (median strength 74.8); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 77.8% of the 9 stocks in Logistics services are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.7, needs under 0.7); price is 0.8% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "RXO",
+   "type": "CS",
+   "group": "Logistics services",
+   "path": "main",
+   "rsPct": 98.57,
+   "close": 29.52,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 71.63,
+   "tightness": 0.68,
+   "distPivot": 1.09,
+   "setup": null,
+   "gb": {
+    "pct": 77.8,
+    "n": 9
+   },
+   "diag": {
+    "rs121": 97.73,
+    "rs6m2w": 15.29,
+    "atr14": 0.49,
+    "sma50": 28.23,
+    "sma200": 22.85,
+    "high52": 29.9,
+    "low52": 11.18,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 98.6th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.3% below its 52-week high (limit 25%) and 164% above its 52-week low (needs 30%).",
+    "Group: Logistics services ranks 4 of 58 (median strength 74.8); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 77.8% of the 9 stocks in Logistics services are above their 50-day.",
+    "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
+   ]
+  },
+  {
+   "sym": "XERS",
+   "type": "CS",
+   "group": "Pharma and biotech",
+   "path": "main",
+   "rsPct": 99.59,
+   "close": 18.83,
+   "tags": [
+    "results date not checked",
+    "below $50M a day",
+    "extended: more than 25% above the 50-day"
+   ],
+   "clears50M": false,
+   "composite": 71.45,
+   "tightness": 1.03,
+   "distPivot": 1.1,
+   "setup": null,
+   "gb": {
+    "pct": 77.8,
+    "n": 108
+   },
+   "diag": {
+    "rs121": 126.9,
+    "rs6m2w": 183.95,
+    "atr14": 0.65,
+    "sma50": 13.61,
+    "sma200": 8.76,
+    "high52": 19.04,
+    "low52": 5.25,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 99.6th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.1% below its 52-week high (limit 25%) and 258.7% above its 52-week low (needs 30%).",
+    "Group: Pharma and biotech ranks 3 of 58 (median strength 80.3); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 77.8% of the 108 stocks in Pharma and biotech are above their 50-day.",
+    "Watch: extended, 38.3% above its 50-day (limit 25%). Wait for a pullback."
+   ]
+  },
+  {
+   "sym": "OGN",
+   "type": "CS",
+   "group": "Pharma and biotech",
+   "path": "main",
+   "rsPct": 94.48,
+   "close": 13.9,
+   "tags": [
+    "results date not checked",
+    "below $50M a day"
+   ],
+   "clears50M": false,
+   "composite": 70.19,
+   "tightness": 0.96,
+   "distPivot": 0.5,
+   "setup": null,
+   "gb": {
+    "pct": 77.8,
+    "n": 108
+   },
+   "diag": {
+    "rs121": 89.99,
+    "rs6m2w": 4.04,
+    "atr14": 0.04,
+    "sma50": 13.83,
+    "sma200": 12.27,
+    "high52": 13.97,
+    "low52": 5.69,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 94.5th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.5% below its 52-week high (limit 25%) and 144.3% above its 52-week low (needs 30%).",
+    "Group: Pharma and biotech ranks 3 of 58 (median strength 80.3); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 77.8% of the 108 stocks in Pharma and biotech are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1, needs under 0.7); price is 0.5% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "MBX",
+   "type": "CS",
+   "group": "Pharma and biotech",
+   "path": "main",
+   "rsPct": 97.96,
+   "close": 80.38,
+   "tags": [
+    "results date not checked",
+    "extended: more than 25% above the 50-day"
+   ],
+   "clears50M": true,
+   "composite": 69.69,
+   "tightness": 1.68,
+   "distPivot": 1.36,
+   "setup": null,
+   "gb": {
+    "pct": 77.8,
+    "n": 108
+   },
+   "diag": {
+    "rs121": 72.22,
+    "rs6m2w": 74.5,
+    "atr14": 6.49,
+    "sma50": 55.04,
+    "sma200": 48.06,
+    "high52": 81.49,
+    "low52": 26.14,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 98th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.4% below its 52-week high (limit 25%) and 207.5% above its 52-week low (needs 30%).",
+    "Group: Pharma and biotech ranks 3 of 58 (median strength 80.3); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 77.8% of the 108 stocks in Pharma and biotech are above their 50-day.",
+    "Watch: extended, 46% above its 50-day (limit 25%). Wait for a pullback."
+   ]
+  },
+  {
+   "sym": "ZIM",
+   "type": "CS",
+   "group": "Shipping",
+   "path": "main",
+   "rsPct": 87.6,
+   "close": 32.69,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 66.28,
+   "tightness": 1.04,
+   "distPivot": 0.43,
+   "setup": null,
+   "gb": {
+    "pct": 53.3,
+    "n": 15
+   },
+   "diag": {
+    "rs121": 41.98,
+    "rs6m2w": 21.28,
+    "atr14": 0.77,
+    "sma50": 29.69,
+    "sma200": 27.34,
+    "high52": 32.83,
+    "low52": 18.56,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 87.6th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.4% below its 52-week high (limit 25%) and 76.1% above its 52-week low (needs 30%).",
+    "Group: Shipping ranks 2 of 58 (median strength 83.8); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 53.3% of the 15 stocks in Shipping are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1, needs under 0.7); price is 0.4% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "RCL",
+   "type": "CS",
+   "group": "Shipping",
+   "path": "main",
+   "rsPct": 86.24,
+   "close": 336.33,
+   "tags": [
+    "results date not checked",
+    "failed qualification 1 night(s)"
+   ],
+   "clears50M": true,
+   "composite": 61.49,
+   "tightness": 0.87,
+   "distPivot": 1.75,
+   "setup": null,
+   "gb": {
+    "pct": 53.3,
+    "n": 15
+   },
+   "diag": {
+    "rs121": 33.51,
+    "rs6m2w": 15.66,
+    "atr14": 11.25,
+    "sma50": 304.85,
+    "sma200": 287.72,
+    "high52": 356.39,
+    "low52": 222.22,
+    "failingNights": 1
+   },
+   "why": [
+    "Strength: 86.2th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 5.6% below its 52-week high (limit 25%) and 51.4% above its 52-week low (needs 30%).",
+    "Group: Shipping ranks 2 of 58 (median strength 83.8); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 53.3% of the 15 stocks in Shipping are above their 50-day.",
+    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.9, needs under 0.7); price is 1.7% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "PANW",
+   "type": "CS",
+   "group": "Computer hardware",
+   "path": "main",
+   "rsPct": 96.93,
+   "close": 455.87,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 58.16,
+   "tightness": 1.39,
+   "distPivot": 5.27,
+   "setup": null,
+   "gb": {
+    "pct": 55,
+    "n": 20
+   },
+   "diag": {
+    "rs121": 69.38,
+    "rs6m2w": 42.07,
+    "atr14": 27.9,
+    "sma50": 375.38,
+    "sma200": 296.68,
+    "high52": 481.24,
+    "low52": 139.57,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 96.9th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 5.3% below its 52-week high (limit 25%) and 226.6% above its 52-week low (needs 30%).",
+    "Group: Computer hardware ranks 1 of 58 (median strength 87.9); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 55% of the 20 stocks in Computer hardware are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.4, needs under 0.7); price is 5.3% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "FTNT",
+   "type": "CS",
+   "group": "Computer hardware",
+   "path": "main",
+   "rsPct": 94.28,
+   "close": 175.81,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 56.57,
+   "tightness": 1.34,
+   "distPivot": 10.82,
+   "setup": null,
+   "gb": {
+    "pct": 55,
+    "n": 20
+   },
+   "diag": {
+    "rs121": 46.62,
+    "rs6m2w": 3.57,
+    "atr14": 10.12,
+    "sma50": 156.63,
+    "sma200": 136.18,
+    "high52": 197.13,
+    "low52": 73.55,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 94.3th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 10.8% below its 52-week high (limit 25%) and 139% above its 52-week low (needs 30%).",
+    "Group: Computer hardware ranks 1 of 58 (median strength 87.9); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 55% of the 20 stocks in Computer hardware are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.3, needs under 0.7); price is 10.8% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "FRO",
+   "type": "CS",
+   "group": "Shipping",
+   "path": "main",
+   "rsPct": 91.69,
+   "close": 48.73,
+   "tags": [
+    "results date not checked",
+    "failed qualification 1 night(s)"
+   ],
+   "clears50M": true,
+   "composite": 55.01,
+   "tightness": 0.83,
+   "distPivot": 18.44,
+   "setup": null,
+   "gb": {
+    "pct": 53.3,
+    "n": 15
+   },
+   "diag": {
+    "rs121": 88.39,
+    "rs6m2w": 34.04,
+    "atr14": 1.81,
+    "sma50": 50.34,
+    "sma200": 41.65,
+    "high52": 59.75,
+    "low52": 20.47,
+    "failingNights": 1
+   },
+   "why": [
+    "Strength: 91.7th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 18.4% below its 52-week high (limit 25%) and 138.1% above its 52-week low (needs 30%).",
+    "Group: Shipping ranks 2 of 58 (median strength 83.8); the 4 strongest groups are traded in the red light.",
+    "Sector breadth: 53.3% of the 15 stocks in Shipping are above their 50-day.",
+    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.8, needs under 0.7); price is 18.4% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  }
+ ],
+ "noGroup": {
+  "qualified": 1
+ },
+ "thinGroup": {
+  "qualified": 5
+ },
+ "qualifiedTotal": 42,
+ "notes": [
+  "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
+  "Setup detection definitions are provisional (see us-scan-settings.ts).",
+  "Composite weights 60/25/15 signed off 16 Oct 2026; settings frozen (US-SCAN-1), forward-test clock running."
+ ],
+ "source": "nasdaq",
+ "regimeDate": "2026-12-09",
+ "sicCovered": 2407
+}

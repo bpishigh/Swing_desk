@@ -33,6 +33,11 @@
    "date": "2026-12-04",
    "sym": "S",
    "width": 0.1622
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "CASY",
+   "width": 0.0912
   }
  ],
  "slipCum": 0,
@@ -42,7 +47,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-08",
+ "lastStep": "2026-12-09",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -384,6 +389,38 @@
    "reaction": -0.0718,
    "taken": false,
    "why": "run-up below the cut"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "SNPS",
+   "runUp": -0.0634,
+   "reaction": 0.0888,
+   "taken": false,
+   "why": "run-up below the cut"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "LULU",
+   "runUp": -0.1082,
+   "reaction": 0.0361,
+   "taken": false,
+   "why": "run-up below the cut"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "BR",
+   "runUp": 0.0595,
+   "reaction": -0.0025,
+   "taken": false,
+   "why": "reaction below 2%"
+  },
+  {
+   "date": "2026-12-09",
+   "sym": "CASY",
+   "runUp": 0.0786,
+   "reaction": 0.0236,
+   "taken": false,
+   "why": "stop too wide"
   }
  ]
 }
