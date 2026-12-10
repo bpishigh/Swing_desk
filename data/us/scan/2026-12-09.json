@@ -10,7 +10,7 @@
   "withRs": 1469,
   "rsGate": 300,
   "template": 169,
-  "qualified": 42,
+  "qualified": 38,
   "baseQuality": 1,
   "withSetup": 0
  },
@@ -593,45 +593,6 @@
    ]
   },
   {
-   "sym": "RCL",
-   "type": "CS",
-   "group": "Shipping",
-   "path": "main",
-   "rsPct": 86.24,
-   "close": 336.33,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 61.49,
-   "tightness": 0.87,
-   "distPivot": 1.75,
-   "setup": null,
-   "gb": {
-    "pct": 53.3,
-    "n": 15
-   },
-   "diag": {
-    "rs121": 33.51,
-    "rs6m2w": 15.66,
-    "atr14": 11.25,
-    "sma50": 304.85,
-    "sma200": 287.72,
-    "high52": 356.39,
-    "low52": 222.22,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 86.2th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 5.6% below its 52-week high (limit 25%) and 51.4% above its 52-week low (needs 30%).",
-    "Group: Shipping ranks 2 of 58 (median strength 83.8); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 53.3% of the 15 stocks in Shipping are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.9, needs under 0.7); price is 1.7% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
-   ]
-  },
-  {
    "sym": "PANW",
    "type": "CS",
    "group": "Computer hardware",
@@ -706,42 +667,40 @@
    ]
   },
   {
-   "sym": "FRO",
+   "sym": "BIP",
    "type": "CS",
    "group": "Shipping",
    "path": "main",
-   "rsPct": 91.69,
-   "close": 48.73,
+   "rsPct": 85.69,
+   "close": 46.95,
    "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
+    "results date not checked"
    ],
    "clears50M": true,
-   "composite": 55.01,
-   "tightness": 0.83,
-   "distPivot": 18.44,
+   "composite": 51.42,
+   "tightness": 1.55,
+   "distPivot": 8,
    "setup": null,
    "gb": {
     "pct": 53.3,
     "n": 15
    },
    "diag": {
-    "rs121": 88.39,
-    "rs6m2w": 34.04,
-    "atr14": 1.81,
-    "sma50": 50.34,
-    "sma200": 41.65,
-    "high52": 59.75,
-    "low52": 20.47,
-    "failingNights": 1
+    "rs121": 12.67,
+    "rs6m2w": 17.5,
+    "atr14": 2.27,
+    "sma50": 39.93,
+    "sma200": 38.24,
+    "high52": 51.03,
+    "low52": 33.21,
+    "failingNights": 0
    },
    "why": [
-    "Strength: 91.7th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 18.4% below its 52-week high (limit 25%) and 138.1% above its 52-week low (needs 30%).",
+    "Strength: 85.7th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 8% below its 52-week high (limit 25%) and 41.4% above its 52-week low (needs 30%).",
     "Group: Shipping ranks 2 of 58 (median strength 83.8); the 4 strongest groups are traded in the red light.",
     "Sector breadth: 53.3% of the 15 stocks in Shipping are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.8, needs under 0.7); price is 18.4% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.5, needs under 0.7); price is 8% below its 50-day high (needs within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
    ]
   }
  ],
@@ -751,7 +710,7 @@
  "thinGroup": {
   "qualified": 5
  },
- "qualifiedTotal": 42,
+ "qualifiedTotal": 38,
  "notes": [
   "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
