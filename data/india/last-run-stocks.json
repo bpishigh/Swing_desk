@@ -1,34 +1,38 @@
 {
- "ts": "2026-12-09T14:08:12.660Z",
- "date": "2026-12-09",
+ "ts": "2026-12-10T14:07:57.804Z",
+ "date": "2026-12-10",
  "status": "written",
  "fetched": [
-  "2026-12-09"
+  "2026-12-10"
  ],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 282,
- "stocks": 2969,
+ "sessionsStored": 283,
+ "stocks": 2968,
  "flags": [
-  "2450 of 2969 stocks have a 200 SMA; 2681 have a warm EMA",
-  "corporate actions: 103 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 1 unresolved (averages omitted), 1 older than the averages now reach",
+  "circular list not refreshed: fetch failed (using the stored circulars)",
+  "2452 of 2968 stocks have a 200 SMA; 2680 have a warm EMA",
+  "corporate actions: 104 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 2 unresolved (averages omitted), 1 older than the averages now reach",
   "NSE circulars: 50 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
  ],
  "circulars": {
-  "checked": 285,
+  "checked": 0,
   "newlyRead": 0,
   "unreadable": [],
-  "errors": 8,
-  "problem": null
+  "errors": 0,
+  "problem": "circular list not refreshed: fetch failed (using the stored circulars)"
  },
  "derivation": {
-  "tried": 2,
+  "tried": 3,
   "derived": [],
   "failed": [
    "DCMSRIND 2025-12-26: Dhan page not found",
-   "BONLON-RE 2026-12-03: Dhan page not found"
+   "BONLON-RE 2026-12-03: Dhan page not found",
+   "KAPSTON 2026-12-10: Dhan page not found"
   ]
  },
  "circularProblems": [],
- "newUnresolved": []
+ "newUnresolved": [
+  "KAPSTON|2026-12-10"
+ ]
 }
