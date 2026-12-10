@@ -599,15 +599,15 @@
    "COFORGE": 2104.9
   },
   "high": {
-   "CUPID": 469.5,
+   "CUPID": 470.1,
    "TFCILTD": 176.67,
    "LAURUSLABS": 2752,
    "STLTECH": 674.65,
    "DIVISLAB": 12875,
-   "ATHERENERG": 2032.9,
+   "ATHERENERG": 2035,
    "WELSPUNLIV": 291.9,
    "WELCORP": 2400,
-   "SAILIFE": 2007.7,
+   "SAILIFE": 2031.9,
    "SONACOMS": 983.8,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1714.4,
@@ -626,8 +626,8 @@
    "PNB": 153.52,
    "PAYTM": 1784,
    "NYKAA": 381.4,
-   "ETERNAL": 402.35,
-   "MTARTECH": 7102,
+   "ETERNAL": 406.65,
+   "MTARTECH": 7186,
    "COFORGE": 2278
   },
   "startedFill": "2026-11-03"
@@ -825,6 +825,10 @@
   {
    "d": "2026-12-09",
    "v": 106.7879
+  },
+  {
+   "d": "2026-12-10",
+   "v": 106.1663
   }
  ],
  "monthly": {
@@ -833,8 +837,8 @@
    "v": 102.5469
   },
   "2026-12": {
-   "d": "2026-12-09",
-   "v": 106.7879
+   "d": "2026-12-10",
+   "v": 106.1663
   }
  },
  "stops": [
@@ -856,6 +860,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-09",
+ "stopChecked": "2026-12-10",
  "gone": []
 }

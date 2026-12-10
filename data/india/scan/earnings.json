@@ -1,33 +1,23 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "source": "NSE event calendar",
  "dates": {
-  "KPL": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "FREDUN": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "ICIL": {
+  "KPL": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SBC": {
-   "date": "2029-05-29",
-   "sessions": 643,
-   "inWindow": false
-  },
-  "ACUTAAS": {
+  "SAREGAMA": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "WELSPUNLIV": {
+  "HAPPYFORGE": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -37,22 +27,42 @@
    "sessions": null,
    "inWindow": null
   },
-  "CPPLUS": {
+  "LAURUSLABS": {
    "date": null,
    "sessions": null,
    "inWindow": null
+  },
+  "SBC": {
+   "date": "2029-05-29",
+   "sessions": 642,
+   "inWindow": false
   },
   "SAILIFE": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "MMFL": {
+  "DIACABS": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "LAURUSLABS": {
+  "AKUMS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SBCL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "PGIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "WELSPUNLIV": {
    "date": null,
    "sessions": null,
    "inWindow": null

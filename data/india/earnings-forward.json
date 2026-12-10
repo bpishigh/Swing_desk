@@ -5450,7 +5450,11 @@
    "run": 0.0818,
    "rea": 0.0817,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-10",
+   "r": 0.1202,
+   "m": 0.0055,
+   "done": true
   },
   "EIHOTEL|2026-11-12": {
    "s": "EIHOTEL",
@@ -5484,7 +5488,11 @@
    "run": -0.0707,
    "rea": 0.1035,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-10",
+   "r": -0.0202,
+   "m": 0.0055,
+   "done": true
   },
   "GRSE|2026-11-11": {
    "s": "GRSE",
@@ -5532,7 +5540,11 @@
    "run": 0.0188,
    "rea": -0.059,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-10",
+   "r": -0.0721,
+   "m": 0.0055,
+   "done": true
   },
   "HINDALCO|2026-11-06": {
    "s": "HINDALCO",
@@ -5738,7 +5750,11 @@
    "run": 0.0026,
    "rea": 0.0068,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-10",
+   "r": -0.0498,
+   "m": 0.0055,
+   "done": true
   },
   "PAGEIND|2026-11-12": {
    "s": "PAGEIND",
@@ -5802,7 +5818,11 @@
    "run": -0.0182,
    "rea": -0.019,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-10",
+   "r": 0.1634,
+   "m": 0.0055,
+   "done": true
   },
   "TATAPOWER|2026-11-11": {
    "s": "TATAPOWER",
@@ -5822,7 +5842,11 @@
    "run": 0.0397,
    "rea": -0.0037,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-10",
+   "r": -0.1433,
+   "m": 0.0055,
+   "done": true
   },
   "TECHNOE|2026-11-12": {
    "s": "TECHNOE",
@@ -5900,7 +5924,11 @@
    "run": -0.0255,
    "rea": -0.0155,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-10",
+   "r": -0.0178,
+   "m": 0.0055,
+   "done": true
   },
   "ABB|2026-11-13": {
    "s": "ABB",
@@ -6184,32 +6212,32 @@
   }
  },
  "summary": {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 53,
-    "open": 5,
-    "meanNet": 0.045,
-    "win": 0.717,
-    "market": 0.0549
+    "matured": 54,
+    "open": 4,
+    "meanNet": 0.0463,
+    "win": 0.722,
+    "market": 0.054
    },
    {
     "group": "ran up, any reaction",
-    "matured": 149,
-    "open": 26,
-    "meanNet": 0.051,
-    "win": 0.725,
-    "market": 0.0502
+    "matured": 151,
+    "open": 24,
+    "meanNet": 0.0501,
+    "win": 0.722,
+    "market": 0.0496
    },
    {
     "group": "all results stocks",
-    "matured": 393,
-    "open": 68,
-    "meanNet": 0.0495,
-    "win": 0.692,
-    "market": 0.0515
+    "matured": 400,
+    "open": 61,
+    "meanNet": 0.0485,
+    "win": 0.685,
+    "market": 0.0507
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "id": "fw-c172-pullback",
  "startAfter": "2026-11-12",
- "cash": 64.79738328041812,
+ "cash": 64.80503963391597,
  "pos": {
   "TVSMOTOR": {
    "sh": 0.00111754836048851,
@@ -49,7 +49,7 @@
    "sh": 0.013305077528930053,
    "entry": 378,
    "entryDate": "2026-12-08",
-   "high": 402.35,
+   "high": 406.65,
    "stop": 0.07689973614775725
   }
  },
@@ -182,6 +182,12 @@
    "v": 101.5067,
    "vs": 101.452,
    "x": 0.3616
+  },
+  {
+   "d": "2026-12-10",
+   "v": 101.1832,
+   "vs": 101.1284,
+   "x": 0.3595
   }
  ],
  "skipped": [
@@ -389,17 +395,27 @@
    "date": "2026-12-09",
    "sym": "MOTILALOFS",
    "width": 0.1062
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "SKYGOLD",
+   "width": 0.1782
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "PHOENIXLTD",
+   "width": 0.1152
   }
  ],
  "slipCum": 0.05473113479559466,
  "cashDays": {
-  "credited": 15,
+  "credited": 16,
   "missing": 1
  },
  "started": "2026-11-17",
  "lastSignal": "2026-12-07",
- "lastStep": "2026-12-09",
- "lastNavDate": "2026-12-08",
+ "lastStep": "2026-12-10",
+ "lastNavDate": "2026-12-09",
  "signalLog": [
   {
    "date": "2026-11-16",
@@ -750,6 +766,20 @@
    "dip": "average",
    "volRatio": 2.3813,
    "tight": 0.0502
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "SKYGOLD",
+   "dip": "average",
+   "volRatio": 0.7686,
+   "tight": 0.1214
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "PHOENIXLTD",
+   "dip": "average",
+   "volRatio": 0.6491,
+   "tight": 0.0582
   }
  ],
  "costs": {

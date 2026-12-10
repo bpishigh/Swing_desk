@@ -1,0 +1,42 @@
+{
+ "signalDate": "2026-12-10",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1802.97,
+   "limit": 1821,
+   "stop": 1670,
+   "atrPct": 3.81
+  },
+  {
+   "sym": "HAPPYFORGE",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1944.88,
+   "limit": 1964.33,
+   "stop": 1846.3,
+   "atrPct": 3.5
+  },
+  {
+   "sym": "KPL",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 4414.66,
+   "limit": 4458.81,
+   "stop": 4047.1,
+   "atrPct": 3.41
+  },
+  {
+   "sym": "SAREGAMA",
+   "setup": "4",
+   "stream": "ready",
+   "trigger": 587.97,
+   "limit": 593.85,
+   "stop": 554.73,
+   "atrPct": 3.89
+  }
+ ]
+}

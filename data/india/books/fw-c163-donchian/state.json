@@ -1,7 +1,7 @@
 {
  "id": "fw-c163-donchian",
  "startAfter": "2026-11-10",
- "cash": -0.008329893127195865,
+ "cash": -0.008330877373829794,
  "pos": {
   "UNIONBANK": {
    "sh": 0.024684718100890207,
@@ -63,7 +63,7 @@
    "sh": 0.0264101275199746,
    "entry": 188.99,
    "entryDate": "2026-11-12",
-   "high": 201,
+   "high": 201.38,
    "stop": 0.0691785150078989
   },
   "INDIGO": {
@@ -77,7 +77,7 @@
    "sh": 0.01815,
    "entry": 275,
    "entryDate": "2026-11-12",
-   "high": 294.5,
+   "high": 294.8,
    "stop": 0.07394727272727276
   },
   "TATACONSUM": {
@@ -169,8 +169,25 @@
   "AUROPHARMA": 2398427463.2,
   "TFCILTD": 1241743770.065
  },
- "pending": null,
- "stopQueue": [],
+ "pending": {
+  "signalDate": "2026-12-10",
+  "buys": [
+   {
+    "sym": "ZYDUSLIFE",
+    "value": 1264943550,
+    "stop": 0.06856285028022417
+   }
+  ],
+  "sells": [
+   "RELIANCE"
+  ]
+ },
+ "stopQueue": [
+  {
+   "sym": "RELIANCE",
+   "on": "2026-12-10"
+  }
+ ],
  "closed": [
   {
    "sym": "INDUSTOWER",
@@ -312,6 +329,12 @@
    "v": 102.1538,
    "vs": 102.025,
    "x": 1.0001
+  },
+  {
+   "d": "2026-12-10",
+   "v": 101.6069,
+   "vs": 101.4781,
+   "x": 1.0001
   }
  ],
  "skipped": [
@@ -444,17 +467,32 @@
    "date": "2026-12-07",
    "sym": "LAURUSLABS",
    "width": 0.0983
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "CUPID",
+   "width": 0.1207
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "ATHERENERG",
+   "width": 0.0962
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "SAILIFE",
+   "width": 0.0978
   }
  ],
  "slipCum": 0.12879489084611623,
  "cashDays": {
-  "credited": 18,
+  "credited": 19,
   "missing": 1
  },
  "started": "2026-11-12",
- "lastSignal": "2026-12-07",
- "lastStep": "2026-12-09",
- "lastNavDate": "2026-12-08",
+ "lastSignal": "2026-12-10",
+ "lastStep": "2026-12-10",
+ "lastNavDate": "2026-12-09",
  "costs": {
   "2026-11": 0.1750000000000001,
   "2026-12": 0.05039105898070336

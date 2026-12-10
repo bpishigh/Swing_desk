@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
@@ -13,8 +13,8 @@
  },
  "capwaived": {
   "orders": 37,
-  "open": 8,
-  "pending": 1,
+  "open": 9,
+  "pending": 0,
   "notFilled": 13,
   "closed": 15,
   "meanR": 0.20665816199763945,
@@ -30,21 +30,5 @@
   "winRate": 0.8571428571428571
  },
  "light": "green",
- "newOrdersTonight": [
-  {
-   "stream": "capwaived",
-   "sym": "SAILIFE",
-   "setup": "2",
-   "trigger": 2035.36,
-   "stop": 1897.72,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [
-    "inside base"
-   ],
-   "stopPct": 6.76,
-   "maxStopPct": 7,
-   "roomR": null
-  }
- ]
+ "newOrdersTonight": []
 }

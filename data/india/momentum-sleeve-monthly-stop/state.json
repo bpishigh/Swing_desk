@@ -591,15 +591,15 @@
    "HFCL": 215
   },
   "high": {
-   "CUPID": 469.5,
+   "CUPID": 470.1,
    "TFCILTD": 176.67,
    "LAURUSLABS": 2752,
    "STLTECH": 736.9,
    "DIVISLAB": 12875,
-   "ATHERENERG": 2032.9,
+   "ATHERENERG": 2035,
    "WELSPUNLIV": 291.9,
    "WELCORP": 2391.4,
-   "SAILIFE": 2007.7,
+   "SAILIFE": 2031.9,
    "SONACOMS": 983.8,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1714.4,
@@ -618,7 +618,7 @@
    "PNB": 153.52,
    "PAYTM": 1939.9,
    "NYKAA": 381.4,
-   "ETERNAL": 402.35,
+   "ETERNAL": 406.65,
    "AEGISLOG": 1408.6,
    "HFCL": 215
   },
@@ -781,6 +781,10 @@
   {
    "d": "2026-12-09",
    "v": 105.7451
+  },
+  {
+   "d": "2026-12-10",
+   "v": 105.2169
   }
  ],
  "monthly": {
@@ -789,12 +793,12 @@
    "v": 102.3077
   },
   "2026-12": {
-   "d": "2026-12-09",
-   "v": 105.7451
+   "d": "2026-12-10",
+   "v": 105.2169
   }
  },
  "stops": [],
  "stopQueue": [],
- "stopChecked": "2026-12-09",
+ "stopChecked": "2026-12-10",
  "gone": []
 }

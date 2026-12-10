@@ -1,0 +1,710 @@
+{
+ "version": "IND-SCAN-1",
+ "asOf": "2026-12-10",
+ "light": "green",
+ "funnel": {
+  "tickers": 1111,
+  "passFloors": 973,
+  "universe": 973,
+  "universeFloorDollarVolumeM": 50.4,
+  "withRs": 895,
+  "rsGate": 199,
+  "template": 138,
+  "qualified": 82,
+  "baseQuality": 1,
+  "withSetup": 4
+ },
+ "groups": [
+  {
+   "group": "Media Entertainment & Publication",
+   "members": 8,
+   "medianRs": 80.59,
+   "passes": true
+  },
+  {
+   "group": "Textiles",
+   "members": 24,
+   "medianRs": 73.49,
+   "passes": true
+  },
+  {
+   "group": "Healthcare",
+   "members": 84,
+   "medianRs": 69.3,
+   "passes": true
+  },
+  {
+   "group": "Capital Goods",
+   "members": 150,
+   "medianRs": 59.62,
+   "passes": true
+  },
+  {
+   "group": "Automobile and Auto Components",
+   "members": 65,
+   "medianRs": 57.49,
+   "passes": false
+  },
+  {
+   "group": "Services",
+   "members": 24,
+   "medianRs": 55.82,
+   "passes": false
+  },
+  {
+   "group": "Chemicals",
+   "members": 66,
+   "medianRs": 50.95,
+   "passes": false
+  },
+  {
+   "group": "Information Technology",
+   "members": 50,
+   "medianRs": 49.55,
+   "passes": false
+  },
+  {
+   "group": "Metals & Mining",
+   "members": 26,
+   "medianRs": 48.66,
+   "passes": false
+  },
+  {
+   "group": "Oil Gas & Consumable Fuels",
+   "members": 21,
+   "medianRs": 44.3,
+   "passes": false
+  },
+  {
+   "group": "Financial Services",
+   "members": 126,
+   "medianRs": 42.23,
+   "passes": false
+  },
+  {
+   "group": "Realty",
+   "members": 23,
+   "medianRs": 42.06,
+   "passes": false
+  },
+  {
+   "group": "Consumer Services",
+   "members": 45,
+   "medianRs": 41.05,
+   "passes": false
+  },
+  {
+   "group": "Fast Moving Consumer Goods",
+   "members": 50,
+   "medianRs": 40.66,
+   "passes": false
+  },
+  {
+   "group": "Telecommunication",
+   "members": 18,
+   "medianRs": 36.91,
+   "passes": false
+  },
+  {
+   "group": "Construction Materials",
+   "members": 13,
+   "medianRs": 36.35,
+   "passes": false
+  },
+  {
+   "group": "Consumer Durables",
+   "members": 44,
+   "medianRs": 33.95,
+   "passes": false
+  },
+  {
+   "group": "Power",
+   "members": 19,
+   "medianRs": 32.77,
+   "passes": false
+  },
+  {
+   "group": "Construction",
+   "members": 33,
+   "medianRs": 17.56,
+   "passes": false
+  }
+ ],
+ "ready": [
+  {
+   "sym": "FREDUN",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "ipo",
+   "rsPct": 91.26,
+   "close": 1740.8,
+   "tags": [
+    "results date not checked",
+    "below $50M a day",
+    "IPO path: 3-month return rank, shorter template"
+   ],
+   "clears50M": false,
+   "composite": 60.86,
+   "tightness": 0.71,
+   "distPivot": 2.97,
+   "setup": {
+    "id": "1ipo",
+    "short": "IPO base",
+    "basis": 1794,
+    "trigger": 1802.97,
+    "limit": 1821,
+    "stop": 1670,
+    "stopWidthPct": 7.38,
+    "roomR": null
+   },
+   "gb": {
+    "pct": 74,
+    "n": 96
+   },
+   "diag": {
+    "rs121": null,
+    "rs6m2w": null,
+    "atr14": 66.41,
+    "sma50": 1536.18,
+    "sma200": null,
+    "high52": 1794,
+    "low52": 1195.2,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 91.3th percentile on the weighted four-quarter return (needs 80 or more).",
+    "IPO path: no full year of history, so ranked on the 3-month return; close above the 50-day with a formed base.",
+    "Group: Healthcare ranks 3 of 19 (median strength 69.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 74% of the 96 stocks in Healthcare are above their 50-day.",
+    "Ready: IPO base. Buy above 1802.97 (limit 1821), stop 1670, 7.4% wide (cap 10%)."
+   ]
+  },
+  {
+   "sym": "KPL",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "ipo",
+   "rsPct": 92.08,
+   "close": 4254.6,
+   "tags": [
+    "results date not checked",
+    "below $50M a day",
+    "IPO path: 3-month return rank, shorter template"
+   ],
+   "clears50M": false,
+   "composite": 60.82,
+   "tightness": 0.78,
+   "distPivot": 3.14,
+   "setup": {
+    "id": "1ipo",
+    "short": "IPO base",
+    "basis": 4392.7,
+    "trigger": 4414.66,
+    "limit": 4458.81,
+    "stop": 4047.1,
+    "stopWidthPct": 8.33,
+    "roomR": null
+   },
+   "gb": {
+    "pct": 74,
+    "n": 96
+   },
+   "diag": {
+    "rs121": null,
+    "rs6m2w": 83.16,
+    "atr14": 145.16,
+    "sma50": 3810.09,
+    "sma200": null,
+    "high52": 4392.7,
+    "low52": 1561,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 92.1th percentile on the weighted four-quarter return (needs 80 or more).",
+    "IPO path: no full year of history, so ranked on the 3-month return; close above the 50-day with a formed base.",
+    "Group: Healthcare ranks 3 of 19 (median strength 69.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 74% of the 96 stocks in Healthcare are above their 50-day.",
+    "Ready: IPO base. Buy above 4414.66 (limit 4458.81), stop 4047.1, 8.3% wide (cap 10%)."
+   ]
+  },
+  {
+   "sym": "SAREGAMA",
+   "type": "CS",
+   "group": "Media Entertainment & Publication",
+   "path": "main",
+   "rsPct": 85.23,
+   "close": 568.95,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 51.14,
+   "tightness": 0.89,
+   "distPivot": 17.95,
+   "setup": {
+    "id": "4",
+    "short": "50 SMA pullback",
+    "basis": 586.8,
+    "trigger": 587.97,
+    "limit": 593.85,
+    "stop": 554.73,
+    "stopWidthPct": 5.65,
+    "roomR": 3.17
+   },
+   "gb": {
+    "pct": 44.4,
+    "n": 9
+   },
+   "diag": {
+    "rs121": 69.25,
+    "rs6m2w": 56.17,
+    "atr14": 22.16,
+    "sma50": 568.47,
+    "sma200": 463.4,
+    "high52": 693.4,
+    "low52": 307.05,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 85.2th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 17.9% below its 52-week high (limit 25%) and 85.3% above its 52-week low (needs 30%).",
+    "Group: Media Entertainment & Publication ranks 1 of 19 (median strength 80.6); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 44.4% of the 9 stocks in Media Entertainment & Publication are above their 50-day.",
+    "Ready: 50 SMA pullback. Buy above 587.97 (limit 593.85), stop 554.73, 5.7% wide (cap 6%), 3.2R of room to the next high."
+   ]
+  },
+  {
+   "sym": "HAPPYFORGE",
+   "type": "CS",
+   "group": "Capital Goods",
+   "path": "main",
+   "rsPct": 82.77,
+   "close": 1875.3,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 49.66,
+   "tightness": 0.88,
+   "distPivot": 11,
+   "setup": {
+    "id": "2",
+    "short": "20 EMA pullback",
+    "basis": 1941,
+    "trigger": 1944.88,
+    "limit": 1964.33,
+    "stop": 1846.3,
+    "stopWidthPct": 5.07,
+    "roomR": 5.33
+   },
+   "gb": {
+    "pct": 48.2,
+    "n": 170
+   },
+   "diag": {
+    "rs121": 69.39,
+    "rs6m2w": 30.07,
+    "atr14": 65.72,
+    "sma50": 1869.95,
+    "sma200": 1655.07,
+    "high52": 2470,
+    "low52": 1000.1,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 82.8th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 24.1% below its 52-week high (limit 25%) and 87.5% above its 52-week low (needs 30%).",
+    "Group: Capital Goods ranks 4 of 19 (median strength 59.6); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 48.2% of the 170 stocks in Capital Goods are above their 50-day.",
+    "Ready: 20 EMA pullback. Buy above 1944.88 (limit 1964.33), stop 1846.3, 5.1% wide (cap 7%), 5.3R of room to the next high."
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "sym": "INDOMIM",
+   "type": "CS",
+   "group": "Capital Goods",
+   "path": "ipo",
+   "rsPct": 98.87,
+   "close": 1452.1,
+   "tags": [
+    "results date not checked",
+    "IPO path: 3-month return rank, shorter template"
+   ],
+   "clears50M": true,
+   "composite": 72.29,
+   "tightness": 0.99,
+   "distPivot": 0.68,
+   "setup": null,
+   "gb": {
+    "pct": 48.2,
+    "n": 170
+   },
+   "diag": {
+    "rs121": null,
+    "rs6m2w": null,
+    "atr14": 56.98,
+    "sma50": 1260.28,
+    "sma200": null,
+    "high52": 1462,
+    "low52": 700,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 98.9th percentile on the weighted four-quarter return (needs 80 or more).",
+    "IPO path: no full year of history, so ranked on the 3-month return; close above the 50-day with a formed base.",
+    "Group: Capital Goods ranks 4 of 19 (median strength 59.6); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 48.2% of the 170 stocks in Capital Goods are above their 50-day.",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "LAURUSLABS",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "main",
+   "rsPct": 99.22,
+   "close": 2740,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 70.58,
+   "tightness": 1.11,
+   "distPivot": 1.32,
+   "setup": null,
+   "gb": {
+    "pct": 74,
+    "n": 96
+   },
+   "diag": {
+    "rs121": 140.54,
+    "rs6m2w": 84.69,
+    "atr14": 80.52,
+    "sma50": 2277.37,
+    "sma200": 1645.06,
+    "high52": 2776.6,
+    "low52": 917.95,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 99.2th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.3% below its 52-week high (limit 25%) and 198.5% above its 52-week low (needs 30%).",
+    "Group: Healthcare ranks 3 of 19 (median strength 69.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 74% of the 96 stocks in Healthcare are above their 50-day.",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "SBC",
+   "type": "CS",
+   "group": "Textiles",
+   "path": "main",
+   "rsPct": 99.66,
+   "close": 74.56,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 70.12,
+   "tightness": 0.91,
+   "distPivot": 1.56,
+   "setup": null,
+   "gb": {
+    "pct": 76,
+    "n": 25
+   },
+   "diag": {
+    "rs121": 156.84,
+    "rs6m2w": 76.02,
+    "atr14": 1.73,
+    "sma50": 66.33,
+    "sma200": 45.11,
+    "high52": 75.74,
+    "low52": 24.27,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 99.7th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.6% below its 52-week high (limit 25%) and 207.2% above its 52-week low (needs 30%).",
+    "Group: Textiles ranks 2 of 19 (median strength 73.5); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 76% of the 25 stocks in Textiles are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.9, needs under 0.7); price is 1.6% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "SAILIFE",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "main",
+   "rsPct": 95.41,
+   "close": 2031.9,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 69.6,
+   "tightness": 0.93,
+   "distPivot": 0.88,
+   "setup": null,
+   "gb": {
+    "pct": 74,
+    "n": 96
+   },
+   "diag": {
+    "rs121": 109.33,
+    "rs6m2w": 54.15,
+    "atr14": 56.66,
+    "sma50": 1662.2,
+    "sma200": 1323.73,
+    "high52": 2050,
+    "low52": 783.85,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 95.4th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.9% below its 52-week high (limit 25%) and 159.2% above its 52-week low (needs 30%).",
+    "Group: Healthcare ranks 3 of 19 (median strength 69.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 74% of the 96 stocks in Healthcare are above their 50-day.",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "DIACABS",
+   "type": "CS",
+   "group": "Capital Goods",
+   "path": "main",
+   "rsPct": 97.87,
+   "close": 404.8,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 69.56,
+   "tightness": 1.02,
+   "distPivot": 1.39,
+   "setup": null,
+   "gb": {
+    "pct": 48.2,
+    "n": 170
+   },
+   "diag": {
+    "rs121": 153.43,
+    "rs6m2w": 78.85,
+    "atr14": 18.21,
+    "sma50": 361.41,
+    "sma200": 260.5,
+    "high52": 410.5,
+    "low52": 115.57,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 97.9th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.4% below its 52-week high (limit 25%) and 250.3% above its 52-week low (needs 30%).",
+    "Group: Capital Goods ranks 4 of 19 (median strength 59.6); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 48.2% of the 170 stocks in Capital Goods are above their 50-day.",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "AKUMS",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "main",
+   "rsPct": 93.51,
+   "close": 909.95,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 68.48,
+   "tightness": 1.14,
+   "distPivot": 0.88,
+   "setup": null,
+   "gb": {
+    "pct": 74,
+    "n": 96
+   },
+   "diag": {
+    "rs121": 80.07,
+    "rs6m2w": 39.87,
+    "atr14": 32.95,
+    "sma50": 763.87,
+    "sma200": 647,
+    "high52": 918,
+    "low52": 409.3,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 93.5th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.9% below its 52-week high (limit 25%) and 122.3% above its 52-week low (needs 30%).",
+    "Group: Healthcare ranks 3 of 19 (median strength 69.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 74% of the 96 stocks in Healthcare are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.1, needs under 0.7); price is 0.9% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "SBCL",
+   "type": "CS",
+   "group": "Capital Goods",
+   "path": "main",
+   "rsPct": 97.76,
+   "close": 1258.9,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 67.7,
+   "tightness": 0.97,
+   "distPivot": 1.99,
+   "setup": null,
+   "gb": {
+    "pct": 48.2,
+    "n": 170
+   },
+   "diag": {
+    "rs121": 129.12,
+    "rs6m2w": 43.68,
+    "atr14": 59.09,
+    "sma50": 1049.45,
+    "sma200": 800.06,
+    "high52": 1284.4,
+    "low52": 368.6,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 97.8th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 2% below its 52-week high (limit 25%) and 241.5% above its 52-week low (needs 30%).",
+    "Group: Capital Goods ranks 4 of 19 (median strength 59.6); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 48.2% of the 170 stocks in Capital Goods are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1, needs under 0.7); price is 2% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "PGIL",
+   "type": "CS",
+   "group": "Textiles",
+   "path": "main",
+   "rsPct": 94.3,
+   "close": 1550.7,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 67.7,
+   "tightness": 0.83,
+   "distPivot": 1.29,
+   "setup": null,
+   "gb": {
+    "pct": 76,
+    "n": 25
+   },
+   "diag": {
+    "rs121": 61.65,
+    "rs6m2w": 75.05,
+    "atr14": 59.84,
+    "sma50": 1347.6,
+    "sma200": 1033.56,
+    "high52": 1571,
+    "low52": 675,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 94.3th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.3% below its 52-week high (limit 25%) and 129.7% above its 52-week low (needs 30%).",
+    "Group: Textiles ranks 2 of 19 (median strength 73.5); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 76% of the 25 stocks in Textiles are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.8, needs under 0.7); price is 1.3% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "type": "CS",
+   "group": "Textiles",
+   "path": "main",
+   "rsPct": 95.86,
+   "close": 290.95,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 67.45,
+   "tightness": 0.74,
+   "distPivot": 1.69,
+   "setup": null,
+   "gb": {
+    "pct": 76,
+    "n": 25
+   },
+   "diag": {
+    "rs121": 84.93,
+    "rs6m2w": 102.24,
+    "atr14": 11.26,
+    "sma50": 247.34,
+    "sma200": 176.47,
+    "high52": 295.95,
+    "low52": 107.1,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 95.9th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.7% below its 52-week high (limit 25%) and 171.7% above its 52-week low (needs 30%).",
+    "Group: Textiles ranks 2 of 19 (median strength 73.5); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 76% of the 25 stocks in Textiles are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.7, needs under 0.7); price is 1.7% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "PVRINOX",
+   "type": "CS",
+   "group": "Media Entertainment & Publication",
+   "path": "main",
+   "rsPct": 92.06,
+   "close": 1677,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 58.21,
+   "tightness": 0.87,
+   "distPivot": 4.01,
+   "setup": null,
+   "gb": {
+    "pct": 44.4,
+    "n": 9
+   },
+   "diag": {
+    "rs121": 43.85,
+    "rs6m2w": 66.92,
+    "atr14": 56.97,
+    "sma50": 1512.59,
+    "sma200": 1170.71,
+    "high52": 1747,
+    "low52": 907.4,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 92.1th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 4% below its 52-week high (limit 25%) and 84.8% above its 52-week low (needs 30%).",
+    "Group: Media Entertainment & Publication ranks 1 of 19 (median strength 80.6); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 44.4% of the 9 stocks in Media Entertainment & Publication are above their 50-day.",
+    "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
+   ]
+  }
+ ],
+ "noGroup": {
+  "qualified": 0
+ },
+ "thinGroup": {
+  "qualified": 0
+ },
+ "qualifiedTotal": 82,
+ "notes": [
+  "Setup detection definitions are provisional (see us-scan-settings.ts).",
+  "IND-SCAN-1: the US scan method with India settings (src/ingest/india-scan-settings.ts). The universe is the NSE index lists (Nifty 500 and the segment lists in segments.json) because only they carry an industry; groups are NSE's broad industries. Results dates are not checked."
+ ],
+ "regimeDate": "2026-12-10",
+ "industryCovered": 1115,
+ "coreCovered": 500
+}

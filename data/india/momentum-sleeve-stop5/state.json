@@ -593,14 +593,14 @@
    "AEGISLOG": 1280.7
   },
   "high": {
-   "CUPID": 469.5,
+   "CUPID": 470.1,
    "TFCILTD": 176.67,
    "LAURUSLABS": 2752,
    "DIVISLAB": 12875,
-   "ATHERENERG": 2032.9,
+   "ATHERENERG": 2035,
    "WELSPUNLIV": 291.9,
    "WELCORP": 2391.4,
-   "SAILIFE": 2007.7,
+   "SAILIFE": 2031.9,
    "SONACOMS": 983.8,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
@@ -617,7 +617,7 @@
    "PNB": 153.52,
    "PAYTM": 1784,
    "NYKAA": 381.4,
-   "ETERNAL": 402.35,
+   "ETERNAL": 406.65,
    "STYLEBAAZA": 595.9,
    "AEGISLOG": 1408.6
   },
@@ -818,6 +818,10 @@
   {
    "d": "2026-12-09",
    "v": 103.2968
+  },
+  {
+   "d": "2026-12-10",
+   "v": 102.6838
   }
  ],
  "monthly": {
@@ -826,8 +830,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-09",
-   "v": 103.2968
+   "d": "2026-12-10",
+   "v": 102.6838
   }
  },
  "stops": [
@@ -1033,6 +1037,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-09",
+ "stopChecked": "2026-12-10",
  "gone": []
 }
