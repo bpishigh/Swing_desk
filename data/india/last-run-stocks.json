@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-10T14:07:57.804Z",
- "date": "2026-12-10",
+ "ts": "2026-12-11T14:08:00.517Z",
+ "date": "2026-12-11",
  "status": "written",
  "fetched": [
-  "2026-12-10"
+  "2026-12-11"
  ],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 283,
- "stocks": 2968,
+ "sessionsStored": 284,
+ "stocks": 2972,
  "flags": [
   "circular list not refreshed: fetch failed (using the stored circulars)",
-  "2452 of 2968 stocks have a 200 SMA; 2680 have a warm EMA",
-  "corporate actions: 104 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 2 unresolved (averages omitted), 1 older than the averages now reach",
+  "2453 of 2972 stocks have a 200 SMA; 2780 have a warm EMA",
+  "corporate actions: 104 breaks adjusted (5 approximate, 6 derived from a published average), 2 accepted as real moves, 1 unresolved (averages omitted), 1 older than the averages now reach",
   "NSE circulars: 50 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
  ],
  "circulars": {
@@ -23,16 +23,13 @@
   "problem": "circular list not refreshed: fetch failed (using the stored circulars)"
  },
  "derivation": {
-  "tried": 3,
+  "tried": 2,
   "derived": [],
   "failed": [
    "DCMSRIND 2025-12-26: Dhan page not found",
-   "BONLON-RE 2026-12-03: Dhan page not found",
-   "KAPSTON 2026-12-10: Dhan page not found"
+   "KAPSTON 2026-12-10: EMA cross-check failed (worst 2.47%)"
   ]
  },
  "circularProblems": [],
- "newUnresolved": [
-  "KAPSTON|2026-12-10"
- ]
+ "newUnresolved": []
 }
