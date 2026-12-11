@@ -1,0 +1,18 @@
+{
+ "close": 703.5,
+ "high": 725.58,
+ "low": 702.75,
+ "volume": 65.99,
+ "b": {
+  "close": 632.6,
+  "sma50": 690.73,
+  "sma200": 685.95
+ },
+ "sma50": 750.09,
+ "sma200": 735.26,
+ "src": "Tiingo EOD (SPY, QQQ), split-adjusted; Cboe (VIX)",
+ "fetchedAt": "2026-12-11T00:08:23.779Z",
+ "flags": [
+  "VIX: Cboe has no row for 2026-12-10 yet"
+ ]
+}
