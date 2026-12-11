@@ -1,7 +1,7 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 90.15297723865349,
+ "cash": 90.16678046568948,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
@@ -21,7 +21,7 @@
    "sh": 0.002466007416563659,
    "entry": 809,
    "entryDate": "2026-12-03",
-   "high": 825.4,
+   "high": 839.35,
    "stop": 0.35
   },
   "SANGAMIND": {
@@ -85,19 +85,25 @@
    "v": 100.0653,
    "vs": 100.0553,
    "x": 0.0991
+  },
+  {
+   "d": "2026-12-11",
+   "v": 100.087,
+   "vs": 100.077,
+   "x": 0.0991
   }
  ],
  "skipped": [],
  "slipCum": 0.010001357938182949,
  "cashDays": {
-  "credited": 6,
+  "credited": 7,
   "missing": 0
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-07",
- "lastStep": "2026-12-10",
+ "lastStep": "2026-12-11",
  "weight": 0.02,
- "lastNavDate": "2026-12-09",
+ "lastNavDate": "2026-12-10",
  "signalLog": [
   {
    "date": "2026-12-02",
@@ -306,6 +312,41 @@
    "date": "2026-12-10",
    "sym": "UDS",
    "ret126": 0.241,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "ARIS",
+   "ret126": 0.785,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "RKFORGE",
+   "ret126": 0.509,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "DBOL",
+   "ret126": 0.462,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "SANGAMIND",
+   "ret126": 0.385,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "UDS",
+   "ret126": 0.256,
    "taken": false,
    "why": "already held"
   }

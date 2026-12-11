@@ -1,13 +1,13 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "source": "NSE event calendar",
  "dates": {
-  "FREDUN": {
+  "INDOMIM": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "KPL": {
+  "FREDUN": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -17,42 +17,17 @@
    "sessions": null,
    "inWindow": null
   },
-  "HAPPYFORGE": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "INDOMIM": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "LAURUSLABS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "SBC": {
    "date": "2029-05-29",
-   "sessions": 642,
+   "sessions": 641,
    "inWindow": false
-  },
-  "SAILIFE": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
   },
   "DIACABS": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "AKUMS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SBCL": {
+  "SANSERA": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -62,12 +37,32 @@
    "sessions": null,
    "inWindow": null
   },
-  "WELSPUNLIV": {
+  "SBCL": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "PVRINOX": {
+  "LAURUSLABS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ATHERENERG": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "CRAFTSMAN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SAILIFE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "AARTIPHARM": {
    "date": null,
    "sessions": null,
    "inWindow": null

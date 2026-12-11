@@ -624,7 +624,11 @@
    "limit": 2095.39,
    "basis": 2074.64,
    "width": 10.43,
-   "room": 1.61
+   "room": 1.61,
+   "exit": "2026-12-11",
+   "net": 0.1328,
+   "mkt": -0.0033,
+   "done": true
   },
   "GRANULES|2|2026-11-12": {
    "sym": "GRANULES",
@@ -1964,6 +1968,97 @@
    "basis": 14310.56,
    "width": 5.09,
    "room": 0.86
+  },
+  "ATHERENERG|2|2026-12-11": {
+   "sym": "ATHERENERG",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": true,
+   "date": "2026-12-11",
+   "trigger": 2046.28,
+   "stop": 1916.5,
+   "limit": 2066.74,
+   "basis": 2046.28,
+   "width": 6.34,
+   "room": 0.13
+  },
+  "RKFORGE|2|2026-12-11": {
+   "sym": "RKFORGE",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-11",
+   "trigger": 847.29,
+   "stop": 782,
+   "limit": 855.76,
+   "basis": 847.29,
+   "width": 7.71,
+   "room": null
+  },
+  "LUMAXTECH|2|2026-12-11": {
+   "sym": "LUMAXTECH",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-11",
+   "trigger": 2430.65,
+   "stop": 2251,
+   "limit": 2454.96,
+   "basis": 2430.65,
+   "width": 7.39,
+   "room": 0.6
+  },
+  "SHRIPISTON|2|2026-12-11": {
+   "sym": "SHRIPISTON",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": true,
+   "date": "2026-12-11",
+   "trigger": 4388.76,
+   "stop": 4104,
+   "limit": 4432.65,
+   "basis": 4388.76,
+   "width": 6.49,
+   "room": 1.6
+  },
+  "SHRIPISTON|4|2026-12-11": {
+   "sym": "SHRIPISTON",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-11",
+   "trigger": 4388.76,
+   "stop": 4104,
+   "limit": 4432.65,
+   "basis": 4388.76,
+   "width": 6.49,
+   "room": 1.6
+  },
+  "SPORTKING|2|2026-12-11": {
+   "sym": "SPORTKING",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-11",
+   "trigger": 247.74,
+   "stop": 225.65,
+   "limit": 250.22,
+   "basis": 247.74,
+   "width": 8.92,
+   "room": 1.12
+  },
+  "MENONBE|2|2026-12-11": {
+   "sym": "MENONBE",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-11",
+   "trigger": 348.7,
+   "stop": 314.12,
+   "limit": 352.19,
+   "basis": 348.7,
+   "width": 9.92,
+   "room": 1.19
   }
  },
  "lastLogged": {
@@ -2096,16 +2191,23 @@
   "ALICON|2": "2026-12-09",
   "SAREGAMA|4": "2026-12-10",
   "GRWRHITECH|4": "2026-12-10",
-  "DYNAMATECH|2": "2026-12-10"
+  "DYNAMATECH|2": "2026-12-10",
+  "ATHERENERG|2": "2026-12-11",
+  "RKFORGE|2": "2026-12-11",
+  "LUMAXTECH|2": "2026-12-11",
+  "SHRIPISTON|2": "2026-12-11",
+  "SHRIPISTON|4": "2026-12-11",
+  "SPORTKING|2": "2026-12-11",
+  "MENONBE|2": "2026-12-11"
  },
  "summary": {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
     "momentum": {
      "matured": 4,
-     "open": 4,
+     "open": 6,
      "meanNet": 0.0856,
      "win": 0.75,
      "excess": 0.0366
@@ -2145,7 +2247,7 @@
     "group": "room under 3R",
     "momentum": {
      "matured": 4,
-     "open": 4,
+     "open": 6,
      "meanNet": 0.0856,
      "win": 0.75,
      "excess": 0.0366
@@ -2164,21 +2266,21 @@
    {
     "group": "stop too wide",
     "momentum": {
-     "matured": 10,
+     "matured": 11,
      "open": 17,
-     "meanNet": 0.0944,
-     "win": 0.9,
-     "excess": 0.0398
+     "meanNet": 0.0979,
+     "win": 0.909,
+     "excess": 0.0485
     },
     "others": {
      "matured": 15,
-     "open": 60,
+     "open": 64,
      "meanNet": 0.0368,
      "win": 0.667,
      "excess": -0.0246
     },
-    "diffNet": 0.0576,
-    "diffWin": 0.233,
+    "diffNet": 0.0611,
+    "diffWin": 0.242,
     "t": null
    }
   ]

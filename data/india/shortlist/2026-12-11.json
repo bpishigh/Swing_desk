@@ -1,0 +1,45 @@
+{
+ "signalDate": "2026-12-11",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "ATHERENERG",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 2046.28,
+   "limit": 2066.75,
+   "stop": 1916.5,
+   "atrPct": 3.17,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1802.97,
+   "limit": 1821,
+   "stop": 1670,
+   "atrPct": 3.66
+  },
+  {
+   "sym": "INDOMIM",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1469.31,
+   "limit": 1484,
+   "stop": 1328.1,
+   "atrPct": 3.87
+  },
+  {
+   "sym": "SAREGAMA",
+   "setup": "4",
+   "stream": "ready",
+   "trigger": 583.46,
+   "limit": 589.3,
+   "stop": 549.72,
+   "atrPct": 3.9
+  }
+ ]
+}

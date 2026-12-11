@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 90.30513441316386,
+ "cash": 90.31896093682398,
  "pos": {
   "GCSL": {
    "sh": 0.002334152334152334,
@@ -46,7 +46,22 @@
   "SHREEJISPG": 635583303.8425,
   "ANANDRATHI": 526073405.41
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-11",
+  "buys": [
+   {
+    "sym": "RPEL",
+    "value": 224877379,
+    "stop": 0.35
+   },
+   {
+    "sym": "MOTILALOFS",
+    "value": 1736614713.8674998,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -127,19 +142,25 @@
    "v": 100.2481,
    "vs": 100.2381,
    "x": 0.0992
+  },
+  {
+   "d": "2026-12-11",
+   "v": 100.1835,
+   "vs": 100.1734,
+   "x": 0.0985
   }
  ],
  "skipped": [],
  "slipCum": 0.010011543507493816,
  "cashDays": {
-  "credited": 12,
+  "credited": 13,
   "missing": 1
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-08",
- "lastStep": "2026-12-10",
+ "lastSignal": "2026-12-11",
+ "lastStep": "2026-12-11",
  "weight": 0.02,
- "lastNavDate": "2026-12-09",
+ "lastNavDate": "2026-12-10",
  "signalLog": [
   {
    "date": "2026-11-20",
@@ -280,6 +301,20 @@
    "ret126": 0.397,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "RPEL",
+   "ret126": 0.858,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "MOTILALOFS",
+   "ret126": 0.54,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

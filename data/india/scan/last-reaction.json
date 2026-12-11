@@ -1,25 +1,30 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "rows": {
+  "SANSERA": {
+   "date": "2026-11-05",
+   "move": -0.0244,
+   "excess": -0.0342
+  },
   "LAURUSLABS": {
    "date": "2026-10-29",
    "move": 0.1025,
    "excess": 0.1101
   },
+  "ATHERENERG": {
+   "date": "2026-10-26",
+   "move": 0.213,
+   "excess": 0.1901
+  },
+  "CRAFTSMAN": {
+   "date": "2026-10-28",
+   "move": -0.0162,
+   "excess": -0.0254
+  },
   "SAILIFE": {
    "date": "2026-11-05",
    "move": 0.1546,
    "excess": 0.1448
-  },
-  "WELSPUNLIV": {
-   "date": "2026-10-30",
-   "move": 0.1422,
-   "excess": 0.14
-  },
-  "PVRINOX": {
-   "date": "2026-10-28",
-   "move": 0.018,
-   "excess": 0.0087
   }
  }
 }

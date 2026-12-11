@@ -1,7 +1,7 @@
 {
  "id": "fw-c172-pullback",
  "startAfter": "2026-11-12",
- "cash": 64.80503963391597,
+ "cash": 64.81496186502294,
  "pos": {
   "TVSMOTOR": {
    "sh": 0.00111754836048851,
@@ -49,7 +49,7 @@
    "sh": 0.013305077528930053,
    "entry": 378,
    "entryDate": "2026-12-08",
-   "high": 406.65,
+   "high": 408,
    "stop": 0.07689973614775725
   }
  },
@@ -64,7 +64,17 @@
   "RADICO": 1684245867.75,
   "ETERNAL": 6723213547.6
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-11",
+  "buys": [
+   {
+    "sym": "KOTAKBANK",
+    "value": 7645956348.225,
+    "stop": 0.06832853025936601
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -188,6 +198,12 @@
    "v": 101.1832,
    "vs": 101.1284,
    "x": 0.3595
+  },
+  {
+   "d": "2026-12-11",
+   "v": 101.6442,
+   "vs": 101.5895,
+   "x": 0.3623
   }
  ],
  "skipped": [
@@ -405,17 +421,22 @@
    "date": "2026-12-10",
    "sym": "PHOENIXLTD",
    "width": 0.1152
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "LENSKART",
+   "width": 0.0826
   }
  ],
  "slipCum": 0.05473113479559466,
  "cashDays": {
-  "credited": 16,
+  "credited": 17,
   "missing": 1
  },
  "started": "2026-11-17",
- "lastSignal": "2026-12-07",
- "lastStep": "2026-12-10",
- "lastNavDate": "2026-12-09",
+ "lastSignal": "2026-12-11",
+ "lastStep": "2026-12-11",
+ "lastNavDate": "2026-12-10",
  "signalLog": [
   {
    "date": "2026-11-16",
@@ -780,6 +801,20 @@
    "dip": "average",
    "volRatio": 0.6491,
    "tight": 0.0582
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "LENSKART",
+   "dip": "average",
+   "volRatio": 0.3972,
+   "tight": 0.0304
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "KOTAKBANK",
+   "dip": "run",
+   "volRatio": 0.7973,
+   "tight": 0.0383
   }
  ],
  "costs": {

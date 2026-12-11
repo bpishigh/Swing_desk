@@ -58,6 +58,16 @@
    "date": "2026-12-09",
    "sym": "MANIPALHOS",
    "width": 0.0915
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "ZETWERK",
+   "width": 0.1558
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "CORONA",
+   "width": 0.1204
   }
  ],
  "slipCum": 0,
@@ -67,8 +77,8 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-10",
- "lastNavDate": "2026-12-09",
+ "lastStep": "2026-12-11",
+ "lastNavDate": "2026-12-10",
  "signalLog": [
   {
    "date": "2026-11-30",
@@ -147,6 +157,22 @@
    "sym": "MANIPALHOS",
    "sessions": 85,
    "volRatio": 2.56,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "ZETWERK",
+   "sessions": 33,
+   "volRatio": 3.59,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "CORONA",
+   "sessions": 244,
+   "volRatio": 2.31,
    "taken": false,
    "why": "stop too wide"
   }

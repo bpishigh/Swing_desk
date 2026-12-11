@@ -5316,7 +5316,11 @@
    "run": 0.0087,
    "rea": 0.0379,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": -0.0576,
+   "m": -0.0022,
+   "done": true
   },
   "AZAD|2026-11-06": {
    "s": "AZAD",
@@ -5388,7 +5392,11 @@
    "run": 0.0663,
    "rea": -0.0908,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": -0.0598,
+   "m": -0.0022,
+   "done": true
   },
   "COHANCE|2026-11-06": {
    "s": "COHANCE",
@@ -5426,7 +5434,11 @@
    "run": 0.0203,
    "rea": 0.1044,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": 0.2089,
+   "m": -0.0022,
+   "done": true
   },
   "DATAPATTNS|2026-11-06": {
    "s": "DATAPATTNS",
@@ -5502,7 +5514,11 @@
    "run": 0.1046,
    "rea": -0.0118,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": 0.0052,
+   "m": -0.0022,
+   "done": true
   },
   "GLAND|2026-11-06": {
    "s": "GLAND",
@@ -5568,7 +5584,11 @@
    "run": -0.0163,
    "rea": 0.0196,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": -0.1089,
+   "m": -0.0022,
+   "done": true
   },
   "HAL|2026-11-12": {
    "s": "HAL",
@@ -5646,7 +5666,11 @@
    "run": 0.139,
    "rea": 0.1456,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-11",
+   "r": -0.0302,
+   "m": -0.0022,
+   "done": true
   },
   "MMTC|2026-11-10": {
    "s": "MMTC",
@@ -5656,7 +5680,11 @@
    "run": -0.0056,
    "rea": -0.0244,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": -0.03,
+   "m": -0.0022,
+   "done": true
   },
   "MRF|2026-11-10": {
    "s": "MRF",
@@ -5666,7 +5694,11 @@
    "run": -0.0056,
    "rea": 0.01,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": 0.0073,
+   "m": -0.0022,
+   "done": true
   },
   "MANAPPURAM|2026-11-12": {
    "s": "MANAPPURAM",
@@ -5832,7 +5864,11 @@
    "run": -0.0079,
    "rea": -0.0263,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": -0.0804,
+   "m": -0.0022,
+   "done": true
   },
   "TATASTEEL|2026-11-07": {
    "s": "TATASTEEL",
@@ -5866,7 +5902,11 @@
    "run": 0.0101,
    "rea": 0.0231,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": -0.0108,
+   "m": -0.0022,
+   "done": true
   },
   "TRITURBINE|2026-11-11": {
    "s": "TRITURBINE",
@@ -5876,7 +5916,11 @@
    "run": 0.0549,
    "rea": -0.0094,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-11",
+   "r": -0.0931,
+   "m": -0.0022,
+   "done": true
   },
   "VTL|2026-11-06": {
    "s": "VTL",
@@ -6212,32 +6256,32 @@
   }
  },
  "summary": {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 54,
-    "open": 4,
-    "meanNet": 0.0463,
-    "win": 0.722,
-    "market": 0.054
+    "matured": 55,
+    "open": 3,
+    "meanNet": 0.0449,
+    "win": 0.709,
+    "market": 0.0529
    },
    {
     "group": "ran up, any reaction",
-    "matured": 151,
-    "open": 24,
-    "meanNet": 0.0501,
-    "win": 0.722,
-    "market": 0.0496
+    "matured": 155,
+    "open": 20,
+    "meanNet": 0.0476,
+    "win": 0.71,
+    "market": 0.0482
    },
    {
     "group": "all results stocks",
-    "matured": 400,
-    "open": 61,
-    "meanNet": 0.0485,
-    "win": 0.685,
-    "market": 0.0507
+    "matured": 411,
+    "open": 50,
+    "meanNet": 0.0465,
+    "win": 0.674,
+    "market": 0.0493
    }
   ]
  }
