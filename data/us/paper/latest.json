@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "startDate": "2026-10-15",
  "version": "PAPER-1",
  "official": {
@@ -12,10 +12,10 @@
   "winRate": 1
  },
  "capwaived": {
-  "orders": 33,
+  "orders": 35,
   "open": 3,
-  "pending": 1,
-  "notFilled": 15,
+  "pending": 2,
+  "notFilled": 16,
   "closed": 14,
   "meanR": -0.4802265025383159,
   "winRate": 0.35714285714285715
@@ -33,12 +33,21 @@
  "newOrdersTonight": [
   {
    "stream": "capwaived",
+   "sym": "LIND",
+   "setup": "1",
+   "trigger": 40.95,
+   "stop": 37.69,
+   "tags": [
+    "inside base"
+   ]
+  },
+  {
+   "stream": "capwaived",
    "sym": "RXO",
    "setup": "1",
    "trigger": 29.99,
-   "stop": 28.77,
+   "stop": 28.82,
    "tags": [
-    "inside base",
     "room fail"
    ]
   }

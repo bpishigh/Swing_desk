@@ -47,7 +47,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-09",
+ "lastStep": "2026-12-10",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -421,6 +421,30 @@
    "reaction": 0.0236,
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "AVGO",
+   "runUp": -0.0135,
+   "reaction": 0.0492,
+   "taken": false,
+   "why": "run-up below the cut"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "ADBE",
+   "runUp": -0.0873,
+   "reaction": 0.0097,
+   "taken": false,
+   "why": "run-up below the cut"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "CIEN",
+   "runUp": 0.0047,
+   "reaction": -0.0868,
+   "taken": false,
+   "why": "run-up below the cut"
   }
  ]
 }
