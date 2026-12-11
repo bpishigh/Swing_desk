@@ -10,8 +10,8 @@
   "withRs": 1469,
   "rsGate": 300,
   "template": 157,
-  "qualified": 39,
-  "baseQuality": 2,
+  "qualified": 36,
+  "baseQuality": 0,
   "withSetup": 0
  },
  "groups": [
@@ -373,45 +373,6 @@
  "ready": [],
  "watch": [
   {
-   "sym": "LIND",
-   "type": "CS",
-   "group": "Logistics services",
-   "path": "main",
-   "rsPct": 98.91,
-   "close": 40.38,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 73.66,
-   "tightness": 0.64,
-   "distPivot": 0.91,
-   "setup": null,
-   "gb": {
-    "pct": 77.8,
-    "n": 9
-   },
-   "diag": {
-    "rs121": 182.73,
-    "rs6m2w": 38.21,
-    "atr14": 1.3,
-    "sma50": 35.56,
-    "sma200": 26.84,
-    "high52": 40.75,
-    "low52": 12.33,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 98.9th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.9% below its 52-week high (limit 25%) and 227.5% above its 52-week low (needs 30%).",
-    "Group: Logistics services ranks 6 of 59 (median strength 69.9); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 77.8% of the 9 stocks in Logistics services are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: a pattern is forming but the stop would be wider than the setup allows."
-   ]
-  },
-  {
    "sym": "OGN",
    "type": "CS",
    "group": "Pharma and biotech",
@@ -447,45 +408,6 @@
     "Group: Pharma and biotech ranks 3 of 59 (median strength 81.5); the 4 strongest groups are traded in the red light.",
     "Sector breadth: 69.8% of the 106 stocks in Pharma and biotech are above their 50-day.",
     "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.9, needs under 0.7); price is 0.2% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
-   ]
-  },
-  {
-   "sym": "RXO",
-   "type": "CS",
-   "group": "Logistics services",
-   "path": "main",
-   "rsPct": 98.77,
-   "close": 28.99,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 66.84,
-   "tightness": 0.67,
-   "distPivot": 2.86,
-   "setup": null,
-   "gb": {
-    "pct": 77.8,
-    "n": 9
-   },
-   "diag": {
-    "rs121": 92.49,
-    "rs6m2w": 13.13,
-    "atr14": 0.51,
-    "sma50": 28.4,
-    "sma200": 22.92,
-    "high52": 29.9,
-    "low52": 11.18,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 98.8th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 3% below its 52-week high (limit 25%) and 159.3% above its 52-week low (needs 30%).",
-    "Group: Logistics services ranks 6 of 59 (median strength 69.9); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 77.8% of the 9 stocks in Logistics services are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
    ]
   },
   {
@@ -720,7 +642,7 @@
  "thinGroup": {
   "qualified": 3
  },
- "qualifiedTotal": 39,
+ "qualifiedTotal": 36,
  "notes": [
   "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
