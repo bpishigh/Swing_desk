@@ -38,6 +38,11 @@
    "date": "2026-12-02",
    "sym": "NLY",
    "width": 0.0843
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "MELI",
+   "width": 0.1073
   }
  ],
  "slipCum": 0,
@@ -47,7 +52,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-10",
+ "lastStep": "2026-12-11",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -134,6 +139,16 @@
    "value": 875000,
    "ceoCfo": false,
    "lagDays": 1,
+   "distinct30": 1,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "MELI",
+   "value": 5027851,
+   "ceoCfo": false,
+   "lagDays": 2,
    "distinct30": 1,
    "taken": false,
    "why": "stop too wide"

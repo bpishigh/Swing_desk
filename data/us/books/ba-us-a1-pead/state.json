@@ -33,6 +33,11 @@
    "date": "2026-12-09",
    "sym": "NVDA",
    "width": 0.2819
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "CIEN",
+   "width": 0.2706
   }
  ],
  "slipCum": 0,
@@ -42,7 +47,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-10",
+ "lastStep": "2026-12-11",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -594,7 +599,8 @@
    "2026-12-07": 99.1137,
    "2026-12-08": 99.4393,
    "2026-12-09": 100.1334,
-   "2026-12-10": 96.8152
+   "2026-12-10": 96.8152,
+   "2026-12-11": 96.7566
   }
  },
  "signalLog": [
@@ -652,6 +658,17 @@
    "taken": false,
    "why": "stop too wide",
    "gapDays": 22
+  },
+  {
+   "date": "2026-12-11",
+   "sym": "CIEN",
+   "sue": 2.05,
+   "epsChange": 1.3399999999999999,
+   "reaction": 0.0404,
+   "volRatio": 3.34,
+   "taken": false,
+   "why": "stop too wide",
+   "gapDays": 1
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "id": "fw-c184-weekly121-us",
  "startAfter": "2026-11-12",
- "cash": -0.00029797450737627067,
+ "cash": -0.00029801067817063827,
  "pos": {
   "MRNA": {
    "sh": 0.023046045953677218,
@@ -169,8 +169,25 @@
   "CRWD": 2541934411.55,
   "PANW": 2312141471.78
  },
- "pending": null,
- "stopQueue": [],
+ "pending": {
+  "signalDate": "2026-12-11",
+  "buys": [
+   {
+    "sym": "HUM",
+    "value": 663292586.8,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "NTRA"
+  ]
+ },
+ "stopQueue": [
+  {
+   "sym": "NBIS",
+   "on": "2026-12-11"
+  }
+ ],
  "closed": [
   {
    "sym": "SNDK",
@@ -311,17 +328,23 @@
    "v": 92.3122,
    "vs": 92.1826,
    "x": 1
+  },
+  {
+   "d": "2026-12-11",
+   "v": 91.7074,
+   "vs": 91.5778,
+   "x": 1
   }
  ],
  "skipped": [],
  "slipCum": 0.12960015661971244,
  "cashDays": {
-  "credited": 17,
+  "credited": 18,
   "missing": 0
  },
  "started": "2026-11-16",
- "lastSignal": "2026-12-04",
- "lastStep": "2026-12-10",
+ "lastSignal": "2026-12-11",
+ "lastStep": "2026-12-11",
  "blocks": {
   "AI": {
    "date": "2026-12-03",

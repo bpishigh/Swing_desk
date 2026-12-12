@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "startDate": "2026-10-15",
  "version": "PAPER-1",
  "official": {
@@ -13,45 +13,24 @@
  },
  "capwaived": {
   "orders": 35,
-  "open": 3,
-  "pending": 2,
-  "notFilled": 16,
-  "closed": 14,
-  "meanR": -0.4802265025383159,
-  "winRate": 0.35714285714285715
+  "open": 2,
+  "pending": 0,
+  "notFilled": 18,
+  "closed": 15,
+  "meanR": -0.5328810255438635,
+  "winRate": 0.3333333333333333
  },
  "comparator": {
   "orders": 24,
-  "open": 3,
+  "open": 2,
   "pending": 0,
   "notFilled": 3,
-  "closed": 18,
-  "meanR": -0.6414748552462218,
-  "winRate": 0.2777777777777778
+  "closed": 19,
+  "meanR": -0.6716412795404049,
+  "winRate": 0.2631578947368421
  },
  "light": "red",
- "newOrdersTonight": [
-  {
-   "stream": "capwaived",
-   "sym": "LIND",
-   "setup": "1",
-   "trigger": 40.95,
-   "stop": 37.69,
-   "tags": [
-    "inside base"
-   ]
-  },
-  {
-   "stream": "capwaived",
-   "sym": "RXO",
-   "setup": "1",
-   "trigger": 29.99,
-   "stop": 28.82,
-   "tags": [
-    "room fail"
-   ]
-  }
- ],
+ "newOrdersTonight": [],
  "open": [
   {
    "stream": "comparator",
@@ -80,20 +59,6 @@
    "setup": "4",
    "entry": 168.39,
    "stop": 157.37
-  },
-  {
-   "stream": "capwaived",
-   "sym": "FRO",
-   "setup": "4",
-   "entry": 50.56,
-   "stop": 46.65
-  },
-  {
-   "stream": "comparator",
-   "sym": "FRO",
-   "setup": "4",
-   "entry": 51.58,
-   "stop": 46.65
   }
  ]
 }
