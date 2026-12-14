@@ -34,3 +34,6 @@ Winners' common traits in each period: for every trait, share of winners with it
 
 ## Known limits (stated now)
 Monthly starts overlap, so 72 months are about 6 independent years, and the discovery half is dominated by the 2020 crash and rebound. Survivor-only for delisted names. 175 rules are searched, so a lone discovery winner proves nothing; only the holdout counts. Expected outcome on past evidence: little or nothing passes.
+
+## Amendment 1 (14 Dec 2026, before any outcome was read)
+A first launch stopped before the analysis for two reasons, neither involving a return. (a) It was started without `--pre`, so the technical parts (252 sessions of history) did not exist before 2021; the run is repeated with `--pre`, as SCORES-LONG was. (b) A coverage count (stock counts only) showed that requiring all ten parts leaves fewer than 60 stocks a month until 2023, because revenue, profit growth and dilution each need several quarters of filings. Population is therefore changed to: all five technical parts present and at least three of the five fundamental parts (the same minimum the C-288 fundamental score uses). A rule needing a trait that is missing for a stock simply does not fire for it. Everything else (traits, 175 rules, split, selection, bar) is unchanged. The months with fewer than 60 stocks are still dropped.
