@@ -1,0 +1,42 @@
+COMBO-WINNERS | India | start months 61 (2020-09-01 to 2025-09-01) | stocks scored on all ten parts per month: 193
+discovery months 10 (2020-09-01 to 2021-06-01), validation months 39 (2022-07-01 to 2025-09-01), dropped by embargo 12
+
+rules with at least 300 fired stock-months in discovery: 3 of 175
+kept (top 5 by discovery lift, lift >= 1.5): 1
+
+RULE T:ind
+  discovery: fired 334, hit 15.0% vs base 9.5%, lift 1.58, basket net excess 13.0%
+  validation: fired 3006, hit 9.8% vs base 9.8%, lift 1.00 | by start year 2022 1.50, 2023 1.32, 2024 0.79, 2025 0.76
+  validation basket net excess 1.7% (39 months) by year 2022 10.6%, 2023 11.1%, 2024 -6.3%, 2025 -6.0%
+  best single trait inside it, validation lift 1.00
+  bar: 1 lift>=1.3 NO, 2 lift>1 in >=3 of 4 years NO, 3 basket>0 and >=3 years NO, 4 beats own best single by 0.1 NO -> FAIL
+
+VERDICT: FAIL, no kept rule passes the bar
+
+=== winners' common traits (share of winners with the trait ON / share of all stocks with it ON), by period ===
+discovery: T:trend 72.6%/33.3%; T:mom 64.4%/34.5%; T:high 56.2%/46.5%; T:ind 68.5%/43.3%; T:vol 16.4%/57.4%; F:qual 0.0%/0.0%; F:val 24.7%/17.6%; F:rev 31.5%/28.9%; F:pbt 39.7%/28.1%; F:dil 0.0%/2.6%
+validation: T:trend 38.7%/31.1%; T:mom 38.0%/32.1%; T:high 34.4%/35.5%; T:ind 33.8%/33.7%; T:vol 25.2%/42.6%; F:qual 13.2%/27.0%; F:val 40.9%/27.9%; F:rev 36.5%/31.2%; F:pbt 33.7%/30.4%; F:dil 17.2%/17.4%
+
+=== ten best pairs in discovery next to validation lift (information) ===
+
+=== ten best rules in discovery next to validation lift, all sizes (information) ===
+T:ind: discovery lift 1.58 (n 334), validation lift 1.00 (n 3006)
+T:high: discovery lift 1.21 (n 359), validation lift 0.97 (n 3164)
+T:vol: discovery lift 0.29 (n 443), validation lift 0.59 (n 3804)
+
+=== swapped split, information only: rules ranked on validation, lift on discovery ===
+T:trend + T:mom + F:val: validation lift 1.86 (n 429), discovery lift 3.02 (n 28)
+T:trend + F:val: validation lift 1.85 (n 708), discovery lift 2.46 (n 43)
+T:trend + F:rev + F:pbt: validation lift 1.74 (n 624), discovery lift 4.29 (n 37)
+T:trend + T:high + F:val: validation lift 1.69 (n 489), discovery lift 2.64 (n 28)
+F:val + F:rev: validation lift 1.66 (n 639), discovery lift 0.55 (n 58)
+
+=== 100%-rise outcome (information): same kept rules ===
+T:ind: discovery lift 1.21 (base 16.6%), validation lift 1.15 (base 8.2%)
+
+=== the ten largest winners of each start year (first month), traits ON ===
+2021-01-01: JSWENERGY 346.5% [vol,val]; ADANIENT 247.6% [trend,mom,high,ind]; PERSISTENT 218.2% [trend,mom,high,ind,vol,rev,pbt]; TATAELXSI 217.8% [trend,mom,high,ind,rev,pbt]; ECLERX 214.8% [trend,high,ind,val,pbt]; USHAMART 148.2% [trend,high]; TIINDIA 146.2% [trend,mom]; CARBORUNIV 144.1% [trend,high,vol]; LTTS 141.3% [trend,high,ind,vol]; SOBHA 119.5% [trend,ind]
+2022-01-03: APARINDS 134.0% [trend,mom,high,ind,val,pbt]; VBL 124.0% [vol,rev,pbt]; ADANIENT 122.9% [trend,mom,high,pbt]; GESHIP 120.6% [val]; RVNL 104.1% [val,dil]; HAL 103.4% [ind,vol,val]; ELECON 97.6% [trend,mom,ind,val,pbt]; SOLARINDS 89.3% [trend,mom,rev]; TVSMOTOR 65.2% [ind,vol,rev,pbt]; IIFL 63.5% [mom,val,pbt]
+2023-01-02: BSE 295.4% [ind]; RECLTD 241.2% [trend,high,ind,vol,val]; APARINDS 237.1% [trend,mom,high,rev,pbt]; JBMA 232.9% [trend,rev]; IRCON 186.9% [trend,mom,high,ind,val]; CYIENT 181.5% [vol]; ACE 179.8% [trend,mom,ind]; ANANTRAJ 178.9% [trend,mom,high,rev,pbt]; NLCINDIA 178.7% [trend,mom,high,val]; RAILTEL 176.2% [trend]
+2024-01-01: MOTILALOFS 217.9% [trend,mom,val,rev,pbt]; WOCKPHARMA 198.7% [trend,high]; DIXON 190.4% [trend,qual,pbt]; ANANTRAJ 185.6% [trend,mom,ind,rev,pbt]; NEULANDLAB 161.3% [trend,mom,qual,rev,pbt]; BSE 144.5% [trend,mom,rev,pbt]; TRENT 144.4% [trend,mom,vol,rev,pbt]; AMBER 142.9% [rev]; BLUESTARCO 141.1% [mom,vol,qual]; RVNL 137.6% [trend,mom,ind]
+2025-01-01: HINDCOPPER 117.0% [dil]; RBLBANK 101.6% [ind,val]; ABCAPITAL 96.4% [ind,val,rev]; GMDCLTD 89.6% [val,dil]; CARTRADE 81.6% [trend,mom,high,ind,pbt]; LAURUSLABS 80.5% [trend,high,ind,vol]; NAVINFLUOR 78.8% [ind,vol]; MUTHOOTFIN 69.3% [trend,high,vol,val,rev]; SHRIRAMFIN 65.1% [mom,vol,val,rev]; MANAPPURAM 63.0% [val,rev,dil]
