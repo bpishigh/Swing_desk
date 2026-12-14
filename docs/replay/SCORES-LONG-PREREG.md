@@ -28,3 +28,20 @@ US; sector-neutral versions; weighting or dropping parts after seeing which part
 
 ## Known limits
 Prices 2012 to 2026 include periods seen in other tests (no clean holdout); the 2020 crash and rebound dominates the fundamental sample and decides several years; filings may be missing for delisted companies (survivor tilt); the industry grouping is today's; staggered starts overlap, so the effective sample is the number of years, not months.
+
+## Result (14 Dec 2026), registered as C-289
+
+Run once, `node scripts/scores-long-study.mjs --pre`. Output: docs/replay/SCORES-LONG-output.txt.
+
+Disclosure: the first full run crashed at the very end, in the C-versus-others comparison, because I called `common('C12','S2')` where the key is `S212`. It was a keying typo in code that runs after every number is computed, not a data-dependent change. I fixed the key and ran the same script again; no rule, score or sample changed. The first run's printed numbers match the rerun.
+
+12-month horizon, long-only top quintile vs equal-weight, net of 1.3% on changed names:
+- T technical (14 start years): +4.6% net, year t 2.21, but only 64.3% of years positive (bar needs 66.7%). Conditions 2 to 5 pass. FAIL on condition 1 by one year in fourteen.
+- F fundamental (6 years): -0.9%, FAIL on all five.
+- C combined (6 years): +2.2%, year t 0.00, 2020 start -24.5%. FAIL. It does not beat T, F or S2.
+- Controls: 52-week-high alone +4.1% (78.6% of years positive, t 2.75); momentum alone +4.4% (t 1.97). Neither is beaten by T.
+- Other horizons: T is positive net at 3, 6 and 24 months (+1.2%, +2.9%, +5.4%); F is flat or negative at every horizon.
+
+Winner anatomy (top 10% of 12-month returns): 23.5% of winners were in the top technical quintile at the start (20% is chance), 24.1% in the top fundamental quintile, 25.3% combined, 29.3% for momentum alone. Winners are mostly not visible in advance by either score.
+
+Verdict: FAIL for T, F and C. No strategy registered from this.
