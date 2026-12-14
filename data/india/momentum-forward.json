@@ -641,7 +641,11 @@
    "limit": 857.18,
    "basis": 848.69,
    "width": 10.27,
-   "room": 0.86
+   "room": 0.86,
+   "exit": "2026-12-14",
+   "net": 0.0313,
+   "mkt": 0.0004,
+   "done": true
   },
   "WOCKPHARMA|4|2026-11-12": {
    "sym": "WOCKPHARMA",
@@ -654,7 +658,11 @@
    "limit": 2088.81,
    "basis": 2068.13,
    "width": 8.27,
-   "room": 2.07
+   "room": 2.07,
+   "exit": "2026-12-14",
+   "net": 0.1365,
+   "mkt": 0.0004,
+   "done": true
   },
   "RUBICON|4|2026-11-12": {
    "sym": "RUBICON",
@@ -667,7 +675,11 @@
    "limit": 1767.89,
    "basis": 1750.39,
    "width": 8.25,
-   "room": 1.03
+   "room": 1.03,
+   "exit": "2026-12-14",
+   "net": 0.187,
+   "mkt": 0.0004,
+   "done": true
   },
   "GESHIP|2|2026-11-13": {
    "sym": "GESHIP",
@@ -2059,6 +2071,45 @@
    "basis": 348.7,
    "width": 9.92,
    "room": 1.19
+  },
+  "EMCURE|2|2026-12-14": {
+   "sym": "EMCURE",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-14",
+   "trigger": 2252.5,
+   "stop": 2166.2,
+   "limit": 2275.03,
+   "basis": 2252.5,
+   "width": 3.83,
+   "room": 1.75
+  },
+  "GABRIEL|4|2026-12-14": {
+   "sym": "GABRIEL",
+   "id": "4",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-14",
+   "trigger": 1497.69,
+   "stop": 1414.24,
+   "limit": 1512.67,
+   "basis": 1497.69,
+   "width": 5.57,
+   "room": 2.3
+  },
+  "MANOMAY|2|2026-12-14": {
+   "sym": "MANOMAY",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-14",
+   "trigger": 289.88,
+   "stop": 274.05,
+   "limit": 292.78,
+   "basis": 289.88,
+   "width": 5.46,
+   "room": 0.12
   }
  },
  "lastLogged": {
@@ -2198,10 +2249,13 @@
   "SHRIPISTON|2": "2026-12-11",
   "SHRIPISTON|4": "2026-12-11",
   "SPORTKING|2": "2026-12-11",
-  "MENONBE|2": "2026-12-11"
+  "MENONBE|2": "2026-12-11",
+  "EMCURE|2": "2026-12-14",
+  "GABRIEL|4": "2026-12-14",
+  "MANOMAY|2": "2026-12-14"
  },
  "summary": {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -2214,7 +2268,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 23,
+     "open": 26,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
@@ -2254,7 +2308,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 21,
+     "open": 24,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
@@ -2266,21 +2320,21 @@
    {
     "group": "stop too wide",
     "momentum": {
-     "matured": 11,
-     "open": 17,
-     "meanNet": 0.0979,
-     "win": 0.909,
-     "excess": 0.0485
+     "matured": 13,
+     "open": 15,
+     "meanNet": 0.1077,
+     "win": 0.923,
+     "excess": 0.0659
     },
     "others": {
-     "matured": 15,
-     "open": 64,
-     "meanNet": 0.0368,
-     "win": 0.667,
-     "excess": -0.0246
+     "matured": 16,
+     "open": 63,
+     "meanNet": 0.0365,
+     "win": 0.688,
+     "excess": -0.0211
     },
-    "diffNet": 0.0611,
-    "diffWin": 0.242,
+    "diffNet": 0.0712,
+    "diffWin": 0.235,
     "t": null
    }
   ]

@@ -266,8 +266,8 @@
    "SONACOMS": 983.8,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1714.4,
-   "NAVINFLUOR": 11508,
-   "BOSCHLTD": 56900,
+   "NAVINFLUOR": 11726,
+   "BOSCHLTD": 57700,
    "ACUTAAS": 4350,
    "AUROPHARMA": 1915,
    "INDHOTEL": 921,
@@ -276,11 +276,11 @@
    "FEDERALBNK": 377.6,
    "NYKAA": 381.4,
    "PNB": 155.33,
-   "STYLEBAAZA": 619.05,
+   "STYLEBAAZA": 649.5,
    "AEGISLOG": 1408.6,
    "MAHABANK": 107.16,
    "RADICO": 4808.6,
-   "TORNTPHARM": 5075,
+   "TORNTPHARM": 5093,
    "UNIONBANK": 218.85,
    "HFCL": 215,
    "TVSMOTOR": 4613.9,
@@ -458,6 +458,10 @@
   {
    "d": "2026-12-11",
    "v": 100.9759
+  },
+  {
+   "d": "2026-12-14",
+   "v": 100.1512
   }
  ],
  "monthly": {
@@ -466,12 +470,12 @@
    "v": 99.547
   },
   "2026-12": {
-   "d": "2026-12-11",
-   "v": 100.9759
+   "d": "2026-12-14",
+   "v": 100.1512
   }
  },
  "stops": [],
  "stopQueue": [],
- "stopChecked": "2026-12-11",
+ "stopChecked": "2026-12-14",
  "gone": []
 }

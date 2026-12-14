@@ -136,8 +136,8 @@
   "high": {
    "CUPID": 470.1,
    "TFCILTD": 176.67,
-   "LAURUSLABS": 2752,
-   "DIVISLAB": 12875,
+   "LAURUSLABS": 2775,
+   "DIVISLAB": 12895,
    "ATHERENERG": 2035,
    "WELSPUNLIV": 291.9,
    "SAILIFE": 2031.9,
@@ -145,8 +145,8 @@
    "SKYGOLD": 1050.05,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
-   "BOSCHLTD": 56900,
-   "NAVINFLUOR": 11508,
+   "BOSCHLTD": 57700,
+   "NAVINFLUOR": 11726,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1915,
@@ -160,7 +160,7 @@
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
    "TVSMOTOR": 4613.9,
-   "COFORGE": 2278,
+   "COFORGE": 2286.5,
    "KARURVYSYA": 393.5,
    "MOTHERSON": 172.93,
    "ZYDUSLIFE": 1254.9
@@ -328,6 +328,10 @@
   {
    "d": "2026-12-11",
    "v": 106.2697
+  },
+  {
+   "d": "2026-12-14",
+   "v": 106.0612
   }
  ],
  "monthly": {
@@ -336,12 +340,12 @@
    "v": 103.3983
   },
   "2026-12": {
-   "d": "2026-12-11",
-   "v": 106.2697
+   "d": "2026-12-14",
+   "v": 106.0612
   }
  },
  "stops": [],
  "stopQueue": [],
- "stopChecked": "2026-12-11",
+ "stopChecked": "2026-12-14",
  "gone": []
 }

@@ -5258,7 +5258,11 @@
    "run": 0.056,
    "rea": 0.0104,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": 0.1325,
+   "m": 0.0015,
+   "done": true
   },
   "ALKEM|2026-11-12": {
    "s": "ALKEM",
@@ -5268,7 +5272,11 @@
    "run": 0.0044,
    "rea": -0.0634,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": 0.0174,
+   "m": 0.0015,
+   "done": true
   },
   "AMBER|2026-11-12": {
    "s": "AMBER",
@@ -5278,7 +5286,11 @@
    "run": -0.0411,
    "rea": 0.091,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": 0.0007,
+   "m": 0.0015,
+   "done": true
   },
   "ANURAS|2026-11-06": {
    "s": "ANURAS",
@@ -5344,7 +5356,11 @@
    "run": 0.025,
    "rea": -0.0657,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": 0.1112,
+   "m": 0.0015,
+   "done": true
   },
   "BOSCHLTD|2026-11-06": {
    "s": "BOSCHLTD",
@@ -5368,7 +5384,11 @@
    "run": 0.0029,
    "rea": -0.0543,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.1416,
+   "m": 0.0015,
+   "done": true
   },
   "CHOLAHLDNG|2026-11-06": {
    "s": "CHOLAHLDNG",
@@ -5476,7 +5496,11 @@
    "run": 0.0016,
    "rea": 0.0134,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": 0.1684,
+   "m": 0.0015,
+   "done": true
   },
   "ELGIEQUIP|2026-11-06": {
    "s": "ELGIEQUIP",
@@ -5598,7 +5622,11 @@
    "run": -0.0491,
    "rea": -0.0302,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": 0.1415,
+   "m": 0.0015,
+   "done": true
   },
   "POWERINDIA|2026-11-12": {
    "s": "POWERINDIA",
@@ -5608,7 +5636,11 @@
    "run": -0.0436,
    "rea": 0.0836,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0255,
+   "m": 0.0015,
+   "done": true
   },
   "HONASA|2026-11-06": {
    "s": "HONASA",
@@ -5632,7 +5664,11 @@
    "run": 0.0029,
    "rea": -0.0187,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.1281,
+   "m": 0.0015,
+   "done": true
   },
   "IRCTC|2026-11-12": {
    "s": "IRCTC",
@@ -5642,7 +5678,11 @@
    "run": -0.0175,
    "rea": -0.0326,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0411,
+   "m": 0.0015,
+   "done": true
   },
   "JUBLFOOD|2026-11-06": {
    "s": "JUBLFOOD",
@@ -5708,7 +5748,11 @@
    "run": 0.0487,
    "rea": -0.0396,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.1558,
+   "m": 0.0015,
+   "done": true
   },
   "NMDC|2026-11-12": {
    "s": "NMDC",
@@ -5718,7 +5762,11 @@
    "run": -0.0293,
    "rea": -0.0286,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0519,
+   "m": 0.0015,
+   "done": true
   },
   "NSLNISP|2026-11-12": {
    "s": "NSLNISP",
@@ -5728,7 +5776,11 @@
    "run": -0.0349,
    "rea": -0.0063,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.1088,
+   "m": 0.0015,
+   "done": true
   },
   "NAVA|2026-11-12": {
    "s": "NAVA",
@@ -5738,7 +5790,11 @@
    "run": 0.0431,
    "rea": 0.0531,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-14",
+   "r": -0.0672,
+   "m": 0.0015,
+   "done": true
   },
   "NUVAMA|2026-11-06": {
    "s": "NUVAMA",
@@ -5762,7 +5818,11 @@
    "run": -0.0937,
    "rea": -0.0118,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0351,
+   "m": 0.0015,
+   "done": true
   },
   "OLAELEC|2026-11-12": {
    "s": "OLAELEC",
@@ -5772,7 +5832,11 @@
    "run": -0.0791,
    "rea": 0.0043,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.1056,
+   "m": 0.0015,
+   "done": true
   },
   "OLECTRA|2026-11-09": {
    "s": "OLECTRA",
@@ -5796,7 +5860,11 @@
    "run": -0.0118,
    "rea": -0.1455,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": 0.0104,
+   "m": 0.0015,
+   "done": true
   },
   "RVNL|2026-11-12": {
    "s": "RVNL",
@@ -5806,7 +5874,11 @@
    "run": 0.0885,
    "rea": -0.0496,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0708,
+   "m": 0.0015,
+   "done": true
   },
   "RPOWER|2026-11-12": {
    "s": "RPOWER",
@@ -5816,7 +5888,11 @@
    "run": 0.0694,
    "rea": -0.042,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.1321,
+   "m": 0.0015,
+   "done": true
   },
   "SIEMENS|2026-11-06": {
    "s": "SIEMENS",
@@ -5840,7 +5916,11 @@
    "run": -0.1809,
    "rea": 0.0432,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0111,
+   "m": 0.0015,
+   "done": true
   },
   "TATACHEM|2026-11-07": {
    "s": "TATACHEM",
@@ -5892,7 +5972,11 @@
    "run": 0.1038,
    "rea": -0.0148,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0054,
+   "m": 0.0015,
+   "done": true
   },
   "TITAGARH|2026-11-10": {
    "s": "TITAGARH",
@@ -5944,7 +6028,11 @@
    "run": -0.0049,
    "rea": -0.0262,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-14",
+   "r": -0.0979,
+   "m": 0.0015,
+   "done": true
   },
   "VOLTAS|2026-11-06": {
    "s": "VOLTAS",
@@ -6256,32 +6344,32 @@
   }
  },
  "summary": {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 55,
-    "open": 3,
-    "meanNet": 0.0449,
-    "win": 0.709,
-    "market": 0.0529
+    "matured": 56,
+    "open": 2,
+    "meanNet": 0.0428,
+    "win": 0.696,
+    "market": 0.052
    },
    {
     "group": "ran up, any reaction",
-    "matured": 155,
-    "open": 20,
-    "meanNet": 0.0476,
-    "win": 0.71,
-    "market": 0.0482
+    "matured": 162,
+    "open": 13,
+    "meanNet": 0.0442,
+    "win": 0.691,
+    "market": 0.0462
    },
    {
     "group": "all results stocks",
-    "matured": 411,
-    "open": 50,
-    "meanNet": 0.0465,
-    "win": 0.674,
-    "market": 0.0493
+    "matured": 433,
+    "open": 28,
+    "meanNet": 0.0426,
+    "win": 0.654,
+    "market": 0.0469
    }
   ]
  }

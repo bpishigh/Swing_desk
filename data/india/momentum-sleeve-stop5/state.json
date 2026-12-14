@@ -2,15 +2,13 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 7.524057159792666,
+  "cash": 14.297857708341056,
   "shares": {
    "CUPID": 0.011590525541841498,
-   "TFCILTD": 0.021820655411204752,
    "LAURUSLABS": 0.001987667428824301,
    "DIVISLAB": 0.0004142748415606278,
    "ATHERENERG": 0.002571258786443303,
    "WELSPUNLIV": 0.0094439879083493,
-   "WELCORP": 0.001423768572473536,
    "SAILIFE": 0.0009762725940994883,
    "SONACOMS": 0.0026843543252378023,
    "PVRINOX": 0.0009536475152436303,
@@ -565,12 +563,10 @@
   },
   "entry": {
    "CUPID": 433.7,
-   "TFCILTD": 158.16,
    "LAURUSLABS": 2529,
    "DIVISLAB": 9965,
    "ATHERENERG": 1955,
    "WELSPUNLIV": 283,
-   "WELCORP": 2375,
    "SAILIFE": 1860.4,
    "SONACOMS": 939.55,
    "PVRINOX": 1520,
@@ -594,18 +590,16 @@
   },
   "high": {
    "CUPID": 470.1,
-   "TFCILTD": 176.67,
-   "LAURUSLABS": 2752,
-   "DIVISLAB": 12875,
+   "LAURUSLABS": 2775,
+   "DIVISLAB": 12895,
    "ATHERENERG": 2035,
    "WELSPUNLIV": 291.9,
-   "WELCORP": 2391.4,
    "SAILIFE": 2031.9,
    "SONACOMS": 983.8,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
-   "NAVINFLUOR": 11508,
-   "BOSCHLTD": 56900,
+   "NAVINFLUOR": 11726,
+   "BOSCHLTD": 57700,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1915,
@@ -618,7 +612,7 @@
    "PAYTM": 1784,
    "NYKAA": 381.4,
    "ETERNAL": 408,
-   "STYLEBAAZA": 619.05,
+   "STYLEBAAZA": 649.5,
    "AEGISLOG": 1408.6
   },
   "startedFill": "2026-11-03"
@@ -826,6 +820,10 @@
   {
    "d": "2026-12-11",
    "v": 102.4146
+  },
+  {
+   "d": "2026-12-14",
+   "v": 102.1075
   }
  ],
  "monthly": {
@@ -834,8 +832,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-11",
-   "v": 102.4146
+   "d": "2026-12-14",
+   "v": 102.1075
   }
  },
  "stops": [
@@ -1038,18 +1036,38 @@
    "entry": 950,
    "price": 894.85,
    "ret": -0.0581
+  },
+  {
+   "sym": "TFCILTD",
+   "signalDate": "2026-12-11",
+   "fillDate": "2026-12-14",
+   "entry": 158.16,
+   "price": 165.64,
+   "ret": 0.0473
+  },
+  {
+   "sym": "WELCORP",
+   "signalDate": "2026-12-11",
+   "fillDate": "2026-12-14",
+   "entry": 2375,
+   "price": 2227.4,
+   "ret": -0.0621
   }
  ],
  "stopQueue": [
   {
-   "sym": "TFCILTD",
-   "on": "2026-12-11"
+   "sym": "CUPID",
+   "on": "2026-12-14"
   },
   {
-   "sym": "WELCORP",
-   "on": "2026-12-11"
+   "sym": "PNB",
+   "on": "2026-12-14"
+  },
+  {
+   "sym": "PAYTM",
+   "on": "2026-12-14"
   }
  ],
- "stopChecked": "2026-12-11",
+ "stopChecked": "2026-12-14",
  "gone": []
 }

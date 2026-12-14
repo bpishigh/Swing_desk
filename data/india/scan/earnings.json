@@ -1,43 +1,8 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-14",
  "source": "NSE event calendar",
  "dates": {
-  "INDOMIM": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "FREDUN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SAREGAMA": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SBC": {
-   "date": "2029-05-29",
-   "sessions": 641,
-   "inWindow": false
-  },
-  "DIACABS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SANSERA": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PGIL": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SBCL": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -47,22 +12,47 @@
    "sessions": null,
    "inWindow": null
   },
+  "SBC": {
+   "date": "2029-05-29",
+   "sessions": 640,
+   "inWindow": false
+  },
+  "DIVISLAB": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "ATHERENERG": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "CRAFTSMAN": {
+  "RUBICON": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SAILIFE": {
+  "SANSERA": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "AARTIPHARM": {
+  "RKFORGE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "NITINSPIN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ICIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "PVRINOX": {
    "date": null,
    "sessions": null,
    "inWindow": null

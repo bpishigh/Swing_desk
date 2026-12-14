@@ -1,13 +1,13 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 90.16678046568948,
+ "cash": 90.22277225428816,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
    "entry": 207.5,
    "entryDate": "2026-12-03",
-   "high": 207.5,
+   "high": 212.6,
    "stop": 0.35
   },
   "DBOL": {
@@ -21,7 +21,7 @@
    "sh": 0.002466007416563659,
    "entry": 809,
    "entryDate": "2026-12-03",
-   "high": 839.35,
+   "high": 854.5,
    "stop": 0.35
   },
   "SANGAMIND": {
@@ -46,7 +46,17 @@
   "SANGAMIND": 91876104.8475,
   "UDS": 33286839.496999998
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-14",
+  "buys": [
+   {
+    "sym": "BAJFINANCE",
+    "value": 8505825212.0725,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -91,19 +101,25 @@
    "v": 100.087,
    "vs": 100.077,
    "x": 0.0991
+  },
+  {
+   "d": "2026-12-14",
+   "v": 100.1911,
+   "vs": 100.1811,
+   "x": 0.0995
   }
  ],
  "skipped": [],
  "slipCum": 0.010001357938182949,
  "cashDays": {
-  "credited": 7,
+  "credited": 8,
   "missing": 0
  },
  "started": "2026-12-03",
- "lastSignal": "2026-12-07",
- "lastStep": "2026-12-11",
+ "lastSignal": "2026-12-14",
+ "lastStep": "2026-12-14",
  "weight": 0.02,
- "lastNavDate": "2026-12-10",
+ "lastNavDate": "2026-12-13",
  "signalLog": [
   {
    "date": "2026-12-02",
@@ -349,6 +365,34 @@
    "ret126": 0.256,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "ARIS",
+   "ret126": 0.887,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "RKFORGE",
+   "ret126": 0.521,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "SANGAMIND",
+   "ret126": 0.387,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "BAJFINANCE",
+   "ret126": 0.268,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {
