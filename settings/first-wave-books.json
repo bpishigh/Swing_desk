@@ -225,6 +225,15 @@
       "startAfter": "2026-12-06",
       "comparator": "n500",
       "batch": "A"
+    },
+    {
+      "id": "mp-c291-momprofit",
+      "rule": "C-292",
+      "name": "Momentum + profit growth (forward test of C-291)",
+      "signal": "momProfit",
+      "startAfter": "2026-12-16",
+      "comparator": "n500",
+      "batch": "A"
     }
   ],
   "navFunds": [

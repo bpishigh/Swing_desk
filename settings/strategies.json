@@ -1003,6 +1003,24 @@
       ],
       "checks": [],
       "stops": {}
+    },
+    {
+      "id": "mp-c291-momprofit",
+      "name": "Momentum + profit growth (forward test of C-291)",
+      "market": "in",
+      "status": "paper_only",
+      "rule": "C-292",
+      "view": "book_list",
+      "startAfter": "2026-12-16",
+      "dataFile": "data/india/books/mp-c291-momprofit/latest.json",
+      "benchmarks": [
+        "nifty200",
+        "nifty500",
+        "monthly-twin",
+        "momentum-fund"
+      ],
+      "checks": [],
+      "stops": {}
     }
   ]
 }

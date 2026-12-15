@@ -20,6 +20,7 @@ export interface Features {
   shares: number | null; sharesYearAgoRolled: number | null; sharesFlag: boolean; marketCap: number | null; earningsYield: number | null; eyNullReason: string | null;
   bs: Balance | null; bsPrev: Balance | null; cashFlowFy: Array<{ end: string; cfo: number | null; capex: number | null }>;
   netDebt: number | null; enterpriseValue: number | null; returnOnCapital: number | null;
+  qyoy?: { revenue: number | null; pbtPre: number | null };   // latest quarter against the same quarter a year earlier (same basis, no basis break in the five quarters; revenue null for financials). C-291 book.
   fy: FyPair | null;   // latest fiscal year with a year-end balance sheet, and the year before (B2 Piotroski, fiscal-year basis)
   sue: { value: number | null; epsChange: number | null; period: string | null; reason: string };
   missing: string[];
@@ -149,12 +150,13 @@ export function computeFeatures(view: View, close: number | null, splits: Split[
     void e0; void e4; void y4;
   }
   if (c4 == null) missing.push('ttm'); if (p4 == null) missing.push('ttmPrev'); if (marketCap == null) missing.push('marketCap'); if (bs == null) missing.push('balanceSheet');
+  const qyoy = (() => { const a = qs[0], b = qs[4]; if (!a || !b || a.basis !== b.basis || b.period !== addMonths(a.period, -12) || qv.slice(0, 5).some((x) => x.basisBreak)) return { revenue: null, pbtPre: null }; const gq = (cur: number | null, prev: number | null) => (cur != null && prev != null && prev > 0 ? cur / prev - 1 : null); return { revenue: financial ? null : gq(a.revenue, b.revenue), pbtPre: gq(a.pbtPre, b.pbtPre) }; })();
   return {
     entity: view.entity, t, asOf: latest?.asOf ?? null, latestPeriod: latest?.period ?? null, basis: latest?.basis ?? null, financial, basisBreak: qv.slice(0, 8).some((q) => q.basisBreak),
     ttm: { revenue: ttmRevenue, pbtPre: ttmPbtPre, pat: ttmPat, eps: ttmEps, operatingEbit: opEbit, financeCost: ttmFin, exceptional: ttmExc, pbt: ttmPbt },
     ttmPrev: { revenue: prevRev, pbtPre: prevPbt, pat: prevPat },
     margin: { operatingEbit: opEbit != null && ttmRevenue != null && ttmRevenue > 0 ? opEbit / ttmRevenue : null, pbtPre: ttmPbtPre != null && ttmRevenue != null && ttmRevenue > 0 ? ttmPbtPre / ttmRevenue : null },
-    interestCover, growth, fiscalYears, quarterlyEbitMargin, shares, sharesYearAgoRolled, sharesFlag, marketCap, earningsYield, eyNullReason, bs, bsPrev, cashFlowFy, netDebt, enterpriseValue, returnOnCapital, fy, sue, missing,
+    qyoy, interestCover, growth, fiscalYears, quarterlyEbitMargin, shares, sharesYearAgoRolled, sharesFlag, marketCap, earningsYield, eyNullReason, bs, bsPrev, cashFlowFy, netDebt, enterpriseValue, returnOnCapital, fy, sue, missing,
   };
 }
 export { sd as stdev, sum };
