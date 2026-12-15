@@ -565,7 +565,7 @@
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
   "IND-SCAN-1: the US scan method with India settings (src/ingest/india-scan-settings.ts). The universe is the NSE index lists (Nifty 500 and the segment lists in segments.json) because only they carry an industry; groups are NSE's broad industries. Results dates are not checked."
  ],
- "regimeDate": "2026-12-11",
+ "regimeDate": "2026-12-14",
  "industryCovered": 1115,
  "coreCovered": 500
 }
