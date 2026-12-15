@@ -1,0 +1,91 @@
+COMBO-2 | India | start months 68 (2019-07-01 to 2025-09-01) | stocks scored per month: 226
+discovery months 17 (2019-07-01 to 2021-06-01), validation months 39 (2022-07-01 to 2025-09-01), dropped by embargo 12
+
+rules with at least 300 fired stock-months in discovery: 21 of 92
+kept (top 5 by discovery lift, lift >= 1.5): 5
+
+RULE T:trend + T:mom
+  discovery: fired 407, hit 18.7% vs base 9.7%, lift 1.92, basket net excess 1.8%
+  validation: fired 2073, hit 12.7% vs base 9.9%, lift 1.29 | by start year 2022 1.38, 2023 2.03, 2024 1.00, 2025 0.96
+  validation basket net excess 7.7% (39 months) by year 2022 7.5%, 2023 28.8%, 2024 -4.5%, 2025 -4.2%
+  best single trait inside it, validation lift 1.22
+  bar: 1 lift>=1.3 NO, 2 lift>1 in >=3 of 4 years yes, 3 basket>0 and >=3 years NO, 4 beats own best single by 0.1 NO, 5 lift>1 in D1 (0.58, n 18) and D2 (1.98, n 389) NO -> FAIL
+
+RULE T:mom + T:ind
+  discovery: fired 336, hit 16.4% vs base 9.7%, lift 1.68, basket net excess -4.9%
+  validation: fired 1403, hit 12.0% vs base 9.9%, lift 1.22 | by start year 2022 1.34, 2023 2.03, 2024 0.96, 2025 0.67
+  validation basket net excess 7.9% (39 months) by year 2022 12.0%, 2023 31.5%, 2024 -5.7%, 2025 -8.1%
+  best single trait inside it, validation lift 1.22
+  bar: 1 lift>=1.3 NO, 2 lift>1 in >=3 of 4 years NO, 3 basket>0 and >=3 years NO, 4 beats own best single by 0.1 NO, 5 lift>1 in D1 (0.00, n 12) and D2 (1.74, n 324) NO -> FAIL
+
+RULE T:trend + T:ind
+  discovery: fired 373, hit 16.4% vs base 9.7%, lift 1.68, basket net excess 1.8%
+  validation: fired 1484, hit 11.7% vs base 9.9%, lift 1.19 | by start year 2022 1.90, 2023 1.97, 2024 0.80, 2025 0.67
+  validation basket net excess 8.3% (39 months) by year 2022 20.2%, 2023 30.5%, 2024 -8.4%, 2025 -7.1%
+  best single trait inside it, validation lift 1.19
+  bar: 1 lift>=1.3 NO, 2 lift>1 in >=3 of 4 years NO, 3 basket>0 and >=3 years NO, 4 beats own best single by 0.1 NO, 5 lift>1 in D1 (0.65, n 16) and D2 (1.72, n 357) NO -> FAIL
+
+RULE T:trend + T:high
+  discovery: fired 478, hit 15.9% vs base 9.7%, lift 1.63, basket net excess -1.9%
+  validation: fired 2263, hit 11.3% vs base 9.9%, lift 1.15 | by start year 2022 1.45, 2023 1.46, 2024 1.02, 2025 0.95
+  validation basket net excess 5.3% (39 months) by year 2022 11.9%, 2023 15.9%, 2024 -3.9%, 2025 -1.1%
+  best single trait inside it, validation lift 1.19
+  bar: 1 lift>=1.3 NO, 2 lift>1 in >=3 of 4 years yes, 3 basket>0 and >=3 years NO, 4 beats own best single by 0.1 NO, 5 lift>1 in D1 (1.16, n 27) and D2 (1.66, n 451) NO -> FAIL
+
+RULE T:mom + F:qpbt
+  discovery: fired 303, hit 15.5% vs base 9.7%, lift 1.59, basket net excess 1.2%
+  validation: fired 1593, hit 14.1% vs base 9.9%, lift 1.43 | by start year 2022 1.83, 2023 1.50, 2024 1.42, 2025 1.23
+  validation basket net excess 8.7% (39 months) by year 2022 16.9%, 2023 18.3%, 2024 2.9%, 2025 -1.6%
+  best single trait inside it, validation lift 1.26
+  bar: 1 lift>=1.3 yes, 2 lift>1 in >=3 of 4 years yes, 3 basket>0 and >=3 years yes, 4 beats own best single by 0.1 yes, 5 lift>1 in D1 (1.23, n 17) and D2 (1.61, n 286) NO -> FAIL
+
+VERDICT: FAIL, no kept rule passes the bar
+
+=== winners' common traits (share of winners with the trait ON / share of all stocks with it ON), by period ===
+discovery: T:trend 49.3%/31.0%; T:mom 46.8%/31.4%; T:high 45.9%/40.5%; T:ind 45.4%/38.2%; T:vol 21.0%/50.7%; F:val 28.3%/24.2%; F:qrev 28.8%/29.0%; F:qpbt 30.7%/28.4%
+validation: T:trend 36.7%/30.8%; T:mom 38.8%/31.8%; T:high 33.9%/35.4%; T:ind 33.3%/33.6%; T:vol 25.5%/41.6%; F:val 40.3%/29.0%; F:qrev 39.5%/31.0%; F:qpbt 39.7%/31.4%
+
+=== ten best pairs in discovery next to validation lift (information) ===
+T:trend + T:mom: discovery lift 1.92 (n 407), validation lift 1.29 (n 2073)
+T:mom + T:ind: discovery lift 1.68 (n 336), validation lift 1.22 (n 1403)
+T:trend + T:ind: discovery lift 1.68 (n 373), validation lift 1.19 (n 1484)
+T:trend + T:high: discovery lift 1.63 (n 478), validation lift 1.15 (n 2263)
+T:mom + F:qpbt: discovery lift 1.59 (n 303), validation lift 1.43 (n 1593)
+T:mom + T:high: discovery lift 1.52 (n 364), validation lift 1.16 (n 1630)
+T:high + T:ind: discovery lift 1.26 (n 430), validation lift 0.97 (n 1454)
+F:qrev + F:qpbt: discovery lift 1.22 (n 328), validation lift 1.56 (n 1764)
+T:high + F:qpbt: discovery lift 1.16 (n 300), validation lift 1.34 (n 1365)
+T:high + F:qrev: discovery lift 1.02 (n 312), validation lift 1.26 (n 1284)
+
+=== ten best rules in discovery next to validation lift, all sizes (information) ===
+T:trend + T:mom: discovery lift 1.92 (n 407), validation lift 1.29 (n 2073)
+T:mom + T:ind: discovery lift 1.68 (n 336), validation lift 1.22 (n 1403)
+T:trend + T:ind: discovery lift 1.68 (n 373), validation lift 1.19 (n 1484)
+T:trend + T:high: discovery lift 1.63 (n 478), validation lift 1.15 (n 2263)
+T:mom + F:qpbt: discovery lift 1.59 (n 303), validation lift 1.43 (n 1593)
+T:trend: discovery lift 1.59 (n 652), validation lift 1.19 (n 3225)
+T:mom + T:high: discovery lift 1.52 (n 364), validation lift 1.16 (n 1630)
+T:mom: discovery lift 1.49 (n 660), validation lift 1.22 (n 3328)
+T:high + T:ind: discovery lift 1.26 (n 430), validation lift 0.97 (n 1454)
+F:qrev + F:qpbt: discovery lift 1.22 (n 328), validation lift 1.56 (n 1764)
+
+=== swapped split, information only: rules ranked on validation, lift on discovery ===
+T:mom + T:ind + F:val: validation lift 2.00 (n 314), discovery lift 2.51 (n 45)
+F:val + F:qrev + F:qpbt: validation lift 2.00 (n 330), discovery lift 1.87 (n 66)
+T:trend + T:ind + F:val: validation lift 1.99 (n 342), discovery lift 2.56 (n 52)
+T:trend + F:qrev + F:qpbt: validation lift 1.82 (n 869), discovery lift 1.56 (n 184)
+T:high + F:qrev + F:qpbt: validation lift 1.70 (n 741), discovery lift 1.26 (n 187)
+
+=== 100%-rise outcome (information): same kept rules ===
+T:trend + T:mom: discovery lift 1.53 (base 16.0%), validation lift 1.71 (base 7.6%)
+T:mom + T:ind: discovery lift 1.21 (base 16.0%), validation lift 1.73 (base 7.6%)
+T:trend + T:ind: discovery lift 1.36 (base 16.0%), validation lift 1.60 (base 7.6%)
+T:trend + T:high: discovery lift 1.45 (base 16.0%), validation lift 1.31 (base 7.6%)
+T:mom + F:qpbt: discovery lift 1.22 (base 16.0%), validation lift 1.75 (base 7.6%)
+
+=== the ten largest winners of each start year (first month), traits ON ===
+2021-01-01: JSWENERGY 346.5% [vol,val]; KPITTECH 318.1% [trend,high,ind]; ADANIENT 247.6% [trend,mom,high,ind,qpbt]; PERSISTENT 218.2% [trend,mom,high,ind,vol,qrev]; TATAELXSI 217.8% [trend,mom,high,ind,qrev,qpbt]; ECLERX 214.8% [trend,high,ind,val]; CDSL 191.7% [trend,mom,high,qrev,qpbt]; TATAPOWER 185.6% [trend,high,qrev]; DEEPAKFERT 163.2% [mom,val,qrev,qpbt]; BALRAMCHIN 150.5% [val,qrev]
+2022-01-03: ADANIPOWER 193.1% [mom,ind]; MAZDOCK 189.7% [high,ind,val,qrev]; KARURVYSYA 143.0% [val,qpbt]; APARINDS 134.0% [trend,mom,high,ind,val,qrev]; VBL 124.0% [vol,qpbt]; ADANIENT 122.9% [trend,mom,high,qrev]; HSCL 122.3% [ind,qrev]; GESHIP 120.6% [val]; RVNL 104.1% [val]; HAL 103.4% [ind,vol,val]
+2023-01-02: BSE 295.4% [ind]; RECLTD 241.2% [trend,high,ind,vol,val]; APARINDS 237.1% [trend,mom,high,qrev,qpbt]; JBMA 232.9% [trend,qrev]; IRCON 186.9% [trend,mom,high,ind,val,qrev]; GMDCLTD 185.6% [mom,ind,val,qpbt]; CYIENT 181.5% [vol]; ACE 179.8% [trend,mom,ind,qrev,qpbt]; ANANTRAJ 178.9% [trend,mom,high,qrev,qpbt]; NLCINDIA 178.7% [trend,mom,high,val]
+2024-01-01: MOTILALOFS 217.9% [trend,mom,val,qrev]; ANANTRAJ 185.6% [trend,mom,ind,qrev,qpbt]; OFSS 183.2% [high,vol,val]; NEULANDLAB 161.3% [trend,mom,qrev,qpbt]; BSE 144.5% [trend,mom,qrev,qpbt]; TRENT 144.4% [trend,mom,vol,qrev,qpbt]; AMBER 142.9% [qrev]; CHOICEIN 142.1% [mom,high,vol,qrev,qpbt]; BLUESTARCO 141.1% [mom,vol,qrev,qpbt]; RVNL 137.6% [trend,mom,ind]
+2025-01-01: HINDCOPPER 117.0% [qrev,qpbt]; RBLBANK 101.6% [ind,val,qpbt]; ABCAPITAL 96.4% [ind,val,qrev,qpbt]; GMDCLTD 89.6% [val,qrev,qpbt]; CARTRADE 81.6% [trend,mom,high,ind,qpbt]; LAURUSLABS 80.5% [trend,high,ind,vol]; NAVINFLUOR 78.8% [ind,vol]; AUBANK 75.0% [vol,val,qpbt]; MUTHOOTFIN 69.3% [trend,high,vol,val,qrev]; SHRIRAMFIN 65.1% [mom,vol,val]
