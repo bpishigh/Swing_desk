@@ -1,7 +1,7 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 90.22277225428816,
+ "cash": 88.21746897747015,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
@@ -21,7 +21,7 @@
    "sh": 0.002466007416563659,
    "entry": 809,
    "entryDate": "2026-12-03",
-   "high": 854.5,
+   "high": 913.7,
    "stop": 0.35
   },
   "SANGAMIND": {
@@ -37,6 +37,13 @@
    "entryDate": "2026-12-08",
    "high": 228,
    "stop": 0.35
+  },
+  "BAJFINANCE": {
+   "sh": 0.0018034180144897143,
+   "entry": 1110,
+   "entryDate": "2026-12-15",
+   "high": 1110,
+   "stop": 0.35
   }
  },
  "lastValue": {
@@ -44,19 +51,10 @@
   "DBOL": 52918372.149500005,
   "RKFORGE": 786984308.4799999,
   "SANGAMIND": 91876104.8475,
-  "UDS": 33286839.496999998
+  "UDS": 33286839.496999998,
+  "BAJFINANCE": 8505825212.0725
  },
- "pending": {
-  "signalDate": "2026-12-14",
-  "buys": [
-   {
-    "sym": "BAJFINANCE",
-    "value": 8505825212.0725,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -107,17 +105,23 @@
    "v": 100.1911,
    "vs": 100.1811,
    "x": 0.0995
+  },
+  {
+   "d": "2026-12-15",
+   "v": 100.3361,
+   "vs": 100.3241,
+   "x": 0.1208
   }
  ],
  "skipped": [],
- "slipCum": 0.010001357938182949,
+ "slipCum": 0.012006661215000963,
  "cashDays": {
   "credited": 8,
-  "missing": 0
+  "missing": 1
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-14",
- "lastStep": "2026-12-14",
+ "lastStep": "2026-12-15",
  "weight": 0.02,
  "lastNavDate": "2026-12-13",
  "signalLog": [
@@ -393,9 +397,37 @@
    "ret126": 0.268,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "ARIS",
+   "ret126": 0.736,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "RKFORGE",
+   "ret126": 0.543,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "DBOL",
+   "ret126": 0.37,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "SANGAMIND",
+   "ret126": 0.341,
+   "taken": false,
+   "why": "already held"
   }
  ],
  "costs": {
-  "2026-12": 0.034005431752731796
+  "2026-12": 0.03751471248716332
  }
 }

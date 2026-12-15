@@ -692,7 +692,11 @@
    "limit": 1546.27,
    "basis": 1530.96,
    "width": 7.97,
-   "room": 2.19
+   "room": 2.19,
+   "exit": "2026-12-15",
+   "net": 0.0096,
+   "mkt": 0.0048,
+   "done": true
   },
   "GESHIP|4|2026-11-13": {
    "sym": "GESHIP",
@@ -705,7 +709,11 @@
    "limit": 1546.27,
    "basis": 1530.96,
    "width": 7.97,
-   "room": 2.19
+   "room": 2.19,
+   "exit": "2026-12-15",
+   "net": 0.0096,
+   "mkt": 0.0048,
+   "done": true
   },
   "AARTIPHARM|2|2026-11-18": {
    "sym": "AARTIPHARM",
@@ -2110,6 +2118,32 @@
    "basis": 289.88,
    "width": 5.46,
    "room": 0.12
+  },
+  "COHANCE|2|2026-12-15": {
+   "sym": "COHANCE",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-15",
+   "trigger": 553.45,
+   "stop": 512.57,
+   "limit": 558.98,
+   "basis": 553.45,
+   "width": 7.39,
+   "room": 0.78
+  },
+  "FILATEX|2|2026-12-15": {
+   "sym": "FILATEX",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-15",
+   "trigger": 114.48,
+   "stop": 105.12,
+   "limit": 115.62,
+   "basis": 114.48,
+   "width": 8.17,
+   "room": 0.91
   }
  },
  "lastLogged": {
@@ -2252,7 +2286,9 @@
   "MENONBE|2": "2026-12-11",
   "EMCURE|2": "2026-12-14",
   "GABRIEL|4": "2026-12-14",
-  "MANOMAY|2": "2026-12-14"
+  "MANOMAY|2": "2026-12-14",
+  "COHANCE|2": "2026-12-15",
+  "FILATEX|2": "2026-12-15"
  },
  "summary": {
   "updated": "2026-12-15",
@@ -2327,14 +2363,14 @@
      "excess": 0.0659
     },
     "others": {
-     "matured": 16,
+     "matured": 18,
      "open": 63,
-     "meanNet": 0.0365,
-     "win": 0.688,
-     "excess": -0.0211
+     "meanNet": 0.0335,
+     "win": 0.722,
+     "excess": -0.0182
     },
-    "diffNet": 0.0712,
-    "diffWin": 0.235,
+    "diffNet": 0.0742,
+    "diffWin": 0.201,
     "t": null
    }
   ]

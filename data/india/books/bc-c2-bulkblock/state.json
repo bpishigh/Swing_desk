@@ -91,24 +91,30 @@
    "v": 100.4813,
    "vs": 100.4713,
    "x": 0.1015
+  },
+  {
+   "d": "2026-12-15",
+   "v": 100.4431,
+   "vs": 100.4331,
+   "x": 0.1012
   }
  ],
  "skipped": [],
  "slipCum": 0.01,
  "cashDays": {
   "credited": 10,
-  "missing": 1
+  "missing": 2
  },
  "started": "2026-11-30",
  "lastSignal": "2026-11-27",
- "lastStep": "2026-12-14",
+ "lastStep": "2026-12-15",
  "lastNavDate": "2026-12-13",
  "dealCounts": {
   "kept": 2,
-  "roundTrip": 167,
+  "roundTrip": 175,
   "keyword": 4,
   "promoter": 3,
-  "small": 63
+  "small": 64
  },
  "signalLog": [
   {
@@ -4772,9 +4778,177 @@
    "gap": null,
    "taken": false,
    "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "SWIGGY",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "kind": "bulk",
+   "value": 3171325089,
+   "price": 206.19,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "POONAWALLA",
+   "client": "SAGEONE INVESTMENT MANAGERS LLP",
+   "kind": "block",
+   "value": 999999990,
+   "price": 505,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "POONAWALLA",
+   "client": "BUOYANT CAPITAL PRIVATE LIMITED",
+   "kind": "block",
+   "value": 707000000,
+   "price": 505,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "BALUFORGE",
+   "client": "MORGAN STANLEY ASIA SINGAPORE PTE",
+   "kind": "bulk",
+   "value": 622500000,
+   "price": 518.75,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "POONAWALLA",
+   "client": "KOTAK MAHINDRA MUTUAL FUND",
+   "kind": "block",
+   "value": 518000215,
+   "price": 505,
+   "buyer": "fund",
+   "promoterTag": false,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "BALUFORGE",
+   "client": "ARTHKUMBH VENTURES LLP",
+   "kind": "bulk",
+   "value": 335045566,
+   "price": 522.94,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "POONAWALLA",
+   "client": "SAGEONE-FLAGSHIP GROWTH OE FUND",
+   "kind": "block",
+   "value": 299999795,
+   "price": 505,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "SHALPAINTS",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 248774024,
+   "price": 140.35,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "RATNAVEER",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 218812173,
+   "price": 495.53,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "HUBTOWN",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 173063127,
+   "price": 240.25,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "SHALPAINTS",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 155537603,
+   "price": 140.49,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-14",
+   "sym": "SHALPAINTS",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 131896692,
+   "price": 140.64,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
   }
  ],
- "dealsMissing": 15,
+ "dealsMissing": 16,
  "dealsMissingDates": [
   "2026-11-19",
   "2026-11-23",
@@ -4790,7 +4964,8 @@
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "costs": {
   "2026-11": 0.025

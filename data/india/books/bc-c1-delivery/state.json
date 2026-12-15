@@ -42,7 +42,7 @@
    "sh": 0.00254720591987752,
    "entry": 1959.5,
    "entryDate": "2026-12-01",
-   "high": 2035,
+   "high": 2061,
    "stop": 0.10683792690233672
   },
   "PNB": {
@@ -96,7 +96,12 @@
   "BANKBARODA": 3343660227.22
  },
  "pending": null,
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "ABDL",
+   "on": "2026-12-15"
+  }
+ ],
  "closed": [
   {
    "sym": "FEDERALBNK",
@@ -168,17 +173,23 @@
    "v": 98.2497,
    "vs": 98.1851,
    "x": 0.5449
+  },
+  {
+   "d": "2026-12-15",
+   "v": 98.2209,
+   "vs": 98.1563,
+   "x": 0.5447
   }
  ],
  "skipped": [],
  "slipCum": 0.0646083234126984,
  "cashDays": {
   "credited": 9,
-  "missing": 1
+  "missing": 2
  },
  "started": "2026-12-01",
  "lastSignal": "2026-11-30",
- "lastStep": "2026-12-14",
+ "lastStep": "2026-12-15",
  "lastNavDate": "2026-12-13",
  "signalLog": [
   {
@@ -297,6 +308,17 @@
    "tags": [],
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "YATRA",
+   "ratio": 1.8,
+   "reaction": 0.0351,
+   "tags": [
+    "expiry"
+   ],
+   "taken": false,
+   "why": "stop too wide"
   }
  ],
  "costs": {

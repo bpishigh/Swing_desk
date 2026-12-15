@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 5.617701760959468,
+  "cash": 10.097960025479496,
   "shares": {
    "CUPID": 0.011985602868982911,
    "TFCILTD": 0.0211751180779131,
@@ -10,10 +10,8 @@
    "DIVISLAB": 0.000428395909368542,
    "ATHERENERG": 0.0026589033065360043,
    "WELSPUNLIV": 0.009164599106541636,
-   "WELCORP": 0.0013816481251185458,
    "SAILIFE": 0.0009473907665336172,
    "SONACOMS": 0.0026049409941499503,
-   "SKYGOLD": 0.0016947411579436534,
    "PVRINOX": 0.0009254350228922561,
    "LENSKART": 0.005129711581423264,
    "NAVINFLUOR": 0.00025453242386694975,
@@ -571,10 +569,8 @@
    "DIVISLAB": 9965,
    "ATHERENERG": 1774.6,
    "WELSPUNLIV": 283,
-   "WELCORP": 2375,
    "SAILIFE": 1860.4,
    "SONACOMS": 909.7,
-   "SKYGOLD": 950,
    "PVRINOX": 1520,
    "LENSKART": 730,
    "NAVINFLUOR": 10563,
@@ -597,31 +593,29 @@
   "high": {
    "CUPID": 470.1,
    "TFCILTD": 176.67,
-   "LAURUSLABS": 2775,
-   "DIVISLAB": 12895,
-   "ATHERENERG": 2035,
+   "LAURUSLABS": 2826.5,
+   "DIVISLAB": 12920,
+   "ATHERENERG": 2061,
    "WELSPUNLIV": 291.9,
-   "WELCORP": 2391.4,
-   "SAILIFE": 2031.9,
-   "SONACOMS": 983.8,
-   "SKYGOLD": 950.4,
+   "SAILIFE": 2076.3,
+   "SONACOMS": 999,
    "PVRINOX": 1714.4,
    "LENSKART": 730,
-   "NAVINFLUOR": 11726,
-   "BOSCHLTD": 57700,
+   "NAVINFLUOR": 11776,
+   "BOSCHLTD": 58000,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
-   "AUROPHARMA": 1915,
+   "AUROPHARMA": 1917.1,
    "INDHOTEL": 921,
    "SYRMA": 1667,
    "KALYANKJIL": 710.95,
-   "GLENMARK": 3058,
+   "GLENMARK": 3083.1,
    "KOTAKBANK": 529.95,
    "PNB": 153.52,
    "PAYTM": 1784,
    "NYKAA": 381.4,
-   "ETERNAL": 408,
-   "STYLEBAAZA": 649.5,
+   "ETERNAL": 408.6,
+   "STYLEBAAZA": 695.2,
    "COFORGE": 2286.5
   },
   "startedFill": "2026-11-03"
@@ -831,6 +825,10 @@
   {
    "d": "2026-12-14",
    "v": 105.6522
+  },
+  {
+   "d": "2026-12-15",
+   "v": 106.3242
   }
  ],
  "monthly": {
@@ -839,8 +837,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-14",
-   "v": 105.6522
+   "d": "2026-12-15",
+   "v": 106.3242
   }
  },
  "stops": [
@@ -939,18 +937,25 @@
    "entry": 337,
    "price": 348,
    "ret": 0.0326
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "WELCORP",
-   "on": "2026-12-14"
+   "signalDate": "2026-12-14",
+   "fillDate": "2026-12-15",
+   "entry": 2375,
+   "price": 2180,
+   "ret": -0.0821
   },
   {
    "sym": "SKYGOLD",
-   "on": "2026-12-14"
+   "signalDate": "2026-12-14",
+   "fillDate": "2026-12-15",
+   "entry": 950,
+   "price": 871,
+   "ret": -0.0832
   }
  ],
- "stopChecked": "2026-12-14",
+ "stopQueue": [],
+ "stopChecked": "2026-12-15",
  "gone": []
 }

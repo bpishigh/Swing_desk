@@ -6070,7 +6070,11 @@
    "run": -0.0075,
    "rea": 0.0073,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.0782,
+   "m": 0.0059,
+   "done": true
   },
   "BELRISE|2026-11-13": {
    "s": "BELRISE",
@@ -6080,7 +6084,11 @@
    "run": -0.0505,
    "rea": 0.0951,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.029,
+   "m": 0.0059,
+   "done": true
   },
   "BBOX|2026-11-13": {
    "s": "BBOX",
@@ -6090,7 +6098,11 @@
    "run": 0.0147,
    "rea": 0.0309,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.1336,
+   "m": 0.0059,
+   "done": true
   },
   "DEEPAKFERT|2026-11-13": {
    "s": "DEEPAKFERT",
@@ -6100,7 +6112,11 @@
    "run": 0.0088,
    "rea": 0.0867,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.0407,
+   "m": 0.0059,
+   "done": true
   },
   "EIDPARRY|2026-11-13": {
    "s": "EIDPARRY",
@@ -6110,7 +6126,11 @@
    "run": 0.0056,
    "rea": -0.0215,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.0082,
+   "m": 0.0059,
+   "done": true
   },
   "EICHERMOT|2026-11-13": {
    "s": "EICHERMOT",
@@ -6120,7 +6140,11 @@
    "run": -0.0401,
    "rea": 0.018,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.1133,
+   "m": 0.0059,
+   "done": true
   },
   "FACT|2026-11-13": {
    "s": "FACT",
@@ -6130,7 +6154,11 @@
    "run": 0.1065,
    "rea": 0.0015,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.0122,
+   "m": 0.0059,
+   "done": true
   },
   "GILLETTE|2026-11-13": {
    "s": "GILLETTE",
@@ -6140,7 +6168,11 @@
    "run": -0.0463,
    "rea": -0.0399,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.0589,
+   "m": 0.0059,
+   "done": true
   },
   "GPIL|2026-11-13": {
    "s": "GPIL",
@@ -6150,7 +6182,11 @@
    "run": 0.0743,
    "rea": 0.0184,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.0546,
+   "m": 0.0059,
+   "done": true
   },
   "GODREJIND|2026-11-13": {
    "s": "GODREJIND",
@@ -6160,7 +6196,11 @@
    "run": 0.0733,
    "rea": 0.0178,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.0072,
+   "m": 0.0059,
+   "done": true
   },
   "GRASIM|2026-11-13": {
    "s": "GRASIM",
@@ -6170,7 +6210,11 @@
    "run": -0.0001,
    "rea": 0.0016,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.0195,
+   "m": 0.0059,
+   "done": true
   },
   "ITI|2026-11-13": {
    "s": "ITI",
@@ -6180,7 +6224,11 @@
    "run": 0.062,
    "rea": 0.0286,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-15",
+   "r": -0.0089,
+   "m": 0.0059,
+   "done": true
   },
   "INOXWIND|2026-11-13": {
    "s": "INOXWIND",
@@ -6190,7 +6238,11 @@
    "run": 0.0363,
    "rea": -0.0805,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.158,
+   "m": 0.0059,
+   "done": true
   },
   "JWL|2026-11-13": {
    "s": "JWL",
@@ -6200,7 +6252,11 @@
    "run": 0.0952,
    "rea": -0.0273,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.0223,
+   "m": 0.0059,
+   "done": true
   },
   "NATCOPHARM|2026-11-13": {
    "s": "NATCOPHARM",
@@ -6210,7 +6266,11 @@
    "run": -0.0543,
    "rea": 0.0359,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.009,
+   "m": 0.0059,
+   "done": true
   },
   "PFOCUS|2026-11-13": {
    "s": "PFOCUS",
@@ -6220,7 +6280,11 @@
    "run": -0.1464,
    "rea": -0.0152,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.0991,
+   "m": 0.0059,
+   "done": true
   },
   "RHIM|2026-11-13": {
    "s": "RHIM",
@@ -6230,7 +6294,11 @@
    "run": -0.0468,
    "rea": -0.0817,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": 0.0574,
+   "m": 0.0059,
+   "done": true
   },
   "RVNL|2026-11-13": {
    "s": "RVNL",
@@ -6240,7 +6308,11 @@
    "run": 0.0415,
    "rea": -0.0424,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.054,
+   "m": 0.0059,
+   "done": true
   },
   "TMPV|2026-11-13": {
    "s": "TMPV",
@@ -6250,7 +6322,11 @@
    "run": 0.0535,
    "rea": -0.1059,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.003,
+   "m": 0.0059,
+   "done": true
   },
   "USHAMART|2026-11-13": {
    "s": "USHAMART",
@@ -6260,7 +6336,11 @@
    "run": -0.021,
    "rea": -0.0271,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.0881,
+   "m": 0.0059,
+   "done": true
   },
   "ZFCVINDIA|2026-11-13": {
    "s": "ZFCVINDIA",
@@ -6270,7 +6350,11 @@
    "run": 0.0291,
    "rea": -0.0346,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-15",
+   "r": -0.0647,
+   "m": 0.0059,
+   "done": true
   },
   "ASHOKLEY|2026-11-14": {
    "s": "ASHOKLEY",
@@ -6349,27 +6433,27 @@
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 56,
-    "open": 2,
-    "meanNet": 0.0428,
-    "win": 0.696,
-    "market": 0.052
+    "matured": 57,
+    "open": 1,
+    "meanNet": 0.0418,
+    "win": 0.684,
+    "market": 0.0512
    },
    {
     "group": "ran up, any reaction",
-    "matured": 162,
-    "open": 13,
-    "meanNet": 0.0442,
-    "win": 0.691,
-    "market": 0.0462
+    "matured": 171,
+    "open": 4,
+    "meanNet": 0.0397,
+    "win": 0.667,
+    "market": 0.0441
    },
    {
     "group": "all results stocks",
-    "matured": 433,
-    "open": 28,
-    "meanNet": 0.0426,
-    "win": 0.654,
-    "market": 0.0469
+    "matured": 454,
+    "open": 7,
+    "meanNet": 0.0404,
+    "win": 0.645,
+    "market": 0.045
    }
   ]
  }

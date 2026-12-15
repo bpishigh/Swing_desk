@@ -1,23 +1,8 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "source": "NSE event calendar",
  "dates": {
   "FREDUN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "LAURUSLABS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SBC": {
-   "date": "2029-05-29",
-   "sessions": 640,
-   "inWindow": false
-  },
-  "DIVISLAB": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -27,7 +12,22 @@
    "sessions": null,
    "inWindow": null
   },
+  "LAURUSLABS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "RUBICON": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "MENONBE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "DIVISLAB": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -37,17 +37,17 @@
    "sessions": null,
    "inWindow": null
   },
-  "RKFORGE": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
+  "SBC": {
+   "date": "2029-05-29",
+   "sessions": 639,
+   "inWindow": false
   },
   "NITINSPIN": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "ICIL": {
+  "WELSPUNLIV": {
    "date": null,
    "sessions": null,
    "inWindow": null
