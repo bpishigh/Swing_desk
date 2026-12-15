@@ -1,13 +1,34 @@
 {
- "ts": "2026-12-15T14:08:25.368Z",
+ "ts": "2026-12-15T15:07:54.700Z",
  "date": "2026-12-15",
- "status": "fetch error",
- "fetched": [],
+ "status": "written",
+ "fetched": [
+  "2026-12-15"
+ ],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 0,
- "stocks": 0,
+ "sessionsStored": 286,
+ "stocks": 2974,
  "flags": [
-  "2026-12-15: nsearchives.nseindia.com 403"
- ]
+  "circular list not refreshed: fetch failed (using the stored circulars)",
+  "2456 of 2974 stocks have a 200 SMA; 2798 have a warm EMA",
+  "corporate actions: 104 breaks adjusted (5 approximate, 7 derived from a published average), 2 accepted as real moves, 0 unresolved (averages omitted), 1 older than the averages now reach",
+  "NSE circulars: 50 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
+ ],
+ "circulars": {
+  "checked": 0,
+  "newlyRead": 0,
+  "unreadable": [],
+  "errors": 0,
+  "problem": "circular list not refreshed: fetch failed (using the stored circulars)"
+ },
+ "derivation": {
+  "tried": 1,
+  "derived": [],
+  "failed": [
+   "DCMSRIND 2025-12-26: Dhan page not found"
+  ]
+ },
+ "circularProblems": [],
+ "newUnresolved": []
 }
