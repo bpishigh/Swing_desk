@@ -39,7 +39,23 @@
    "recDate": "2026-12-11",
    "subject": "Merger / Demerger",
    "firstSeen": "2026-12-10"
+  },
+  "CHOICEIN|bonus|2026-12-18": {
+   "symbol": "CHOICEIN",
+   "type": "bonus",
+   "exDate": "2026-12-18",
+   "recDate": "2026-12-18",
+   "subject": "Bonus 1:1",
+   "firstSeen": "2026-12-15"
+  },
+  "BOSCHLTD|split|2026-12-23": {
+   "symbol": "BOSCHLTD",
+   "type": "split",
+   "exDate": "2026-12-23",
+   "recDate": "2026-12-23",
+   "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+   "firstSeen": "2026-12-15"
   }
  },
- "asOf": "2026-12-11"
+ "asOf": "2026-12-15"
 }
