@@ -1,36 +1,13 @@
 {
- "ts": "2026-12-14T14:07:58.904Z",
- "date": "2026-12-14",
- "status": "written",
- "fetched": [
-  "2026-12-14"
- ],
+ "ts": "2026-12-15T14:08:25.368Z",
+ "date": "2026-12-15",
+ "status": "fetch error",
+ "fetched": [],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 285,
- "stocks": 2974,
+ "sessionsStored": 0,
+ "stocks": 0,
  "flags": [
-  "circular list not refreshed: fetch failed (using the stored circulars)",
-  "2457 of 2974 stocks have a 200 SMA; 2790 have a warm EMA",
-  "corporate actions: 105 breaks adjusted (5 approximate, 7 derived from a published average), 2 accepted as real moves, 0 unresolved (averages omitted), 1 older than the averages now reach",
-  "NSE circulars: 50 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
- ],
- "circulars": {
-  "checked": 0,
-  "newlyRead": 0,
-  "unreadable": [],
-  "errors": 0,
-  "problem": "circular list not refreshed: fetch failed (using the stored circulars)"
- },
- "derivation": {
-  "tried": 2,
-  "derived": [
-   "KAPSTON 2026-12-10 0.2006 (EMA worst 1.37%)"
-  ],
-  "failed": [
-   "DCMSRIND 2025-12-26: Dhan page not found"
-  ]
- },
- "circularProblems": [],
- "newUnresolved": []
+  "2026-12-15: nsearchives.nseindia.com 403"
+ ]
 }
