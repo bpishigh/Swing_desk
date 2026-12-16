@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "startDate": "2026-10-15",
  "version": "PAPER-1",
  "official": {
@@ -12,25 +12,59 @@
   "winRate": 1
  },
  "capwaived": {
-  "orders": 35,
+  "orders": 37,
   "open": 2,
-  "pending": 0,
+  "pending": 2,
   "notFilled": 18,
   "closed": 15,
   "meanR": -0.5328810255438635,
   "winRate": 0.3333333333333333
  },
  "comparator": {
-  "orders": 24,
+  "orders": 25,
   "open": 2,
-  "pending": 0,
+  "pending": 1,
   "notFilled": 3,
   "closed": 19,
   "meanR": -0.6716412795404049,
   "winRate": 0.2631578947368421
  },
  "light": "red",
- "newOrdersTonight": [],
+ "newOrdersTonight": [
+  {
+   "stream": "capwaived",
+   "sym": "ANET",
+   "setup": "4",
+   "trigger": 196.66,
+   "stop": 180.76,
+   "tags": [
+    "over cap",
+    "room fail"
+   ]
+  },
+  {
+   "stream": "comparator",
+   "sym": "ANET",
+   "setup": "4",
+   "trigger": 190.48,
+   "stop": 174.58,
+   "tags": [
+    "over cap",
+    "room fail"
+   ]
+  },
+  {
+   "stream": "capwaived",
+   "sym": "EAT",
+   "setup": "4",
+   "trigger": 220.19,
+   "stop": 196.76,
+   "tags": [
+    "over cap",
+    "room fail"
+   ]
+  }
+ ],
  "open": [
   {
    "stream": "comparator",

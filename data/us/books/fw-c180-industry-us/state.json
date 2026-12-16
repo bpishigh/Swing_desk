@@ -1,7 +1,7 @@
 {
  "id": "fw-c180-industry-us",
  "startAfter": "2026-11-12",
- "cash": -0.000885430810888616,
+ "cash": -0.0008855387842569438,
  "pos": {
   "VLO": {
    "sh": 0.01336204590444599,
@@ -168,7 +168,12 @@
   "WDC": 2219431792.7799997
  },
  "pending": null,
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "AAOI",
+   "on": "2026-12-15"
+  }
+ ],
  "closed": [
   {
    "sym": "AAOI",
@@ -312,17 +317,23 @@
    "v": 92.2691,
    "vs": 92.1482,
    "x": 1
+  },
+  {
+   "d": "2026-12-15",
+   "v": 91.1839,
+   "vs": 91.063,
+   "x": 1
   }
  ],
  "skipped": [],
  "slipCum": 0.12094497836716166,
  "cashDays": {
-  "credited": 19,
+  "credited": 20,
   "missing": 0
  },
  "started": "2026-11-16",
  "lastSignal": "2026-12-01",
- "lastStep": "2026-12-14",
+ "lastStep": "2026-12-15",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -333,6 +344,11 @@
    "date": "2026-12-08",
    "ratio": 0.6811,
    "move": -0.3189
+  },
+  "ABSI": {
+   "date": "2026-12-15",
+   "ratio": 0.6668,
+   "move": -0.3332
   }
  },
  "gaps": [
@@ -362,6 +378,13 @@
    "sym": "COGT",
    "kind": "blocked",
    "move": -0.3189,
+   "state": "blocked"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "ABSI",
+   "kind": "blocked",
+   "move": -0.3332,
    "state": "blocked"
   }
  ],

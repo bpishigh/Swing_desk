@@ -47,7 +47,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-14",
+ "lastStep": "2026-12-15",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -58,6 +58,11 @@
    "date": "2026-12-08",
    "ratio": 0.6811,
    "move": -0.3189
+  },
+  "ABSI": {
+   "date": "2026-12-15",
+   "ratio": 0.6668,
+   "move": -0.3332
   }
  },
  "gaps": [
@@ -73,6 +78,13 @@
    "sym": "COGT",
    "kind": "blocked",
    "move": -0.3189,
+   "state": "blocked"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "ABSI",
+   "kind": "blocked",
+   "move": -0.3332,
    "state": "blocked"
   }
  ],
@@ -453,6 +465,14 @@
    "reaction": -0.0189,
    "taken": false,
    "why": "reaction below 2%"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "ORCL",
+   "runUp": -0.1379,
+   "reaction": 0.1113,
+   "taken": false,
+   "why": "run-up below the cut"
   }
  ]
 }

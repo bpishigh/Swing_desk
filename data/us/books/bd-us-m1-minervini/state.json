@@ -1,7 +1,7 @@
 {
  "id": "bd-us-m1-minervini",
  "startAfter": "2026-11-15",
- "cash": 0.7075055416485098,
+ "cash": 0.7075918180187275,
  "pos": {
   "LLY": {
    "sh": 0.0007055109657873086,
@@ -1152,17 +1152,23 @@
    "v": 96.124,
    "vs": 95.9778,
    "x": 0.9926
+  },
+  {
+   "d": "2026-12-15",
+   "v": 95.0992,
+   "vs": 94.953,
+   "x": 0.9926
   }
  ],
  "skipped": [],
  "slipCum": 0.14620230465840997,
  "cashDays": {
-  "credited": 18,
+  "credited": 19,
   "missing": 0
  },
  "started": "2026-11-17",
  "lastSignal": "2026-12-01",
- "lastStep": "2026-12-14",
+ "lastStep": "2026-12-15",
  "weight": 0.01,
  "blocks": {
   "AI": {
@@ -1174,6 +1180,11 @@
    "date": "2026-12-08",
    "ratio": 0.6811,
    "move": -0.3189
+  },
+  "ABSI": {
+   "date": "2026-12-15",
+   "ratio": 0.6668,
+   "move": -0.3332
   }
  },
  "gaps": [
@@ -1196,6 +1207,13 @@
    "sym": "COGT",
    "kind": "blocked",
    "move": -0.3189,
+   "state": "blocked"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "ABSI",
+   "kind": "blocked",
+   "move": -0.3332,
    "state": "blocked"
   }
  ],
