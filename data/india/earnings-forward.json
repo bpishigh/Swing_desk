@@ -6364,7 +6364,11 @@
    "run": 0.1064,
    "rea": -0.0462,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-16",
+   "r": -0.0695,
+   "m": -0.002,
+   "done": true
   },
   "FIRSTCRY|2026-11-14": {
    "s": "FIRSTCRY",
@@ -6374,7 +6378,11 @@
    "run": -0.0934,
    "rea": 0.121,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-16",
+   "r": -0.1077,
+   "m": -0.002,
+   "done": true
   },
   "KAYNES|2026-11-14": {
    "s": "KAYNES",
@@ -6384,7 +6392,11 @@
    "run": 0.0156,
    "rea": -0.1615,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-16",
+   "r": -0.0885,
+   "m": -0.002,
+   "done": true
   },
   "PTCIL|2026-11-14": {
    "s": "PTCIL",
@@ -6394,7 +6406,11 @@
    "run": -0.074,
    "rea": -0.0118,
    "top": false,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-16",
+   "r": 0.0549,
+   "m": -0.002,
+   "done": true
   },
   "PATANJALI|2026-11-14": {
    "s": "PATANJALI",
@@ -6404,7 +6420,11 @@
    "run": 0.0509,
    "rea": -0.0332,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-16",
+   "r": -0.1848,
+   "m": -0.002,
+   "done": true
   },
   "SAMMAANCAP|2026-11-14": {
    "s": "SAMMAANCAP",
@@ -6414,7 +6434,11 @@
    "run": 0.0748,
    "rea": -0.04,
    "top": true,
-   "signal": false
+   "signal": false,
+   "exit": "2026-12-16",
+   "r": -0.0208,
+   "m": -0.002,
+   "done": true
   },
   "ENRIN|2026-11-25": {
    "s": "ENRIN",
@@ -6428,7 +6452,7 @@
   }
  },
  "summary": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "cut": 0.0226,
   "groups": [
    {
@@ -6441,19 +6465,19 @@
    },
    {
     "group": "ran up, any reaction",
-    "matured": 171,
-    "open": 4,
-    "meanNet": 0.0397,
-    "win": 0.667,
-    "market": 0.0441
+    "matured": 174,
+    "open": 1,
+    "meanNet": 0.0373,
+    "win": 0.655,
+    "market": 0.0433
    },
    {
     "group": "all results stocks",
-    "matured": 454,
-    "open": 7,
-    "meanNet": 0.0404,
-    "win": 0.645,
-    "market": 0.045
+    "matured": 460,
+    "open": 1,
+    "meanNet": 0.0389,
+    "win": 0.639,
+    "market": 0.0444
    }
   ]
  }

@@ -2,11 +2,10 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 0,
+  "cash": 3.4679829237108595,
   "shares": {
    "TFCILTD": 0.02453183984659426,
    "LAURUSLABS": 0.0020373880054490676,
-   "STLTECH": 0.006628625325594086,
    "ATHERENERG": 0.002635577629555341,
    "WELCORP": 0.0016015180827396904,
    "SONACOMS": 0.0030061310965272124,
@@ -246,7 +245,6 @@
   "entry": {
    "TFCILTD": 166.5,
    "LAURUSLABS": 2427,
-   "STLTECH": 736.9,
    "ATHERENERG": 1955,
    "WELCORP": 2218.8,
    "SONACOMS": 939.55,
@@ -278,15 +276,14 @@
   "high": {
    "TFCILTD": 176.67,
    "LAURUSLABS": 2826.5,
-   "STLTECH": 736.9,
    "ATHERENERG": 2061,
    "WELCORP": 2391.4,
    "SONACOMS": 999,
    "SKYGOLD": 1050.05,
-   "PVRINOX": 1714.4,
+   "PVRINOX": 1721.9,
    "LENSKART": 730,
    "NAVINFLUOR": 11776,
-   "BOSCHLTD": 58000,
+   "BOSCHLTD": 58100,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1917.1,
@@ -478,6 +475,10 @@
   {
    "d": "2026-12-15",
    "v": 103.5994
+  },
+  {
+   "d": "2026-12-16",
+   "v": 102.4489
   }
  ],
  "monthly": {
@@ -486,17 +487,21 @@
    "v": 102.9456
   },
   "2026-12": {
-   "d": "2026-12-15",
-   "v": 103.5994
+   "d": "2026-12-16",
+   "v": 102.4489
   }
  },
- "stops": [],
- "stopQueue": [
+ "stops": [
   {
    "sym": "STLTECH",
-   "on": "2026-12-15"
+   "signalDate": "2026-12-15",
+   "fillDate": "2026-12-16",
+   "entry": 736.9,
+   "price": 524.1,
+   "ret": -0.2888
   }
  ],
- "stopChecked": "2026-12-15",
+ "stopQueue": [],
+ "stopChecked": "2026-12-16",
  "gone": []
 }

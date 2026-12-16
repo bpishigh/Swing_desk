@@ -599,23 +599,23 @@
    "WELSPUNLIV": 291.9,
    "SAILIFE": 2076.3,
    "SONACOMS": 999,
-   "PVRINOX": 1714.4,
+   "PVRINOX": 1721.9,
    "LENSKART": 730,
    "NAVINFLUOR": 11776,
-   "BOSCHLTD": 58000,
+   "BOSCHLTD": 58100,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1917.1,
    "INDHOTEL": 921,
    "SYRMA": 1667,
    "KALYANKJIL": 710.95,
-   "GLENMARK": 3083.1,
+   "GLENMARK": 3125.2,
    "KOTAKBANK": 529.95,
    "PNB": 153.52,
    "PAYTM": 1784,
    "NYKAA": 381.4,
    "ETERNAL": 408.6,
-   "STYLEBAAZA": 695.2,
+   "STYLEBAAZA": 719,
    "COFORGE": 2286.5
   },
   "startedFill": "2026-11-03"
@@ -829,6 +829,10 @@
   {
    "d": "2026-12-15",
    "v": 106.3242
+  },
+  {
+   "d": "2026-12-16",
+   "v": 105.4661
   }
  ],
  "monthly": {
@@ -837,8 +841,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-15",
-   "v": 106.3242
+   "d": "2026-12-16",
+   "v": 105.4661
   }
  },
  "stops": [
@@ -956,6 +960,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-15",
+ "stopChecked": "2026-12-16",
  "gone": []
 }

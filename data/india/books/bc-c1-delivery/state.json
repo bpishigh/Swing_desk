@@ -1,7 +1,7 @@
 {
  "id": "bc-c1-delivery",
  "startAfter": "2026-11-15",
- "cash": 44.71569961944983,
+ "cash": 49.367419535507544,
  "pos": {
   "PAYTM": {
    "sh": 0.002750151523499917,
@@ -66,13 +66,6 @@
    "high": 4455,
    "stop": 0.11920108327691264
   },
-  "ABDL": {
-   "sh": 0.005810228331780055,
-   "entry": 858.4,
-   "entryDate": "2026-12-01",
-   "high": 898.1,
-   "stop": 0.10539743144741409
-  },
   "BANKBARODA": {
    "sh": 0.017813169164882226,
    "entry": 280.2,
@@ -96,12 +89,7 @@
   "BANKBARODA": 3343660227.22
  },
  "pending": null,
- "stopQueue": [
-  {
-   "sym": "ABDL",
-   "on": "2026-12-15"
-  }
- ],
+ "stopQueue": [],
  "closed": [
   {
    "sym": "FEDERALBNK",
@@ -110,6 +98,15 @@
    "entry": 378,
    "exit": 349,
    "ret": -0.0767,
+   "why": "stop"
+  },
+  {
+   "sym": "ABDL",
+   "entryDate": "2026-12-01",
+   "exitDate": "2026-12-16",
+   "entry": 858.4,
+   "exit": 799.2,
+   "ret": -0.069,
    "why": "stop"
   }
  ],
@@ -179,18 +176,24 @@
    "v": 98.2209,
    "vs": 98.1563,
    "x": 0.5447
+  },
+  {
+   "d": "2026-12-16",
+   "v": 98.1114,
+   "vs": 98.0422,
+   "x": 0.4968
   }
  ],
  "skipped": [],
- "slipCum": 0.0646083234126984,
+ "slipCum": 0.06925185789545701,
  "cashDays": {
-  "credited": 9,
+  "credited": 10,
   "missing": 2
  },
  "started": "2026-12-01",
  "lastSignal": "2026-11-30",
- "lastStep": "2026-12-15",
- "lastNavDate": "2026-12-13",
+ "lastStep": "2026-12-16",
+ "lastNavDate": "2026-12-15",
  "signalLog": [
   {
    "date": "2026-11-27",
@@ -319,9 +322,20 @@
    ],
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "HUBTOWN",
+   "ratio": 1.55,
+   "reaction": 0.0569,
+   "tags": [
+    "expiry"
+   ],
+   "taken": false,
+   "why": "stop too wide"
   }
  ],
  "costs": {
-  "2026-12": 0.12806456597222224
+  "2026-12": 0.13967340217911878
  }
 }

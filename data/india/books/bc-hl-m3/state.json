@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m3",
  "startAfter": "2026-11-19",
- "cash": 0.08863428831683652,
+ "cash": 0.08866984121286664,
  "pos": {
   "TFCILTD": {
    "sh": 0.01156720741599073,
@@ -49,7 +49,7 @@
    "sh": 0.001383495145631068,
    "entry": 1442,
    "entryDate": "2026-11-23",
-   "high": 1565.4,
+   "high": 1575.8,
    "stop": 0.35
   },
   "SGMART": {
@@ -70,7 +70,7 @@
    "sh": 0.0028663793103448276,
    "entry": 696,
    "entryDate": "2026-11-23",
-   "high": 756.85,
+   "high": 768.75,
    "stop": 0.35
   },
   "ALICON": {
@@ -133,7 +133,7 @@
    "sh": 0.018327571167173942,
    "entry": 108,
    "entryDate": "2026-11-25",
-   "high": 141.14,
+   "high": 147.31,
    "stop": 0.35
   },
   "HMAAGRO": {
@@ -259,7 +259,7 @@
    "sh": 0.001051165149867382,
    "entry": 1900,
    "entryDate": "2026-11-30",
-   "high": 2051.2,
+   "high": 2130.8,
    "stop": 0.35
   },
   "KRISHANA": {
@@ -350,7 +350,7 @@
    "sh": 0.00003773699299007098,
    "entry": 53535,
    "entryDate": "2026-12-01",
-   "high": 58000,
+   "high": 58100,
    "stop": 0.35
   }
  },
@@ -505,132 +505,26 @@
    "v": 103.3556,
    "vs": 103.2556,
    "x": 0.9991
+  },
+  {
+   "d": "2026-12-16",
+   "v": 102.5571,
+   "vs": 102.4571,
+   "x": 0.9991
   }
  ],
  "skipped": [],
  "slipCum": 0.0999784179288875,
  "cashDays": {
-  "credited": 14,
+  "credited": 15,
   "missing": 2
  },
  "started": "2026-11-23",
  "lastSignal": "2026-11-30",
- "lastStep": "2026-12-15",
+ "lastStep": "2026-12-16",
  "weight": 0.02,
- "lastNavDate": "2026-12-13",
+ "lastNavDate": "2026-12-15",
  "signalLog": [
-  {
-   "date": "2026-11-26",
-   "sym": "NECCLTD",
-   "ret126": 0.68,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "MANOMAY",
-   "ret126": 0.549,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "ABDL",
-   "ret126": 0.53,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "ACE",
-   "ret126": 0.463,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "CUPID",
-   "ret126": 2.047,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "FILATEX",
-   "ret126": 1.572,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "SHALPAINTS",
-   "ret126": 1.094,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "WELSPUNLIV",
-   "ret126": 1.057,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "SHREEJISPG",
-   "ret126": 1.016,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "RUBICON",
-   "ret126": 0.912,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "KRISHANA",
-   "ret126": 0.862,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "MBAPL",
-   "ret126": 0.807,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "NECCLTD",
-   "ret126": 0.703,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "SAMBHV",
-   "ret126": 0.659,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "UTTAMSUGAR",
-   "ret126": 0.604,
-   "taken": true,
-   "why": "bought next open"
-  },
-  {
-   "date": "2026-11-27",
-   "sym": "GHCLTEXTIL",
-   "ret126": 0.576,
-   "taken": false,
-   "why": "already held"
-  },
   {
    "date": "2026-11-27",
    "sym": "ABDL",
@@ -3316,6 +3210,118 @@
    "date": "2026-12-15",
    "sym": "ARFIN",
    "ret126": 0.439,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "SHALPAINTS",
+   "ret126": 1.801,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "MENONBE",
+   "ret126": 1.384,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "SBC",
+   "ret126": 1.227,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "STYLEBAAZA",
+   "ret126": 1.16,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "PGIL",
+   "ret126": 0.859,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "PVRINOX",
+   "ret126": 0.824,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "QUICKHEAL",
+   "ret126": 0.732,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "THELEELA",
+   "ret126": 0.678,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "KOPRAN",
+   "ret126": 0.677,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "BAJAJHCARE",
+   "ret126": 0.589,
+   "taken": false,
+   "why": "no slot"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "RUBICON",
+   "ret126": 0.585,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "SANATHAN",
+   "ret126": 0.541,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "NELCAST",
+   "ret126": 0.519,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "BOSCHLTD",
+   "ret126": 0.487,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "BLSE",
+   "ret126": 0.454,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "GLENMARK",
+   "ret126": 0.449,
    "taken": false,
    "why": "no slot"
   }

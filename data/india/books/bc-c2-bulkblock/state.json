@@ -1,7 +1,7 @@
 {
  "id": "bc-c2-bulkblock",
  "startAfter": "2026-11-15",
- "cash": 90.27842788469438,
+ "cash": 90.31464027632406,
  "pos": {
   "SCHAEFFLER": {
    "sh": 0.0013664383561643836,
@@ -97,24 +97,30 @@
    "v": 100.4431,
    "vs": 100.4331,
    "x": 0.1012
+  },
+  {
+   "d": "2026-12-16",
+   "v": 100.3927,
+   "vs": 100.3827,
+   "x": 0.1004
   }
  ],
  "skipped": [],
  "slipCum": 0.01,
  "cashDays": {
-  "credited": 10,
+  "credited": 11,
   "missing": 2
  },
  "started": "2026-11-30",
  "lastSignal": "2026-11-27",
- "lastStep": "2026-12-15",
- "lastNavDate": "2026-12-13",
+ "lastStep": "2026-12-16",
+ "lastNavDate": "2026-12-15",
  "dealCounts": {
   "kept": 2,
-  "roundTrip": 175,
+  "roundTrip": 186,
   "keyword": 4,
   "promoter": 3,
-  "small": 64
+  "small": 65
  },
  "signalLog": [
   {
@@ -4946,9 +4952,191 @@
    "gap": null,
    "taken": false,
    "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "SWIGGY",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "kind": "bulk",
+   "value": 3824389201,
+   "price": 212.21,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "HUBTOWN",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 457401537,
+   "price": 240.32,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "AGIIL",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 337555304,
+   "price": 375.52,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "RATNAVEER",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 223544895,
+   "price": 512.72,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "MANAKCOAT",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "kind": "bulk",
+   "value": 171906801,
+   "price": 195.58,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "SHALPAINTS",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 153844047,
+   "price": 142.2,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "YATRA",
+   "client": "ALPHA ALTERNATIVES FINANCIAL SERVICES PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 153690000,
+   "price": 102.46,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "YATRA",
+   "client": "ALPHA ALTERNATIVES EQUITY ABSOLUTE RETURN FUND",
+   "kind": "bulk",
+   "value": 123936000,
+   "price": 103.28,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "NELCAST",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 122421177,
+   "price": 206.61,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "SHALPAINTS",
+   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 116994101,
+   "price": 141.81,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "MANAKCOAT",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 115721238,
+   "price": 195.68,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "YATRA",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 106189078,
+   "price": 102.5,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 1,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-15",
+   "sym": "NELCAST",
+   "client": "QE SECURITIES LLP",
+   "kind": "bulk",
+   "value": 104821681,
+   "price": 205.69,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 2,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
   }
  ],
- "dealsMissing": 16,
+ "dealsMissing": 17,
  "dealsMissingDates": [
   "2026-11-19",
   "2026-11-23",
@@ -4965,7 +5153,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "costs": {
   "2026-11": 0.025

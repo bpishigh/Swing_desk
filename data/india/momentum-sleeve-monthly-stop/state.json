@@ -2,12 +2,11 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 0,
+  "cash": 3.090683602422414,
   "shares": {
    "CUPID": 0.011879649330298987,
    "TFCILTD": 0.022159186764462366,
    "LAURUSLABS": 0.0020372494719456983,
-   "STLTECH": 0.00590746380564464,
    "DIVISLAB": 0.0004246088606024947,
    "ATHERENERG": 0.002635398421765049,
    "WELSPUNLIV": 0.00959050440597569,
@@ -562,7 +561,6 @@
    "CUPID": 360,
    "TFCILTD": 166.5,
    "LAURUSLABS": 2427,
-   "STLTECH": 736.9,
    "DIVISLAB": 11329,
    "ATHERENERG": 1871.4,
    "WELSPUNLIV": 283,
@@ -594,7 +592,6 @@
    "CUPID": 470.1,
    "TFCILTD": 176.67,
    "LAURUSLABS": 2826.5,
-   "STLTECH": 736.9,
    "DIVISLAB": 12920,
    "ATHERENERG": 2061,
    "WELSPUNLIV": 291.9,
@@ -602,17 +599,17 @@
    "SAILIFE": 2076.3,
    "SONACOMS": 999,
    "SKYGOLD": 1050.05,
-   "PVRINOX": 1714.4,
+   "PVRINOX": 1721.9,
    "LENSKART": 730,
    "NAVINFLUOR": 11776,
-   "BOSCHLTD": 58000,
+   "BOSCHLTD": 58100,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1917.1,
    "INDHOTEL": 921,
    "SYRMA": 1667,
    "KALYANKJIL": 710.95,
-   "GLENMARK": 3083.1,
+   "GLENMARK": 3125.2,
    "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
    "PNB": 153.52,
@@ -797,6 +794,10 @@
   {
    "d": "2026-12-15",
    "v": 104.437
+  },
+  {
+   "d": "2026-12-16",
+   "v": 103.4499
   }
  ],
  "monthly": {
@@ -805,17 +806,21 @@
    "v": 102.3077
   },
   "2026-12": {
-   "d": "2026-12-15",
-   "v": 104.437
+   "d": "2026-12-16",
+   "v": 103.4499
   }
  },
- "stops": [],
- "stopQueue": [
+ "stops": [
   {
    "sym": "STLTECH",
-   "on": "2026-12-15"
+   "signalDate": "2026-12-15",
+   "fillDate": "2026-12-16",
+   "entry": 736.9,
+   "price": 524.1,
+   "ret": -0.2888
   }
  ],
- "stopChecked": "2026-12-15",
+ "stopQueue": [],
+ "stopChecked": "2026-12-16",
  "gone": []
 }

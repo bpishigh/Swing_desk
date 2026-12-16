@@ -1,23 +1,13 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "source": "NSE event calendar",
  "dates": {
-  "FREDUN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "ATHERENERG": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "LAURUSLABS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "RUBICON": {
+  "FREDUN": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -27,10 +17,35 @@
    "sessions": null,
    "inWindow": null
   },
-  "DIVISLAB": {
+  "RUBICON": {
    "date": null,
    "sessions": null,
    "inWindow": null
+  },
+  "SAILIFE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "GLENMARK": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "PVRINOX": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SANATHAN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "BOSCHLTD": {
+   "date": "2027-02-03",
+   "sessions": 34,
+   "inWindow": false
   },
   "SANSERA": {
    "date": null,
@@ -39,20 +54,10 @@
   },
   "SBC": {
    "date": "2029-05-29",
-   "sessions": 639,
+   "sessions": 638,
    "inWindow": false
   },
   "NITINSPIN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "WELSPUNLIV": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PVRINOX": {
    "date": null,
    "sessions": null,
    "inWindow": null

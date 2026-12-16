@@ -2144,6 +2144,45 @@
    "basis": 114.48,
    "width": 8.17,
    "room": 0.91
+  },
+  "APLLTD|2|2026-12-16": {
+   "sym": "APLLTD",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-16",
+   "trigger": 1113.22,
+   "stop": 1005.3,
+   "limit": 1124.35,
+   "basis": 1113.22,
+   "width": 9.69,
+   "room": 0.1
+  },
+  "GABRIEL|2|2026-12-16": {
+   "sym": "GABRIEL",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-16",
+   "trigger": 1505.3,
+   "stop": 1424.98,
+   "limit": 1520.35,
+   "basis": 1505.3,
+   "width": 5.34,
+   "room": 2.3
+  },
+  "ORCHPHARMA|2|2026-12-16": {
+   "sym": "ORCHPHARMA",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-16",
+   "trigger": 1132.96,
+   "stop": 1039.3,
+   "limit": 1144.29,
+   "basis": 1132.96,
+   "width": 8.27,
+   "room": 0.53
   }
  },
  "lastLogged": {
@@ -2288,10 +2327,13 @@
   "GABRIEL|4": "2026-12-14",
   "MANOMAY|2": "2026-12-14",
   "COHANCE|2": "2026-12-15",
-  "FILATEX|2": "2026-12-15"
+  "FILATEX|2": "2026-12-15",
+  "APLLTD|2": "2026-12-16",
+  "GABRIEL|2": "2026-12-16",
+  "ORCHPHARMA|2": "2026-12-16"
  },
  "summary": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -2304,7 +2346,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 26,
+     "open": 27,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
@@ -2344,7 +2386,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 24,
+     "open": 25,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
@@ -2364,7 +2406,7 @@
     },
     "others": {
      "matured": 18,
-     "open": 63,
+     "open": 65,
      "meanNet": 0.0335,
      "win": 0.722,
      "excess": -0.0182

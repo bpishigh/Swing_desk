@@ -1,0 +1,57 @@
+{
+ "signalDate": "2026-12-16",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "ATHERENERG",
+   "setup": "2",
+   "stream": "official",
+   "trigger": 2096.18,
+   "limit": 2117.15,
+   "stop": 1965,
+   "atrPct": 3.09
+  },
+  {
+   "sym": "ATHERENERG",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 2096.18,
+   "limit": 2117.15,
+   "stop": 1965,
+   "atrPct": 3.09
+  },
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1811.91,
+   "limit": 1830.03,
+   "stop": 1674.7,
+   "atrPct": 3.03
+  },
+  {
+   "sym": "PVRINOX",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 1728.55,
+   "limit": 1745.84,
+   "stop": 1633.8,
+   "atrPct": 2.92,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "PVRINOX",
+   "setup": "2",
+   "stream": "comparator",
+   "trigger": 1721.9,
+   "limit": 1739.12,
+   "stop": 1633.8,
+   "atrPct": 2.92,
+   "tags": [
+    "room fail"
+   ]
+  }
+ ]
+}
