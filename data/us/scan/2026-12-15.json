@@ -10,7 +10,7 @@
   "withRs": 1465,
   "rsGate": 299,
   "template": 126,
-  "qualified": 39,
+  "qualified": 35,
   "baseQuality": 1,
   "withSetup": 0
  },
@@ -707,45 +707,6 @@
     "Sector breadth: 45% of the 20 stocks in Computer hardware are above their 50-day.",
     "Watch: a pattern is forming but the stop would be wider than the setup allows."
    ]
-  },
-  {
-   "sym": "EAT",
-   "type": "CS",
-   "group": "Restaurants",
-   "path": "main",
-   "rsPct": 79.03,
-   "close": 206.83,
-   "tags": [
-    "results date not checked",
-    "failed qualification 1 night(s)"
-   ],
-   "clears50M": true,
-   "composite": 47.42,
-   "tightness": 1.08,
-   "distPivot": 10.75,
-   "setup": null,
-   "gb": {
-    "pct": 64.7,
-    "n": 17
-   },
-   "diag": {
-    "rs121": 37.3,
-    "rs6m2w": 50.3,
-    "atr14": 9.95,
-    "sma50": 202.6,
-    "sma200": 181.79,
-    "high52": 254.99,
-    "low52": 124.96,
-    "failingNights": 1
-   },
-   "why": [
-    "Strength: 79th percentile on the weighted four-quarter return (needs 80 or more).",
-    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 18.9% below its 52-week high (limit 25%) and 65.5% above its 52-week low (needs 30%).",
-    "Group: Restaurants ranks 4 of 59 (median strength 74.5); the 4 strongest groups are traded in the red light.",
-    "Sector breadth: 64.7% of the 17 stocks in Restaurants are above their 50-day.",
-    "Kept for now: it failed qualification 1 night(s) and leaves after 2.",
-    "Watch: a pattern is forming but the stop would be wider than the setup allows."
-   ]
   }
  ],
  "noGroup": {
@@ -754,7 +715,7 @@
  "thinGroup": {
   "qualified": 1
  },
- "qualifiedTotal": 39,
+ "qualifiedTotal": 35,
  "notes": [
   "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
