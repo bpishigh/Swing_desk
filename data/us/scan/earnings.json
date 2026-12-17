@@ -29,21 +29,10 @@
    "sessions": null,
    "inWindow": null
   },
-  "SG": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "PANW": {
    "date": null,
    "sessions": null,
    "inWindow": null
-  },
-  "FTNT": {
-   "date": "2027-02-04",
-   "sessions": 35,
-   "inWindow": false,
-   "estimated": true
   },
   "P": {
    "date": null,
@@ -55,6 +44,17 @@
    "sessions": 35,
    "inWindow": false,
    "estimated": true
+  },
+  "BIP": {
+   "date": "2027-02-04",
+   "sessions": 35,
+   "inWindow": false,
+   "estimated": true
+  },
+  "ANET": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
   }
  }
 }
