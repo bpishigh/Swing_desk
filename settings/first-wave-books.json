@@ -234,6 +234,15 @@
       "startAfter": "2026-12-16",
       "comparator": "n500",
       "batch": "A"
+    },
+    {
+      "id": "cm-c293-carmom",
+      "rule": "C-294",
+      "name": "Earnings reaction + momentum (forward test of C-293)",
+      "signal": "carMom",
+      "startAfter": "2026-12-18",
+      "comparator": "n500",
+      "batch": "A"
     }
   ],
   "navFunds": [

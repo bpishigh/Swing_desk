@@ -1021,6 +1021,24 @@
       ],
       "checks": [],
       "stops": {}
+    },
+    {
+      "id": "cm-c293-carmom",
+      "name": "Earnings reaction + momentum (forward test of C-293)",
+      "market": "in",
+      "status": "paper_only",
+      "rule": "C-294",
+      "view": "book_list",
+      "startAfter": "2026-12-18",
+      "dataFile": "data/india/books/cm-c293-carmom/latest.json",
+      "benchmarks": [
+        "nifty200",
+        "nifty500",
+        "monthly-twin",
+        "momentum-fund"
+      ],
+      "checks": [],
+      "stops": {}
     }
   ]
 }
