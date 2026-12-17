@@ -276,25 +276,25 @@
   "high": {
    "TFCILTD": 176.67,
    "LAURUSLABS": 2826.5,
-   "ATHERENERG": 2061,
+   "ATHERENERG": 2175,
    "WELCORP": 2391.4,
-   "SONACOMS": 999,
+   "SONACOMS": 1005,
    "SKYGOLD": 1050.05,
-   "PVRINOX": 1721.9,
+   "PVRINOX": 1740.1,
    "LENSKART": 730,
-   "NAVINFLUOR": 11776,
+   "NAVINFLUOR": 11959,
    "BOSCHLTD": 58100,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1917.1,
    "INDHOTEL": 921,
-   "SYRMA": 1667,
+   "SYRMA": 1680,
    "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
    "NYKAA": 381.4,
    "PAYTM": 1939.9,
    "PNB": 155.33,
-   "ETERNAL": 408.6,
+   "ETERNAL": 412.35,
    "AEGISLOG": 1408.6,
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
@@ -479,6 +479,10 @@
   {
    "d": "2026-12-16",
    "v": 102.4489
+  },
+  {
+   "d": "2026-12-17",
+   "v": 103.6672
   }
  ],
  "monthly": {
@@ -487,8 +491,8 @@
    "v": 102.9456
   },
   "2026-12": {
-   "d": "2026-12-16",
-   "v": 102.4489
+   "d": "2026-12-17",
+   "v": 103.6672
   }
  },
  "stops": [
@@ -502,6 +506,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-16",
+ "stopChecked": "2026-12-17",
  "gone": []
 }

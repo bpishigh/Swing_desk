@@ -1,6 +1,11 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "rows": {
+  "PVRINOX": {
+   "date": "2026-10-28",
+   "move": 0.018,
+   "excess": 0.0087
+  },
   "ATHERENERG": {
    "date": "2026-10-26",
    "move": 0.213,
@@ -16,25 +21,10 @@
    "move": 0.1546,
    "excess": 0.1448
   },
-  "GLENMARK": {
-   "date": "2026-11-05",
-   "move": 0.0341,
-   "excess": 0.0243
-  },
-  "PVRINOX": {
-   "date": "2026-10-28",
-   "move": 0.018,
-   "excess": 0.0087
-  },
-  "BOSCHLTD": {
-   "date": "2026-11-06",
-   "move": -0.0557,
-   "excess": -0.0601
-  },
-  "SANSERA": {
-   "date": "2026-11-05",
-   "move": -0.0244,
-   "excess": -0.0342
+  "SONACOMS": {
+   "date": "2026-10-26",
+   "move": 0.1315,
+   "excess": 0.1086
   }
  }
 }

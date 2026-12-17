@@ -595,26 +595,26 @@
    "TFCILTD": 176.67,
    "LAURUSLABS": 2826.5,
    "DIVISLAB": 12920,
-   "ATHERENERG": 2061,
-   "WELSPUNLIV": 291.9,
-   "SAILIFE": 2076.3,
-   "SONACOMS": 999,
-   "PVRINOX": 1721.9,
+   "ATHERENERG": 2175,
+   "WELSPUNLIV": 292.3,
+   "SAILIFE": 2157,
+   "SONACOMS": 1005,
+   "PVRINOX": 1740.1,
    "LENSKART": 730,
-   "NAVINFLUOR": 11776,
+   "NAVINFLUOR": 11959,
    "BOSCHLTD": 58100,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1917.1,
    "INDHOTEL": 921,
-   "SYRMA": 1667,
+   "SYRMA": 1680,
    "KALYANKJIL": 710.95,
-   "GLENMARK": 3125.2,
+   "GLENMARK": 3291,
    "KOTAKBANK": 529.95,
    "PNB": 153.52,
    "PAYTM": 1784,
    "NYKAA": 381.4,
-   "ETERNAL": 408.6,
+   "ETERNAL": 412.35,
    "STYLEBAAZA": 719,
    "COFORGE": 2286.5
   },
@@ -833,6 +833,10 @@
   {
    "d": "2026-12-16",
    "v": 105.4661
+  },
+  {
+   "d": "2026-12-17",
+   "v": 106.6565
   }
  ],
  "monthly": {
@@ -841,8 +845,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-16",
-   "v": 105.4661
+   "d": "2026-12-17",
+   "v": 106.6565
   }
  },
  "stops": [
@@ -959,7 +963,12 @@
    "ret": -0.0832
   }
  ],
- "stopQueue": [],
- "stopChecked": "2026-12-16",
+ "stopQueue": [
+  {
+   "sym": "CUPID",
+   "on": "2026-12-17"
+  }
+ ],
+ "stopChecked": "2026-12-17",
  "gone": []
 }

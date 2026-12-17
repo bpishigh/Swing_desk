@@ -2,9 +2,8 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 28.880646180650874,
+  "cash": 34.17843083955058,
   "shares": {
-   "LAURUSLABS": 0.001987667428824301,
    "DIVISLAB": 0.0004142748415606278,
    "ATHERENERG": 0.002571258786443303,
    "WELSPUNLIV": 0.0094439879083493,
@@ -559,7 +558,6 @@
    "ASAHIINDIA": 225570332.6
   },
   "entry": {
-   "LAURUSLABS": 2529,
    "DIVISLAB": 9965,
    "ATHERENERG": 1955,
    "WELSPUNLIV": 283,
@@ -583,26 +581,25 @@
    "AEGISLOG": 1280.7
   },
   "high": {
-   "LAURUSLABS": 2826.5,
    "DIVISLAB": 12920,
-   "ATHERENERG": 2061,
-   "WELSPUNLIV": 291.9,
-   "SAILIFE": 2076.3,
-   "SONACOMS": 999,
-   "PVRINOX": 1721.9,
+   "ATHERENERG": 2175,
+   "WELSPUNLIV": 292.3,
+   "SAILIFE": 2157,
+   "SONACOMS": 1005,
+   "PVRINOX": 1740.1,
    "LENSKART": 730,
-   "NAVINFLUOR": 11776,
+   "NAVINFLUOR": 11959,
    "BOSCHLTD": 58100,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
    "AUROPHARMA": 1917.1,
    "INDHOTEL": 921,
-   "SYRMA": 1667,
+   "SYRMA": 1680,
    "KALYANKJIL": 710.95,
-   "GLENMARK": 3125.2,
+   "GLENMARK": 3291,
    "KOTAKBANK": 529.95,
    "NYKAA": 381.4,
-   "ETERNAL": 408.6,
+   "ETERNAL": 412.35,
    "STYLEBAAZA": 719,
    "AEGISLOG": 1408.6
   },
@@ -823,6 +820,10 @@
   {
    "d": "2026-12-16",
    "v": 101.8974
+  },
+  {
+   "d": "2026-12-17",
+   "v": 103.0746
   }
  ],
  "monthly": {
@@ -831,8 +832,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-16",
-   "v": 101.8974
+   "d": "2026-12-17",
+   "v": 103.0746
   }
  },
  "stops": [
@@ -1075,14 +1076,17 @@
    "entry": 1784,
    "price": 1654.2,
    "ret": -0.0728
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "LAURUSLABS",
-   "on": "2026-12-16"
+   "signalDate": "2026-12-16",
+   "fillDate": "2026-12-17",
+   "entry": 2529,
+   "price": 2670,
+   "ret": 0.0558
   }
  ],
- "stopChecked": "2026-12-16",
+ "stopQueue": [],
+ "stopChecked": "2026-12-17",
  "gone": []
 }

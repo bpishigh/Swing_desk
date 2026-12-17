@@ -1,7 +1,7 @@
 {
  "id": "fw-c172-pullback",
  "startAfter": "2026-11-12",
- "cash": 49.62864960890661,
+ "cash": 49.64017949274982,
  "pos": {
   "TVSMOTOR": {
    "sh": 0.00111754836048851,
@@ -49,7 +49,7 @@
    "sh": 0.013305077528930053,
    "entry": 378,
    "entryDate": "2026-12-08",
-   "high": 408.6,
+   "high": 412.35,
    "stop": 0.07689973614775725
   },
   "KOTAKBANK": {
@@ -70,7 +70,7 @@
    "sh": 0.007006735583498095,
    "entry": 723,
    "entryDate": "2026-12-16",
-   "high": 723,
+   "high": 727.5,
    "stop": 0.07948999931266752
   }
  },
@@ -88,7 +88,17 @@
   "TFCILTD": 1068341162.895,
   "LENSKART": 2422385208.6
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-17",
+  "buys": [
+   {
+    "sym": "ICICIBANK",
+    "value": 21656875117.35,
+    "stop": 0.06730340463995176
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -236,6 +246,12 @@
    "v": 101.1616,
    "vs": 101.0916,
    "x": 0.5094
+  },
+  {
+   "d": "2026-12-17",
+   "v": 101.3975,
+   "vs": 101.3276,
+   "x": 0.5104
   }
  ],
  "skipped": [
@@ -468,17 +484,27 @@
    "date": "2026-12-16",
    "sym": "PVRINOX",
    "width": 0.0996
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "MCX",
+   "width": 0.1049
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "PNB",
+   "width": 0.0932
   }
  ],
  "slipCum": 0.0699744361093761,
  "cashDays": {
-  "credited": 19,
+  "credited": 20,
   "missing": 2
  },
  "started": "2026-11-17",
- "lastSignal": "2026-12-15",
- "lastStep": "2026-12-16",
- "lastNavDate": "2026-12-15",
+ "lastSignal": "2026-12-17",
+ "lastStep": "2026-12-17",
+ "lastNavDate": "2026-12-16",
  "signalLog": [
   {
    "date": "2026-11-16",
@@ -885,6 +911,27 @@
    "dip": "average",
    "volRatio": 1.6525,
    "tight": 0.0436
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "MCX",
+   "dip": "average",
+   "volRatio": 1.0252,
+   "tight": 0.0473
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "PNB",
+   "dip": "average",
+   "volRatio": 0.4951,
+   "tight": 0.0724
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "ICICIBANK",
+   "dip": "average",
+   "volRatio": 0.9675,
+   "tight": 0.0272
   }
  ],
  "costs": {

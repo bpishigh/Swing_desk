@@ -1,10 +1,10 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
-  "orders": 3,
-  "open": 1,
+  "orders": 4,
+  "open": 2,
   "pending": 1,
   "notFilled": 1,
   "closed": 0,
@@ -13,8 +13,8 @@
  },
  "capwaived": {
   "orders": 39,
-  "open": 9,
-  "pending": 1,
+  "open": 10,
+  "pending": 0,
   "notFilled": 13,
   "closed": 16,
   "meanR": 0.22528846505368386,
@@ -22,8 +22,8 @@
  },
  "comparator": {
   "orders": 12,
-  "open": 3,
-  "pending": 1,
+  "open": 4,
+  "pending": 0,
   "notFilled": 1,
   "closed": 7,
   "meanR": 0.30519037107004426,
@@ -33,46 +33,16 @@
  "newOrdersTonight": [
   {
    "stream": "official",
-   "sym": "ATHERENERG",
+   "sym": "PVRINOX",
    "setup": "2",
-   "trigger": 2096.18,
-   "stop": 1965,
+   "trigger": 1755.9,
+   "stop": 1633.8,
    "status": "pending",
    "kind": "trigger",
    "tags": [],
-   "stopPct": 6.26,
+   "stopPct": 6.95,
    "maxStopPct": 7,
    "roomR": null
-  },
-  {
-   "stream": "capwaived",
-   "sym": "PVRINOX",
-   "setup": "2",
-   "trigger": 1728.55,
-   "stop": 1633.8,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [
-    "room fail"
-   ],
-   "stopPct": 5.48,
-   "maxStopPct": 7,
-   "roomR": 0.19
-  },
-  {
-   "stream": "comparator",
-   "sym": "PVRINOX",
-   "setup": "2",
-   "trigger": 1721.9,
-   "stop": 1633.8,
-   "status": "pending",
-   "kind": "close",
-   "tags": [
-    "room fail"
-   ],
-   "stopPct": 5.12,
-   "maxStopPct": 7,
-   "roomR": 0.28
   }
  ]
 }

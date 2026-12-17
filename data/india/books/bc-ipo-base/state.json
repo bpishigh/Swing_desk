@@ -73,6 +73,26 @@
    "date": "2026-12-14",
    "sym": "VARMORA",
    "width": 0.1187
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "WAKEFIT",
+   "width": 0.1179
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "INA",
+   "width": 0.1404
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "SEDEMAC",
+   "width": 0.11
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "ARMEE",
+   "width": 0.1009
   }
  ],
  "slipCum": 0,
@@ -82,8 +102,8 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-16",
- "lastNavDate": "2026-12-15",
+ "lastStep": "2026-12-17",
+ "lastNavDate": "2026-12-16",
  "signalLog": [
   {
    "date": "2026-11-30",
@@ -186,6 +206,38 @@
    "sym": "VARMORA",
    "sessions": 50,
    "volRatio": 2.42,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "WAKEFIT",
+   "sessions": 248,
+   "volRatio": 30.31,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "INA",
+   "sessions": 191,
+   "volRatio": 13.58,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "SEDEMAC",
+   "sessions": 189,
+   "volRatio": 3.3,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-17",
+   "sym": "ARMEE",
+   "sessions": 52,
+   "volRatio": 2.44,
    "taken": false,
    "why": "stop too wide"
   }

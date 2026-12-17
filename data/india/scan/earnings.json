@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "source": "NSE event calendar",
  "dates": {
-  "ATHERENERG": {
+  "PVRINOX": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -12,7 +12,12 @@
    "sessions": null,
    "inWindow": null
   },
-  "MENONBE": {
+  "ATHERENERG": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SYNCOMF": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -22,42 +27,37 @@
    "sessions": null,
    "inWindow": null
   },
+  "MENONBE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "SAILIFE": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "GLENMARK": {
+  "PGIL": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "PVRINOX": {
+  "SONACOMS": {
    "date": null,
    "sessions": null,
    "inWindow": null
-  },
-  "SANATHAN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "BOSCHLTD": {
-   "date": "2027-02-03",
-   "sessions": 34,
-   "inWindow": false
-  },
-  "SANSERA": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SBC": {
-   "date": "2029-05-29",
-   "sessions": 638,
-   "inWindow": false
   },
   "NITINSPIN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ICIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SAREGAMA": {
    "date": null,
    "sessions": null,
    "inWindow": null

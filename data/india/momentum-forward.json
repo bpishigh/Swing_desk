@@ -2183,6 +2183,19 @@
    "basis": 1132.96,
    "width": 8.27,
    "room": 0.53
+  },
+  "INDGN|2|2026-12-17": {
+   "sym": "INDGN",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-17",
+   "trigger": 715.08,
+   "stop": 676.65,
+   "limit": 722.23,
+   "basis": 715.08,
+   "width": 5.37,
+   "room": -0.02
   }
  },
  "lastLogged": {
@@ -2229,7 +2242,7 @@
   "GESHIP|2": "2026-11-13",
   "GESHIP|4": "2026-11-13",
   "AARTIPHARM|2": "2026-11-18",
-  "INDGN|2": "2026-11-18",
+  "INDGN|2": "2026-12-17",
   "TIPSMUSIC|2": "2026-11-18",
   "KOPRAN|2": "2026-11-18",
   "GHCLTEXTIL|2": "2026-11-18",
@@ -2333,7 +2346,7 @@
   "ORCHPHARMA|2": "2026-12-16"
  },
  "summary": {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -2346,7 +2359,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 27,
+     "open": 28,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
@@ -2386,7 +2399,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 25,
+     "open": 26,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
