@@ -1,12 +1,7 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "source": "Nasdaq earnings-date (estimates)",
  "dates": {
-  "XERS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "RLAY": {
    "date": null,
    "sessions": null,
@@ -16,6 +11,18 @@
    "date": null,
    "sessions": null,
    "inWindow": null
+  },
+  "ADPT": {
+   "date": "2027-02-04",
+   "sessions": 35,
+   "inWindow": false,
+   "estimated": true
+  },
+  "SLAB": {
+   "date": "2027-02-03",
+   "sessions": 34,
+   "inWindow": false,
+   "estimated": true
   },
   "ZIM": {
    "date": null,
@@ -34,20 +41,20 @@
   },
   "FTNT": {
    "date": "2027-02-04",
-   "sessions": 36,
+   "sessions": 35,
    "inWindow": false,
    "estimated": true
   },
-  "BIP": {
-   "date": "2027-02-04",
-   "sessions": 36,
-   "inWindow": false,
-   "estimated": true
-  },
-  "ANET": {
+  "P": {
    "date": null,
    "sessions": null,
    "inWindow": null
+  },
+  "PI": {
+   "date": "2027-02-04",
+   "sessions": 35,
+   "inWindow": false,
+   "estimated": true
   }
  }
 }
