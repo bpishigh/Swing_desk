@@ -123,17 +123,23 @@
    "v": 100.353,
    "vs": 100.341,
    "x": 0.1204
+  },
+  {
+   "d": "2026-12-18",
+   "v": 100.4463,
+   "vs": 100.4343,
+   "x": 0.1212
   }
  ],
  "skipped": [],
  "slipCum": 0.012006661215000963,
  "cashDays": {
   "credited": 10,
-  "missing": 1
+  "missing": 2
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-14",
- "lastStep": "2026-12-17",
+ "lastStep": "2026-12-18",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -491,6 +497,34 @@
    "date": "2026-12-17",
    "sym": "DBOL",
    "ret126": 0.372,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "ARIS",
+   "ret126": 0.785,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "RKFORGE",
+   "ret126": 0.583,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "SANGAMIND",
+   "ret126": 0.391,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "DBOL",
+   "ret126": 0.379,
    "taken": false,
    "why": "already held"
   }

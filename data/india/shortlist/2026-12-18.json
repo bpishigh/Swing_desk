@@ -1,0 +1,33 @@
+{
+ "signalDate": "2026-12-18",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1811.91,
+   "limit": 1830.03,
+   "stop": 1674.7,
+   "atrPct": 2.9
+  },
+  {
+   "sym": "INDGN",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 725.65,
+   "limit": 732.9,
+   "stop": 676.65,
+   "atrPct": 3.09
+  },
+  {
+   "sym": "PVRINOX",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1758.51,
+   "limit": 1776.1,
+   "stop": 1648.2,
+   "atrPct": 3.1
+  }
+ ]
+}

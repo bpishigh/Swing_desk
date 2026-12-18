@@ -42,14 +42,14 @@
    "sh": 0.0032925984563625566,
    "entry": 1515.9,
    "entryDate": "2026-11-12",
-   "high": 1680,
+   "high": 1708.5,
    "stop": 0.25
   },
   "APARINDS": {
    "sh": 0.00034733820459290185,
    "entry": 14370,
    "entryDate": "2026-11-12",
-   "high": 15817,
+   "high": 16113,
    "stop": 0.25
   },
   "TFCILTD": {
@@ -70,7 +70,7 @@
    "sh": 0.0026671208720743826,
    "entry": 1871.4,
    "entryDate": "2026-11-12",
-   "high": 2175,
+   "high": 2200.1,
    "stop": 0.25
   },
   "TDPOWERSYS": {
@@ -164,7 +164,30 @@
   "SONACOMS": 1640515750.8249998,
   "SGMART": 1109626914.225
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-18",
+  "buys": [
+   {
+    "sym": "STLTECH",
+    "value": 1258073577.1,
+    "stop": 0.25
+   },
+   {
+    "sym": "STYLEBAAZA",
+    "value": 1131618861.15,
+    "stop": 0.25
+   },
+   {
+    "sym": "APOLLO",
+    "value": 3134859565.9,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "SKYGOLD",
+   "AZAD"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -379,17 +402,23 @@
    "v": 103.4252,
    "vs": 103.265,
    "x": 0.9658
+  },
+  {
+   "d": "2026-12-18",
+   "v": 104.2542,
+   "vs": 104.094,
+   "x": 0.9661
   }
  ],
  "skipped": [],
  "slipCum": 0.16018170253163244,
  "cashDays": {
   "credited": 23,
-  "missing": 2
+  "missing": 3
  },
  "started": "2026-11-12",
- "lastSignal": "2026-12-11",
- "lastStep": "2026-12-17",
+ "lastSignal": "2026-12-18",
+ "lastStep": "2026-12-18",
  "lastNavDate": "2026-12-16",
  "costs": {
   "2026-11": 0.24366400263532312,

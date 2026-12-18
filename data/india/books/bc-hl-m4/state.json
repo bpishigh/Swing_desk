@@ -7,7 +7,7 @@
    "sh": 0.002334152334152334,
    "entry": 854.7,
    "entryDate": "2026-11-23",
-   "high": 901.35,
+   "high": 914.75,
    "stop": 0.35
   },
   "TFCILTD": {
@@ -28,14 +28,14 @@
    "sh": 0.0021404389294786066,
    "entry": 933.3,
    "entryDate": "2026-12-03",
-   "high": 933.3,
+   "high": 958.3,
    "stop": 0.35
   },
   "ANANDRATHI": {
    "sh": 0.0008155683519763297,
    "entry": 2453.8,
    "entryDate": "2026-12-09",
-   "high": 2505,
+   "high": 2540,
    "stop": 0.35
   },
   "RPEL": {
@@ -49,14 +49,14 @@
    "sh": 0.0015420634385296594,
    "entry": 1297.5,
    "entryDate": "2026-12-14",
-   "high": 1309.5,
+   "high": 1316.7,
    "stop": 0.35
   },
   "ANURAS": {
    "sh": 0.0013988299409748515,
    "entry": 1429.3,
    "entryDate": "2026-12-16",
-   "high": 1429.3,
+   "high": 1431.9,
    "stop": 0.35
   }
  },
@@ -70,7 +70,17 @@
   "MOTILALOFS": 1736614713.8674998,
   "ANURAS": 649477373.2950001
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-18",
+  "buys": [
+   {
+    "sym": "SHADOWFAX",
+    "value": 1160737184.8075001,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -181,17 +191,23 @@
    "v": 100.133,
    "vs": 100.1169,
    "x": 0.157
+  },
+  {
+   "d": "2026-12-18",
+   "v": 100.3671,
+   "vs": 100.3511,
+   "x": 0.159
   }
  ],
  "skipped": [],
  "slipCum": 0.016024571833582513,
  "cashDays": {
   "credited": 16,
-  "missing": 2
+  "missing": 3
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-15",
- "lastStep": "2026-12-17",
+ "lastSignal": "2026-12-18",
+ "lastStep": "2026-12-18",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -369,6 +385,27 @@
    "ret126": 0.14,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "GCSL",
+   "ret126": 1.137,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "SHADOWFAX",
+   "ret126": 0.55,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "ANURAS",
+   "ret126": 0.106,
+   "taken": false,
+   "why": "already held"
   }
  ],
  "costs": {

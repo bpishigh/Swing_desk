@@ -726,7 +726,11 @@
    "limit": 1041.32,
    "basis": 1031.01,
    "width": 10.3,
-   "room": 0.15
+   "room": 0.15,
+   "exit": "2026-12-18",
+   "net": 0.2052,
+   "mkt": 0.0023,
+   "done": true
   },
   "INDGN|2|2026-11-18": {
    "sym": "INDGN",
@@ -739,7 +743,11 @@
    "limit": 670.52,
    "basis": 663.88,
    "width": 7.4,
-   "room": 0.27
+   "room": 0.27,
+   "exit": "2026-12-18",
+   "net": 0.082,
+   "mkt": 0.0023,
+   "done": true
   },
   "TIPSMUSIC|2|2026-11-18": {
    "sym": "TIPSMUSIC",
@@ -752,7 +760,11 @@
    "limit": 843.02,
    "basis": 834.67,
    "width": 7.63,
-   "room": 0
+   "room": 0,
+   "exit": "2026-12-18",
+   "net": -0.0806,
+   "mkt": 0.0023,
+   "done": true
   },
   "KOPRAN|2|2026-11-18": {
    "sym": "KOPRAN",
@@ -765,7 +777,11 @@
    "limit": 276.98,
    "basis": 274.24,
    "width": 8.71,
-   "room": 0.9
+   "room": 0.9,
+   "exit": "2026-12-18",
+   "net": 0.1133,
+   "mkt": 0.0023,
+   "done": true
   },
   "GHCLTEXTIL|2|2026-11-18": {
    "sym": "GHCLTEXTIL",
@@ -778,7 +794,11 @@
    "limit": 141.5,
    "basis": 140.1,
    "width": 9.02,
-   "room": 0.36
+   "room": 0.36,
+   "exit": "2026-12-18",
+   "net": -0.0047,
+   "mkt": 0.0023,
+   "done": true
   },
   "ARVIND|2|2026-11-19": {
    "sym": "ARVIND",
@@ -2196,6 +2216,110 @@
    "basis": 715.08,
    "width": 5.37,
    "room": -0.02
+  },
+  "PARAS|2|2026-12-18": {
+   "sym": "PARAS",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-18",
+   "trigger": 1519.03,
+   "stop": 1392.65,
+   "limit": 1534.22,
+   "basis": 1519.03,
+   "width": 8.32,
+   "room": 0.95
+  },
+  "BEML|2|2026-12-18": {
+   "sym": "BEML",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-18",
+   "trigger": 2447.39,
+   "stop": 2256.1,
+   "limit": 2471.86,
+   "basis": 2447.39,
+   "width": 7.82,
+   "room": 0.83
+  },
+  "WOCKPHARMA|2|2026-12-18": {
+   "sym": "WOCKPHARMA",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": true,
+   "date": "2026-12-18",
+   "trigger": 2383.76,
+   "stop": 2206.9,
+   "limit": 2407.6,
+   "basis": 2383.76,
+   "width": 7.42,
+   "room": 1.2
+  },
+  "ACE|2|2026-12-18": {
+   "sym": "ACE",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-18",
+   "trigger": 1409.81,
+   "stop": 1292.2,
+   "limit": 1423.91,
+   "basis": 1409.81,
+   "width": 8.34,
+   "room": null
+  },
+  "QPOWER|2|2026-12-18": {
+   "sym": "QPOWER",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-18",
+   "trigger": 1773.54,
+   "stop": 1607.4,
+   "limit": 1791.28,
+   "basis": 1773.54,
+   "width": 9.37,
+   "room": 0.09
+  },
+  "MACPOWER|2|2026-12-18": {
+   "sym": "MACPOWER",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-18",
+   "trigger": 2624.84,
+   "stop": 2416.97,
+   "limit": 2651.09,
+   "basis": 2624.84,
+   "width": 7.92,
+   "room": 0.68
+  },
+  "NITINSPIN|2|2026-12-18": {
+   "sym": "NITINSPIN",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-18",
+   "trigger": 761.52,
+   "stop": 725,
+   "limit": 769.14,
+   "basis": 761.52,
+   "width": 4.8,
+   "room": 0.08
+  },
+  "AEROENTER|2|2026-12-18": {
+   "sym": "AEROENTER",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-18",
+   "trigger": 137.07,
+   "stop": 124.49,
+   "limit": 138.44,
+   "basis": 137.07,
+   "width": 9.18,
+   "room": 1.79
   }
  },
  "lastLogged": {
@@ -2235,7 +2359,7 @@
   "VIJAYA|4": "2026-11-06",
   "IPCALAB|4": "2026-11-09",
   "RUBICON|2": "2026-11-09",
-  "WOCKPHARMA|2": "2026-11-11",
+  "WOCKPHARMA|2": "2026-12-18",
   "GRANULES|2": "2026-11-12",
   "WOCKPHARMA|4": "2026-11-12",
   "RUBICON|4": "2026-11-12",
@@ -2249,7 +2373,7 @@
   "ARVIND|2": "2026-11-19",
   "ARVIND|4": "2026-11-19",
   "PGIL|2": "2026-11-19",
-  "NITINSPIN|2": "2026-11-19",
+  "NITINSPIN|2": "2026-12-18",
   "QUESS|2": "2026-11-19",
   "QUESS|4": "2026-11-19",
   "MOTHERSON|2": "2026-11-20",
@@ -2343,10 +2467,16 @@
   "FILATEX|2": "2026-12-15",
   "APLLTD|2": "2026-12-16",
   "GABRIEL|2": "2026-12-16",
-  "ORCHPHARMA|2": "2026-12-16"
+  "ORCHPHARMA|2": "2026-12-16",
+  "PARAS|2": "2026-12-18",
+  "BEML|2": "2026-12-18",
+  "ACE|2": "2026-12-18",
+  "QPOWER|2": "2026-12-18",
+  "MACPOWER|2": "2026-12-18",
+  "AEROENTER|2": "2026-12-18"
  },
  "summary": {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
@@ -2359,7 +2489,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 28,
+     "open": 29,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
@@ -2399,7 +2529,7 @@
     },
     "others": {
      "matured": 7,
-     "open": 26,
+     "open": 27,
      "meanNet": -0.0096,
      "win": 0.714,
      "excess": -0.0651
@@ -2412,20 +2542,20 @@
     "group": "stop too wide",
     "momentum": {
      "matured": 13,
-     "open": 15,
+     "open": 16,
      "meanNet": 0.1077,
      "win": 0.923,
      "excess": 0.0659
     },
     "others": {
-     "matured": 18,
-     "open": 65,
-     "meanNet": 0.0335,
-     "win": 0.722,
-     "excess": -0.0182
+     "matured": 23,
+     "open": 66,
+     "meanNet": 0.0399,
+     "win": 0.696,
+     "excess": -0.001
     },
-    "diffNet": 0.0742,
-    "diffWin": 0.201,
+    "diffNet": 0.0678,
+    "diffWin": 0.227,
     "t": null
    }
   ]

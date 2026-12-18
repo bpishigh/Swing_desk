@@ -582,26 +582,26 @@
   },
   "high": {
    "DIVISLAB": 12920,
-   "ATHERENERG": 2175,
+   "ATHERENERG": 2200.1,
    "WELSPUNLIV": 292.3,
    "SAILIFE": 2157,
    "SONACOMS": 1005,
    "PVRINOX": 1740.1,
    "LENSKART": 730,
-   "NAVINFLUOR": 11959,
-   "BOSCHLTD": 58100,
+   "NAVINFLUOR": 12090,
+   "BOSCHLTD": 59100,
    "ACUTAAS": 4350,
    "MCX": 4146.9,
-   "AUROPHARMA": 1917.1,
+   "AUROPHARMA": 1929.4,
    "INDHOTEL": 921,
-   "SYRMA": 1680,
-   "KALYANKJIL": 710.95,
+   "SYRMA": 1708.5,
+   "KALYANKJIL": 725.8,
    "GLENMARK": 3291,
    "KOTAKBANK": 529.95,
-   "NYKAA": 381.4,
+   "NYKAA": 385,
    "ETERNAL": 412.35,
    "STYLEBAAZA": 719,
-   "AEGISLOG": 1408.6
+   "AEGISLOG": 1468.6
   },
   "startedFill": "2026-11-03"
  },
@@ -824,6 +824,10 @@
   {
    "d": "2026-12-17",
    "v": 103.0746
+  },
+  {
+   "d": "2026-12-18",
+   "v": 103.4937
   }
  ],
  "monthly": {
@@ -832,8 +836,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-17",
-   "v": 103.0746
+   "d": "2026-12-18",
+   "v": 103.4937
   }
  },
  "stops": [
@@ -1087,6 +1091,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-17",
+ "stopChecked": "2026-12-18",
  "gone": []
 }

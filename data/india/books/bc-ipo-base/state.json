@@ -4,7 +4,17 @@
  "cash": 100,
  "pos": {},
  "lastValue": {},
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-18",
+  "buys": [
+   {
+    "sym": "SBIFUNDS",
+    "value": 803477533.1875,
+    "stop": 0.07077791947531425
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [],
@@ -93,6 +103,16 @@
    "date": "2026-12-17",
    "sym": "ARMEE",
    "width": 0.1009
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "CMPDI",
+   "width": 0.1168
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "INDOMIM",
+   "width": 0.1116
   }
  ],
  "slipCum": 0,
@@ -101,8 +121,8 @@
   "missing": 0
  },
  "started": null,
- "lastSignal": null,
- "lastStep": "2026-12-17",
+ "lastSignal": "2026-12-18",
+ "lastStep": "2026-12-18",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -238,6 +258,30 @@
    "sym": "ARMEE",
    "sessions": 52,
    "volRatio": 2.44,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "SBIFUNDS",
+   "sessions": 103,
+   "volRatio": 8.71,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "CMPDI",
+   "sessions": 178,
+   "volRatio": 2.44,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "INDOMIM",
+   "sessions": 96,
+   "volRatio": 2.38,
    "taken": false,
    "why": "stop too wide"
   }

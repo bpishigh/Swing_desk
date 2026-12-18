@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
   "orders": 4,
   "open": 2,
-  "pending": 1,
-  "notFilled": 1,
+  "pending": 0,
+  "notFilled": 2,
   "closed": 0,
   "meanR": null,
   "winRate": null
@@ -30,19 +30,5 @@
   "winRate": 0.8571428571428571
  },
  "light": "green",
- "newOrdersTonight": [
-  {
-   "stream": "official",
-   "sym": "PVRINOX",
-   "setup": "2",
-   "trigger": 1755.9,
-   "stop": 1633.8,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [],
-   "stopPct": 6.95,
-   "maxStopPct": 7,
-   "roomR": null
-  }
- ]
+ "newOrdersTonight": []
 }

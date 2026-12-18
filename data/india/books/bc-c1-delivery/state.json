@@ -28,7 +28,7 @@
    "sh": 0.0009503620426829268,
    "entry": 5248,
    "entryDate": "2026-12-01",
-   "high": 5248,
+   "high": 5392.5,
    "stop": 0.07408872562870866
   },
   "COLPAL": {
@@ -42,7 +42,7 @@
    "sh": 0.00254720591987752,
    "entry": 1959.5,
    "entryDate": "2026-12-01",
-   "high": 2175,
+   "high": 2200.1,
    "stop": 0.10683792690233672
   },
   "PNB": {
@@ -70,7 +70,7 @@
    "sh": 0.017813169164882226,
    "entry": 280.2,
    "entryDate": "2026-12-01",
-   "high": 300.75,
+   "high": 303,
    "stop": 0.08097879858657242
   }
  },
@@ -88,8 +88,43 @@
   "FEDERALBNK": 2126296105.5,
   "BANKBARODA": 3343660227.22
  },
- "pending": null,
- "stopQueue": [],
+ "pending": {
+  "signalDate": "2026-12-18",
+  "buys": [
+   {
+    "sym": "GCSL",
+    "value": 301599586.525,
+    "stop": 0.057794479365947046
+   },
+   {
+    "sym": "DIXON",
+    "value": 4446618624,
+    "stop": 0.10576031525266574
+   },
+   {
+    "sym": "INDUSINDBK",
+    "value": 2407021760.8,
+    "stop": 0.09164409867546414
+   },
+   {
+    "sym": "KPITTECH",
+    "value": 794579619.075,
+    "stop": 0.10878699788583515
+   },
+   {
+    "sym": "PERSISTENT",
+    "value": 2874437504.25,
+    "stop": 0.0915538964069062
+   }
+  ],
+  "sells": []
+ },
+ "stopQueue": [
+  {
+   "sym": "WAAREEENER",
+   "on": "2026-12-18"
+  }
+ ],
  "closed": [
   {
    "sym": "FEDERALBNK",
@@ -188,17 +223,23 @@
    "v": 98.6192,
    "vs": 98.55,
    "x": 0.4993
+  },
+  {
+   "d": "2026-12-18",
+   "v": 98.8579,
+   "vs": 98.7887,
+   "x": 0.5005
   }
  ],
  "skipped": [],
  "slipCum": 0.06925185789545701,
  "cashDays": {
   "credited": 11,
-  "missing": 2
+  "missing": 3
  },
  "started": "2026-12-01",
- "lastSignal": "2026-11-30",
- "lastStep": "2026-12-17",
+ "lastSignal": "2026-12-18",
+ "lastStep": "2026-12-18",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -339,6 +380,61 @@
    ],
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "GCSL",
+   "ratio": 1.93,
+   "reaction": 0.0249,
+   "tags": [
+    "expiry"
+   ],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "DIXON",
+   "ratio": 1.69,
+   "reaction": 0.0207,
+   "tags": [
+    "expiry"
+   ],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "INDUSINDBK",
+   "ratio": 1.63,
+   "reaction": 0.0302,
+   "tags": [
+    "expiry"
+   ],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "KPITTECH",
+   "ratio": 1.6,
+   "reaction": 0.0245,
+   "tags": [
+    "expiry"
+   ],
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "PERSISTENT",
+   "ratio": 1.51,
+   "reaction": 0.0378,
+   "tags": [
+    "expiry"
+   ],
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

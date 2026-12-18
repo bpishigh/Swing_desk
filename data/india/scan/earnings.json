@@ -1,38 +1,18 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "source": "NSE event calendar",
  "dates": {
-  "PVRINOX": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "FREDUN": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "ATHERENERG": {
+  "PVRINOX": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SYNCOMF": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "RUBICON": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "MENONBE": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SAILIFE": {
+  "INDGN": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -42,25 +22,50 @@
    "sessions": null,
    "inWindow": null
   },
-  "SONACOMS": {
+  "AARTIPHARM": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "NITINSPIN": {
+  "CENTUM": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "ICIL": {
+  "INDOMIM": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SAREGAMA": {
+  "SYMBIOTEC": {
    "date": null,
    "sessions": null,
    "inWindow": null
+  },
+  "RUBICON": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SBCL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ATHERENERG": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "RKFORGE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "BOSCHLTD": {
+   "date": "2027-02-03",
+   "sessions": 32,
+   "inWindow": false
   }
  }
 }
