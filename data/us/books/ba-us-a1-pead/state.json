@@ -38,6 +38,11 @@
    "date": "2026-12-11",
    "sym": "CIEN",
    "width": 0.2706
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "MU",
+   "width": 0.2542
   }
  ],
  "slipCum": 0,
@@ -47,7 +52,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-16",
+ "lastStep": "2026-12-18",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -615,7 +620,8 @@
    "2026-12-11": 96.7566,
    "2026-12-14": 95.8088,
    "2026-12-15": 94.7857,
-   "2026-12-16": 96.0659
+   "2026-12-16": 96.0659,
+   "2026-12-18": 99.8356
   }
  },
  "signalLog": [
@@ -681,6 +687,17 @@
    "epsChange": 1.3399999999999999,
    "reaction": 0.0404,
    "volRatio": 3.34,
+   "taken": false,
+   "why": "stop too wide",
+   "gapDays": 1
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "MU",
+   "sue": 3.46,
+   "epsChange": 36.589999999999996,
+   "reaction": -0.0622,
+   "volRatio": 1.7,
    "taken": false,
    "why": "stop too wide",
    "gapDays": 1

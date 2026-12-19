@@ -1,26 +1,37 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-18",
  "source": "Nasdaq earnings-date (estimates)",
  "dates": {
+  "SYNA": {
+   "date": "2027-02-04",
+   "sessions": 33,
+   "inWindow": false,
+   "estimated": true
+  },
+  "ALKS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ETON": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "RLAY": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "AMLX": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "ADPT": {
-   "date": "2027-02-04",
-   "sessions": 35,
+  "ATEN": {
+   "date": "2027-02-03",
+   "sessions": 32,
    "inWindow": false,
    "estimated": true
   },
   "SLAB": {
    "date": "2027-02-03",
-   "sessions": 34,
+   "sessions": 32,
    "inWindow": false,
    "estimated": true
   },
@@ -29,32 +40,28 @@
    "sessions": null,
    "inWindow": null
   },
+  "ANET": {
+   "date": "2027-02-11",
+   "sessions": 38,
+   "inWindow": false,
+   "estimated": true
+  },
+  "PI": {
+   "date": "2027-02-04",
+   "sessions": 33,
+   "inWindow": false,
+   "estimated": true
+  },
   "PANW": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "P": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PI": {
-   "date": "2027-02-04",
-   "sessions": 35,
+  "TXN": {
+   "date": "2027-01-26",
+   "sessions": 26,
    "inWindow": false,
    "estimated": true
-  },
-  "BIP": {
-   "date": "2027-02-04",
-   "sessions": 35,
-   "inWindow": false,
-   "estimated": true
-  },
-  "ANET": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
   }
  }
 }
