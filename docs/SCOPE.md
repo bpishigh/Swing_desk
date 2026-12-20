@@ -374,7 +374,7 @@ Method: each package matched to Test Register rows by name and number. A package
 - 18 flags: 18a adopted (C-208), 18b report only (C-214).
 - 19 index inclusion and exclusion: **both cells FAIL**, deletion rebound (C-284) and announcement-to-effective run (C-286). Closed in India.
 - 20 bulk and block deals, 21 delivery accumulation: books bc-c2 and bc-c1 running.
-- 22 corporate actions: C-278. Buyback run-in cell passes historically but NSE's lead time is about 5 days against the 14 needed, so no book; weekly NSE pulls through Chrome are measuring lead time. Rights, bonus, split and demerger cells did not pass. Open offers and delistings: no row found.
+- 22 corporate actions: C-278. Buyback run-in cell passes historically but NSE lists ex-dates only 2 to 5 days ahead (two buybacks seen) against the 14 needed, so no book (closed 20 Dec 2026, CORPACT addendum); the feed job keeps running. Rights, bonus, split and demerger cells did not pass. Open offers and delistings: no row found.
 - 24 PEAD and results-day volume: Batch A book A1; C-244 (strong results event) and C-266 (acceleration) fail.
 - 25 promoter and insider buying: C-267 to C-270 fail the bar; C-269 L1 passes but is the new-high effect, exploratory book bc-ins-high running (C-271). SAST (C-272) fails.
 - 26 dilution flag: C-274 fails in both markets. Beneish, Altman, pledge history, auditor events: no row found.
