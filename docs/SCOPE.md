@@ -1,6 +1,6 @@
 # Repo Desk: scope of work and checks
 
-Status as at 30 Oct 2026 (sections A to I were written on 11 to 14 Oct and carry later "built" notes; section J lists what the 21 Oct audit found not built, with each item's status updated to 30 Oct; section K lists the decision gaps; section L, added 8 Nov 2026, is the strategy build programme; section L5, added 6 Dec 2026, brings its status up to date). The Claude Desk (artifact and its three scheduled tasks) is untouched and its scheduled tasks have been paused since 17 Oct; the comparison tab was removed from the dashboard that day.
+Status as at 30 Oct 2026 (sections A to I were written on 11 to 14 Oct and carry later "built" notes; section J lists what the 21 Oct audit found not built, with each item's status updated to 30 Oct; section K lists the decision gaps; section L, added 8 Nov 2026, is the strategy build programme; section L5, added 6 Dec 2026 and brought forward on 20 Dec 2026, gives its status). The Claude Desk (artifact and its three scheduled tasks) is untouched and its scheduled tasks have been paused since 17 Oct; the comparison tab was removed from the dashboard that day.
 
 ## Done
 - India index, whole-market stock store, NSE circular reading, corporate-action resolver, scheduled through the tick.
@@ -362,7 +362,7 @@ Wave 3 items for the fundamentals family that did not need new data are built: t
 
 US versions (14 Nov 2026): the SEC facts loader and the five US books are built and wait for the owner's adoption of docs/BATCH_A_US_RULES.md; no US replay (survivor-only prices).
 
-### L5. Strategy programme status (6 Dec 2026, checked against the Test Register, C-1 to C-286)
+### L5. Strategy programme status (6 Dec 2026, brought forward 20 Dec 2026; checked against the Test Register, C-1 to C-294)
 Method: each package matched to Test Register rows by name and number. A package with no row found is shown as "no row found", which means not tested under that name, not proof that nothing exists; check before building.
 
 **Closed by a registered test (no book, or book running paper only):**
@@ -392,6 +392,14 @@ Method: each package matched to Test Register rows by name and number. A package
 - 6 verification of harvest, promote, trim, fund shortlist and the CG export against the 21 Oct list.
 - US net shareholder yield (dividends, buybacks, issuance): needs a new SEC XBRL pull in the GitHub runners; the cloud sandbox cannot reach EDGAR.
 
+**Added 7 to 20 Dec 2026 (rows C-285 to C-294):**
+- Scoring each stock on technical and fundamental traits: SCORES (C-288, monthly, fails the net-cost bar) and SCORES-LONG (C-289, 3 to 24 month holds; the technical score nearly passes at 12 months, +4.6% net, but not better than 52-week-high or momentum alone; fundamental and combined fail). No composite book (packages 33 to 35 stay unbuilt).
+- COMBO-WINNERS (C-290, 175 trait combinations, underpowered: fundamentals only fill in from 2021) and COMBO-2 (C-291, lighter fundamental traits, scoring from 2019): fail. Closest rule, momentum plus latest-quarter profit growth, failed only its pre-crash check on thin data. Forward paper book mp-c291-momprofit (C-292), first fill 18 Dec 2026, first read Jun 2027.
+- EARNMOM (C-293): earnings-reaction momentum plus 12-1 momentum passes its pre-set bar (net +3.4% per 6 months, year t 2.08) with cautions (three ideas tested; +5.3% then +1.5% between halves; 2025 negative). Reaction alone and quality plus momentum fail. Forward paper book cm-c293-carmom (C-294), first fill 18 Dec 2026, read Jul 2027.
+- Low-volatility book lv-c285-lowvol first fill confirmed (30 names, 8 Dec).
+- 22 corporate actions: the buyback run-in book is closed as not buildable (lead time 5 and 2 days against 14 needed; CORPACT addendum 20 Dec). Not a feed fault.
+- Nothing in the 7 to 20 Dec work changed the "Open, no row found" list above except that quality plus momentum now has a row (C-293, quality only from Feb 2022).
+
 **Not started:** 33 feature store, 34 composite v1 (price-only), 35 composite v2. They wait for the live books to age (first reads at 6 and 12 months; seed track monthly).
 
-**Time-gated:** buyback lead-time pulls (weekly); LOWVOL first fill 8 Dec; live book reads at 6 and 12 months; fund manager, size, turnover and cost tests about Oct 2027; 2027 holiday calendars (India after NSE's December circular; the NYSE list is staged).
+**Time-gated:** MOMPROFIT and CARMOM first reads (Jun to Jul 2027); live book reads at 6 and 12 months; fund manager, size, turnover and cost tests about Oct 2027; 2027 holiday calendars (India after NSE's December circular; the NYSE list is staged).

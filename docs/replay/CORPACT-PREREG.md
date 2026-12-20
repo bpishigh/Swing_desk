@@ -24,3 +24,7 @@ The NSE actions feed works again (the no-cookie call answers from the runner; th
 
 ## Addendum 4 Dec 2026: first buyback lead-time reading
 NSE's own upcoming list (pulled in Chrome, 4 Dec) holds 5 rows, all with ex-dates within 7 days (4 Dec to 11 Dec). The one buyback, SUKHJITS, ex-date 8 Dec, was first seen in our feed on 3 Dec: lead time about 5 days, below the 14-day minimum. One observation only; the buyback run-in book stays unbuilt. Re-check weekly; a second or third buyback with the same short lead closes it.
+
+## Addendum 20 Dec 2026: lead-time reading closes the buyback run-in book
+The upcoming-actions feed runs every weekday and has succeeded on every run since 12 Dec; the file's `firstSeen` dates give the real lead. Two buybacks have appeared: SUKHJITS (ex-date 8 Dec, first seen 3 Dec, lead 5 days) and ALLDIGI (ex-date 10 Dec, first seen 8 Dec, lead 2 days). The run-in entry needs 14 calendar days. Under the 4 Dec rule ("a second or third buyback with the same short lead closes it") the buyback run-in forward book is closed as not buildable from NSE's actions list: the problem is lead time, not the feed. The C-278 historical result is unchanged. A different event, entering at the board's buyback announcement (earlier than the ex-date), would need its own registration and a pull of announcement history in a runner; it is not started. The feed job stays on (it is cheap) so the lead-time record keeps growing.
+

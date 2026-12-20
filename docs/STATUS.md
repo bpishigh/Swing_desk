@@ -1,5 +1,11 @@
 # Swing Desk status: what is confident, what is not, what is left (17 Oct 2026)
 
+## Update 20 Dec 2026
+- Strategy programme status: docs/SCOPE.md section L5 (checked against the Test Register to C-294).
+- 14 to 17 Dec: SCORES-LONG (C-289), COMBO-WINNERS (C-290), COMBO-2 (C-291) all fail; EARNMOM (C-293) passes its bar for earnings reaction plus momentum, with cautions. Two new forward paper books: mp-c291-momprofit (C-292) and cm-c293-carmom (C-294), both first fill 18 Dec. Company-figures table gained a `qyoy` field (latest quarter against the same quarter a year earlier).
+- Buyback run-in book closed as not buildable (NSE lists ex-dates 2 to 5 days ahead; 14 needed). Feed job stays on.
+- Open: first fills of the two new books (check after 18 Dec); US net shareholder yield (SEC pull in the runners); 13F and 13D tests; CAN SLIM; a paid India history before 2019 (owner decision).
+
 ## Update 6 Dec 2026
 - Strategy programme status is in docs/SCOPE.md section L5 (checked against the Test Register to C-286).
 - 4 to 6 Dec: GAPFILL (C-280, the gap-fade edge is the unfillable opening print), LOWVOL (C-281 fail on one condition; C-285 paper book adopted as a labelled exception, starts 7 Dec), EPIVOT and EPIVOT2 (C-282, C-283, underpowered, parked), index deletion and addition (C-284, C-286, both fail). Live books have no meaningful read yet (docs in the Trading project: live-books-review).
