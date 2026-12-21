@@ -1,23 +1,30 @@
 {
  "id": "bc-ipo-base",
  "startAfter": "2026-11-18",
- "cash": 100,
- "pos": {},
- "lastValue": {},
- "pending": {
-  "signalDate": "2026-12-18",
-  "buys": [
-   {
-    "sym": "SBIFUNDS",
-    "value": 803477533.1875,
-    "stop": 0.07077791947531425
-   }
-  ],
-  "sells": []
+ "cash": 95,
+ "pos": {
+  "SBIFUNDS": {
+   "sh": 0.00913294268449002,
+   "entry": 546.1,
+   "entryDate": "2026-12-21",
+   "high": 546.1,
+   "stop": 0.07077791947531425
+  }
  },
+ "lastValue": {
+  "SBIFUNDS": 803477533.1875
+ },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
- "daily": [],
+ "daily": [
+  {
+   "d": "2026-12-21",
+   "v": 99.8601,
+   "vs": 99.8551,
+   "x": 0.0487
+  }
+ ],
  "skipped": [
   {
    "date": "2026-11-30",
@@ -113,16 +120,21 @@
    "date": "2026-12-18",
    "sym": "INDOMIM",
    "width": 0.1116
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "SEDEMAC",
+   "width": 0.109
   }
  ],
- "slipCum": 0,
+ "slipCum": 0.005,
  "cashDays": {
   "credited": 0,
-  "missing": 0
+  "missing": 1
  },
- "started": null,
+ "started": "2026-12-21",
  "lastSignal": "2026-12-18",
- "lastStep": "2026-12-18",
+ "lastStep": "2026-12-21",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -284,6 +296,17 @@
    "volRatio": 2.38,
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "SEDEMAC",
+   "sessions": 191,
+   "volRatio": 2.22,
+   "taken": false,
+   "why": "stop too wide"
   }
- ]
+ ],
+ "costs": {
+  "2026-12": 0.0125
+ }
 }

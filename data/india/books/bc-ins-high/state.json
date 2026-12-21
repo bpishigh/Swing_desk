@@ -7,7 +7,7 @@
    "sh": 0.009614457831325302,
    "entry": 207.5,
    "entryDate": "2026-12-03",
-   "high": 212.6,
+   "high": 218.61,
    "stop": 0.35
   },
   "DBOL": {
@@ -54,7 +54,17 @@
   "UDS": 33286839.496999998,
   "BAJFINANCE": 8505825212.0725
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-21",
+  "buys": [
+   {
+    "sym": "ALEMBICLTD",
+    "value": 65776600.03899999,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -129,17 +139,23 @@
    "v": 100.4463,
    "vs": 100.4343,
    "x": 0.1212
+  },
+  {
+   "d": "2026-12-21",
+   "v": 100.4187,
+   "vs": 100.4067,
+   "x": 0.1209
   }
  ],
  "skipped": [],
  "slipCum": 0.012006661215000963,
  "cashDays": {
   "credited": 10,
-  "missing": 2
+  "missing": 3
  },
  "started": "2026-12-03",
- "lastSignal": "2026-12-14",
- "lastStep": "2026-12-18",
+ "lastSignal": "2026-12-21",
+ "lastStep": "2026-12-21",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -527,6 +543,41 @@
    "ret126": 0.379,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "ARIS",
+   "ret126": 0.834,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "RKFORGE",
+   "ret126": 0.541,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "DBOL",
+   "ret126": 0.376,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "SANGAMIND",
+   "ret126": 0.331,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "ALEMBICLTD",
+   "ret126": 0.173,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

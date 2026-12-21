@@ -1,0 +1,64 @@
+{
+ "signalDate": "2026-12-21",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "ACUTAAS",
+   "setup": "2",
+   "stream": "official",
+   "trigger": 4403.59,
+   "limit": 4447.63,
+   "stop": 4145.6,
+   "atrPct": 2.75
+  },
+  {
+   "sym": "ACUTAAS",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 4403.59,
+   "limit": 4447.63,
+   "stop": 4145.6,
+   "atrPct": 2.75
+  },
+  {
+   "sym": "AUROPHARMA",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1981.96,
+   "limit": 2001.78,
+   "stop": 1870.7,
+   "atrPct": 2.31
+  },
+  {
+   "sym": "CYIENTDLM",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 873.74,
+   "limit": 882.48,
+   "stop": 819.33,
+   "atrPct": 4.17
+  },
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1811.91,
+   "limit": 1830.03,
+   "stop": 1674.7,
+   "atrPct": 2.86
+  },
+  {
+   "sym": "GLENMARK",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 3331.65,
+   "limit": 3364.97,
+   "stop": 3066.81,
+   "atrPct": 3.22,
+   "tags": [
+    "inside base",
+    "over cap"
+   ]
+  }
+ ]
+}

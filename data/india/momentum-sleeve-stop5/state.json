@@ -582,7 +582,7 @@
   },
   "high": {
    "DIVISLAB": 12920,
-   "ATHERENERG": 2200.1,
+   "ATHERENERG": 2205,
    "WELSPUNLIV": 292.3,
    "SAILIFE": 2157,
    "SONACOMS": 1005,
@@ -590,9 +590,9 @@
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
    "BOSCHLTD": 59100,
-   "ACUTAAS": 4350,
+   "ACUTAAS": 4356.1,
    "MCX": 4146.9,
-   "AUROPHARMA": 1929.4,
+   "AUROPHARMA": 1939.2,
    "INDHOTEL": 921,
    "SYRMA": 1708.5,
    "KALYANKJIL": 725.8,
@@ -601,7 +601,7 @@
    "NYKAA": 385,
    "ETERNAL": 412.35,
    "STYLEBAAZA": 719,
-   "AEGISLOG": 1468.6
+   "AEGISLOG": 1479
   },
   "startedFill": "2026-11-03"
  },
@@ -828,6 +828,10 @@
   {
    "d": "2026-12-18",
    "v": 103.4937
+  },
+  {
+   "d": "2026-12-21",
+   "v": 102.5583
   }
  ],
  "monthly": {
@@ -836,8 +840,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-18",
-   "v": 103.4937
+   "d": "2026-12-21",
+   "v": 102.5583
   }
  },
  "stops": [
@@ -1090,7 +1094,16 @@
    "ret": 0.0558
   }
  ],
- "stopQueue": [],
- "stopChecked": "2026-12-18",
+ "stopQueue": [
+  {
+   "sym": "WELSPUNLIV",
+   "on": "2026-12-21"
+  },
+  {
+   "sym": "KALYANKJIL",
+   "on": "2026-12-21"
+  }
+ ],
+ "stopChecked": "2026-12-21",
  "gone": []
 }

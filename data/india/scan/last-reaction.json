@@ -1,30 +1,30 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-21",
  "rows": {
+  "ACUTAAS": {
+   "date": "2026-10-27",
+   "move": 0.1079,
+   "excess": 0.0927
+  },
+  "AUROPHARMA": {
+   "date": "2026-11-04",
+   "move": 0.0534,
+   "excess": 0.02
+  },
+  "SAILIFE": {
+   "date": "2026-11-05",
+   "move": 0.1546,
+   "excess": 0.1448
+  },
+  "GLENMARK": {
+   "date": "2026-11-05",
+   "move": 0.0341,
+   "excess": 0.0243
+  },
   "PVRINOX": {
    "date": "2026-10-28",
    "move": 0.018,
    "excess": 0.0087
-  },
-  "RUBICON": {
-   "date": "2026-11-05",
-   "move": -0.0335,
-   "excess": -0.0433
-  },
-  "ATHERENERG": {
-   "date": "2026-10-26",
-   "move": 0.213,
-   "excess": 0.1901
-  },
-  "RKFORGE": {
-   "date": "2026-10-30",
-   "move": 0.0356,
-   "excess": 0.0333
-  },
-  "BOSCHLTD": {
-   "date": "2026-11-06",
-   "move": -0.0557,
-   "excess": -0.0601
   }
  }
 }

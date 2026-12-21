@@ -1,34 +1,64 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-21",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
-  "orders": 4,
-  "open": 2,
-  "pending": 0,
+  "orders": 5,
+  "open": 1,
+  "pending": 1,
   "notFilled": 2,
-  "closed": 0,
-  "meanR": null,
-  "winRate": null
+  "closed": 1,
+  "meanR": 0.22833211951904409,
+  "winRate": 1
  },
  "capwaived": {
-  "orders": 39,
-  "open": 10,
-  "pending": 0,
+  "orders": 40,
+  "open": 8,
+  "pending": 1,
   "notFilled": 13,
-  "closed": 16,
-  "meanR": 0.22528846505368386,
-  "winRate": 0.625
+  "closed": 18,
+  "meanR": 0.22355339031565244,
+  "winRate": 0.6666666666666666
  },
  "comparator": {
   "orders": 12,
-  "open": 4,
+  "open": 3,
   "pending": 0,
   "notFilled": 1,
-  "closed": 7,
-  "meanR": 0.30519037107004426,
-  "winRate": 0.8571428571428571
+  "closed": 8,
+  "meanR": 0.27078135048035146,
+  "winRate": 0.875
  },
  "light": "green",
- "newOrdersTonight": []
+ "newOrdersTonight": [
+  {
+   "stream": "official",
+   "sym": "ACUTAAS",
+   "setup": "2",
+   "trigger": 4403.59,
+   "stop": 4145.6,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [],
+   "stopPct": 5.86,
+   "maxStopPct": 7,
+   "roomR": null
+  },
+  {
+   "stream": "capwaived",
+   "sym": "GLENMARK",
+   "setup": "2",
+   "trigger": 3331.65,
+   "stop": 3066.81,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [
+    "inside base",
+    "over cap"
+   ],
+   "stopPct": 7.95,
+   "maxStopPct": 7,
+   "roomR": null
+  }
+ ]
 }

@@ -138,7 +138,7 @@
    "TFCILTD": 176.67,
    "LAURUSLABS": 2826.5,
    "DIVISLAB": 12920,
-   "ATHERENERG": 2200.1,
+   "ATHERENERG": 2205,
    "WELSPUNLIV": 292.3,
    "SAILIFE": 2157,
    "SONACOMS": 1005,
@@ -147,9 +147,9 @@
    "LENSKART": 730,
    "BOSCHLTD": 59100,
    "NAVINFLUOR": 12090,
-   "ACUTAAS": 4350,
+   "ACUTAAS": 4356.1,
    "MCX": 4146.9,
-   "AUROPHARMA": 1929.4,
+   "AUROPHARMA": 1939.2,
    "INDHOTEL": 921,
    "KALYANKJIL": 725.8,
    "KOTAKBANK": 529.95,
@@ -348,6 +348,10 @@
   {
    "d": "2026-12-18",
    "v": 107.2419
+  },
+  {
+   "d": "2026-12-21",
+   "v": 105.7399
   }
  ],
  "monthly": {
@@ -356,12 +360,12 @@
    "v": 103.3983
   },
   "2026-12": {
-   "d": "2026-12-18",
-   "v": 107.2419
+   "d": "2026-12-21",
+   "v": 105.7399
   }
  },
  "stops": [],
  "stopQueue": [],
- "stopChecked": "2026-12-18",
+ "stopChecked": "2026-12-21",
  "gone": []
 }
