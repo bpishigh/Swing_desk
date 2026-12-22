@@ -1,12 +1,14 @@
 {
  "latest": {
-  "date": "2026-12-16",
-  "name": "red",
-  "notes": [],
-  "breadth": 28.3,
-  "breadthDate": "2026-12-16",
-  "distribution": 8,
-  "followThrough": "none"
+  "date": "2026-12-21",
+  "name": "yellow",
+  "notes": [
+   "follow-through lifts Red to Yellow"
+  ],
+  "breadth": 42.2,
+  "breadthDate": "2026-12-21",
+  "distribution": 6,
+  "followThrough": "active"
  },
  "alertedFor": "2026-12-15"
 }
