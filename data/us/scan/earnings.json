@@ -1,19 +1,20 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-21",
  "source": "Nasdaq earnings-date (estimates)",
  "dates": {
   "SYNA": {
    "date": "2027-02-04",
-   "sessions": 33,
+   "sessions": 32,
    "inWindow": false,
    "estimated": true
   },
-  "ALKS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
+  "ATEN": {
+   "date": "2027-02-03",
+   "sessions": 31,
+   "inWindow": false,
+   "estimated": true
   },
-  "ETON": {
+  "XERS": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -23,32 +24,9 @@
    "sessions": null,
    "inWindow": null
   },
-  "ATEN": {
-   "date": "2027-02-03",
-   "sessions": 32,
-   "inWindow": false,
-   "estimated": true
-  },
-  "SLAB": {
-   "date": "2027-02-03",
-   "sessions": 32,
-   "inWindow": false,
-   "estimated": true
-  },
-  "ZIM": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "ANET": {
    "date": "2027-02-11",
-   "sessions": 38,
-   "inWindow": false,
-   "estimated": true
-  },
-  "PI": {
-   "date": "2027-02-04",
-   "sessions": 33,
+   "sessions": 37,
    "inWindow": false,
    "estimated": true
   },
@@ -57,9 +35,32 @@
    "sessions": null,
    "inWindow": null
   },
+  "ZIM": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SLAB": {
+   "date": "2027-02-03",
+   "sessions": 31,
+   "inWindow": false,
+   "estimated": true
+  },
+  "ADPT": {
+   "date": "2027-02-04",
+   "sessions": 32,
+   "inWindow": false,
+   "estimated": true
+  },
+  "PI": {
+   "date": "2027-02-04",
+   "sessions": 32,
+   "inWindow": false,
+   "estimated": true
+  },
   "TXN": {
    "date": "2027-01-26",
-   "sessions": 26,
+   "sessions": 25,
    "inWindow": false,
    "estimated": true
   }
