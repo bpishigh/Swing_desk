@@ -122,7 +122,16 @@
   "PERSISTENT": 2874437504.25
  },
  "pending": null,
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "COLPAL",
+   "on": "2026-12-22"
+  },
+  {
+   "sym": "GCSL",
+   "on": "2026-12-22"
+  }
+ ],
  "closed": [
   {
    "sym": "FEDERALBNK",
@@ -242,17 +251,23 @@
    "v": 98.0083,
    "vs": 97.91,
    "x": 0.7037
+  },
+  {
+   "d": "2026-12-22",
+   "v": 96.9241,
+   "vs": 96.8258,
+   "x": 0.7004
   }
  ],
  "skipped": [],
  "slipCum": 0.09832462156762424,
  "cashDays": {
   "credited": 11,
-  "missing": 4
+  "missing": 5
  },
  "started": "2026-12-01",
  "lastSignal": "2026-12-18",
- "lastStep": "2026-12-21",
+ "lastStep": "2026-12-22",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {

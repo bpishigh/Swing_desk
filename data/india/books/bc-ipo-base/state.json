@@ -23,6 +23,12 @@
    "v": 99.8601,
    "vs": 99.8551,
    "x": 0.0487
+  },
+  {
+   "d": "2026-12-22",
+   "v": 99.7482,
+   "vs": 99.7432,
+   "x": 0.0476
   }
  ],
  "skipped": [
@@ -125,16 +131,21 @@
    "date": "2026-12-21",
    "sym": "SEDEMAC",
    "width": 0.109
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "TONBO",
+   "width": 0.1421
   }
  ],
  "slipCum": 0.005,
  "cashDays": {
   "credited": 0,
-  "missing": 1
+  "missing": 2
  },
  "started": "2026-12-21",
  "lastSignal": "2026-12-18",
- "lastStep": "2026-12-21",
+ "lastStep": "2026-12-22",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -302,6 +313,14 @@
    "sym": "SEDEMAC",
    "sessions": 191,
    "volRatio": 2.22,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "TONBO",
+   "sessions": 40,
+   "volRatio": 4.2,
    "taken": false,
    "why": "stop too wide"
   }

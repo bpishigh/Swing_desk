@@ -21,7 +21,7 @@
    "sh": 0.002737112714197038,
    "entry": 1828.9,
    "entryDate": "2026-12-01",
-   "high": 1939.2,
+   "high": 1962.1,
    "stop": 0.06987351991388589
   },
   "INDHOTEL": {
@@ -90,7 +90,12 @@
   "ICICIBANK": 21656875117.35
  },
  "pending": null,
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "TFCILTD",
+   "on": "2026-12-22"
+  }
+ ],
  "closed": [
   {
    "sym": "TITAN",
@@ -264,6 +269,12 @@
    "v": 100.8447,
    "vs": 100.765,
    "x": 0.5118
+  },
+  {
+   "d": "2026-12-22",
+   "v": 100.1646,
+   "vs": 100.0849,
+   "x": 0.5085
   }
  ],
  "skipped": [
@@ -516,16 +527,21 @@
    "date": "2026-12-18",
    "sym": "PNB",
    "width": 0.0891
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "KALYANKJIL",
+   "width": 0.1181
   }
  ],
  "slipCum": 0.0797198350678067,
  "cashDays": {
   "credited": 20,
-  "missing": 4
+  "missing": 5
  },
  "started": "2026-11-17",
  "lastSignal": "2026-12-17",
- "lastStep": "2026-12-21",
+ "lastStep": "2026-12-22",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -968,6 +984,13 @@
    "dip": "average",
    "volRatio": 0.8886,
    "tight": 0.0701
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "KALYANKJIL",
+   "dip": "average",
+   "volRatio": 0.9313,
+   "tight": 0.0591
   }
  ],
  "costs": {

@@ -265,16 +265,16 @@
    "PVRINOX": 1740.1,
    "NAVINFLUOR": 12090,
    "BOSCHLTD": 59100,
-   "ACUTAAS": 4356.1,
-   "AUROPHARMA": 1939.2,
+   "ACUTAAS": 4443.5,
+   "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
    "SYRMA": 1708.5,
-   "GLENMARK": 3291,
+   "GLENMARK": 3330.8,
    "FEDERALBNK": 377.6,
    "NYKAA": 385,
    "PNB": 155.33,
    "STYLEBAAZA": 719,
-   "AEGISLOG": 1479,
+   "AEGISLOG": 1481.9,
    "MAHABANK": 107.16,
    "RADICO": 4808.6,
    "TORNTPHARM": 5264,
@@ -479,6 +479,10 @@
   {
    "d": "2026-12-21",
    "v": 100.1526
+  },
+  {
+   "d": "2026-12-22",
+   "v": 99.0309
   }
  ],
  "monthly": {
@@ -487,8 +491,8 @@
    "v": 99.547
   },
   "2026-12": {
-   "d": "2026-12-21",
-   "v": 100.1526
+   "d": "2026-12-22",
+   "v": 99.0309
   }
  },
  "stops": [
@@ -502,6 +506,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-21",
+ "stopChecked": "2026-12-22",
  "gone": []
 }

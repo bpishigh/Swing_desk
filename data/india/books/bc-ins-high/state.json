@@ -1,7 +1,7 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 88.27335785989668,
+ "cash": 86.26571514083435,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
@@ -44,6 +44,13 @@
    "entryDate": "2026-12-15",
    "high": 1110,
    "stop": 0.35
+  },
+  "ALEMBICLTD": {
+   "sh": 0.018179944978507886,
+   "entry": 109.99,
+   "entryDate": "2026-12-22",
+   "high": 113.53,
+   "stop": 0.35
   }
  },
  "lastValue": {
@@ -52,19 +59,10 @@
   "RKFORGE": 786984308.4799999,
   "SANGAMIND": 91876104.8475,
   "UDS": 33286839.496999998,
-  "BAJFINANCE": 8505825212.0725
+  "BAJFINANCE": 8505825212.0725,
+  "ALEMBICLTD": 65776600.03899999
  },
- "pending": {
-  "signalDate": "2026-12-21",
-  "buys": [
-   {
-    "sym": "ALEMBICLTD",
-    "value": 65776600.03899999,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -145,17 +143,23 @@
    "v": 100.4187,
    "vs": 100.4067,
    "x": 0.1209
+  },
+  {
+   "d": "2026-12-22",
+   "v": 100.2596,
+   "vs": 100.2456,
+   "x": 0.1396
   }
  ],
  "skipped": [],
- "slipCum": 0.012006661215000963,
+ "slipCum": 0.014014303934063294,
  "cashDays": {
   "credited": 10,
-  "missing": 3
+  "missing": 4
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-21",
- "lastStep": "2026-12-21",
+ "lastStep": "2026-12-22",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -578,9 +582,44 @@
    "ret126": 0.173,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "ARIS",
+   "ret126": 0.745,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "RKFORGE",
+   "ret126": 0.498,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "DBOL",
+   "ret126": 0.354,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "SANGAMIND",
+   "ret126": 0.324,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "ALEMBICLTD",
+   "ret126": 0.262,
+   "taken": false,
+   "why": "already held"
   }
  ],
  "costs": {
-  "2026-12": 0.03751471248716332
+  "2026-12": 0.04554528336341265
  }
 }

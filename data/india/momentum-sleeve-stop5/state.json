@@ -2,11 +2,10 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 34.17843083955058,
+  "cash": 41.68387066598722,
   "shares": {
    "DIVISLAB": 0.0004142748415606278,
    "ATHERENERG": 0.002571258786443303,
-   "WELSPUNLIV": 0.0094439879083493,
    "SAILIFE": 0.0009762725940994883,
    "SONACOMS": 0.0026843543252378023,
    "PVRINOX": 0.0009536475152436303,
@@ -18,7 +17,6 @@
    "AUROPHARMA": 0.0014675035609111962,
    "INDHOTEL": 0.005115907235970973,
    "SYRMA": 0.0012447263242196711,
-   "KALYANKJIL": 0.007145431311295888,
    "GLENMARK": 0.0008365991564312643,
    "KOTAKBANK": 0.00972491957341199,
    "NYKAA": 0.004967309662071944,
@@ -560,7 +558,6 @@
   "entry": {
    "DIVISLAB": 9965,
    "ATHERENERG": 1955,
-   "WELSPUNLIV": 283,
    "SAILIFE": 1860.4,
    "SONACOMS": 939.55,
    "PVRINOX": 1520,
@@ -572,7 +569,6 @@
    "AUROPHARMA": 1689,
    "INDHOTEL": 915.45,
    "SYRMA": 1624.5,
-   "KALYANKJIL": 703.5,
    "GLENMARK": 2904.5,
    "KOTAKBANK": 516.9,
    "NYKAA": 354.4,
@@ -581,27 +577,25 @@
    "AEGISLOG": 1280.7
   },
   "high": {
-   "DIVISLAB": 12920,
+   "DIVISLAB": 12924,
    "ATHERENERG": 2205,
-   "WELSPUNLIV": 292.3,
    "SAILIFE": 2157,
    "SONACOMS": 1005,
    "PVRINOX": 1740.1,
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
    "BOSCHLTD": 59100,
-   "ACUTAAS": 4356.1,
+   "ACUTAAS": 4443.5,
    "MCX": 4146.9,
-   "AUROPHARMA": 1939.2,
+   "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
    "SYRMA": 1708.5,
-   "KALYANKJIL": 725.8,
-   "GLENMARK": 3291,
+   "GLENMARK": 3330.8,
    "KOTAKBANK": 529.95,
    "NYKAA": 385,
    "ETERNAL": 412.35,
    "STYLEBAAZA": 719,
-   "AEGISLOG": 1479
+   "AEGISLOG": 1481.9
   },
   "startedFill": "2026-11-03"
  },
@@ -832,6 +826,10 @@
   {
    "d": "2026-12-21",
    "v": 102.5583
+  },
+  {
+   "d": "2026-12-22",
+   "v": 102.168
   }
  ],
  "monthly": {
@@ -840,8 +838,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-21",
-   "v": 102.5583
+   "d": "2026-12-22",
+   "v": 102.168
   }
  },
  "stops": [
@@ -1092,18 +1090,38 @@
    "entry": 2529,
    "price": 2670,
    "ret": 0.0558
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "signalDate": "2026-12-21",
+   "fillDate": "2026-12-22",
+   "entry": 283,
+   "price": 272.55,
+   "ret": -0.0369
+  },
+  {
+   "sym": "KALYANKJIL",
+   "signalDate": "2026-12-21",
+   "fillDate": "2026-12-22",
+   "entry": 703.5,
+   "price": 692,
+   "ret": -0.0163
   }
  ],
  "stopQueue": [
   {
-   "sym": "WELSPUNLIV",
-   "on": "2026-12-21"
+   "sym": "PVRINOX",
+   "on": "2026-12-22"
   },
   {
-   "sym": "KALYANKJIL",
-   "on": "2026-12-21"
+   "sym": "BOSCHLTD",
+   "on": "2026-12-22"
+  },
+  {
+   "sym": "STYLEBAAZA",
+   "on": "2026-12-22"
   }
  ],
- "stopChecked": "2026-12-21",
+ "stopChecked": "2026-12-22",
  "gone": []
 }

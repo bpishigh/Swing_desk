@@ -913,7 +913,11 @@
    "limit": 169.23,
    "basis": 167.55,
    "width": 6.75,
-   "room": 0.51
+   "room": 0.51,
+   "exit": "2026-12-22",
+   "net": -0.0128,
+   "mkt": -0.0087,
+   "done": true
   },
   "MOTHERSON|4|2026-11-20": {
    "sym": "MOTHERSON",
@@ -926,7 +930,11 @@
    "limit": 169.23,
    "basis": 167.55,
    "width": 6.75,
-   "room": 0.51
+   "room": 0.51,
+   "exit": "2026-12-22",
+   "net": -0.0128,
+   "mkt": -0.0087,
+   "done": true
   },
   "SONACOMS|2|2026-11-20": {
    "sym": "SONACOMS",
@@ -939,7 +947,11 @@
    "limit": 913.66,
    "basis": 904.61,
    "width": 3.85,
-   "room": 0.87
+   "room": 0.87,
+   "exit": "2026-12-22",
+   "net": 0.0867,
+   "mkt": -0.0087,
+   "done": true
   },
   "SSWL|2|2026-11-20": {
    "sym": "SSWL",
@@ -952,7 +964,11 @@
    "limit": 561.57,
    "basis": 556.01,
    "width": 7.7,
-   "room": 0.77
+   "room": 0.77,
+   "exit": "2026-12-22",
+   "net": -0.0768,
+   "mkt": -0.0087,
+   "done": true
   },
   "SANSERA|2|2026-11-20": {
    "sym": "SANSERA",
@@ -965,7 +981,11 @@
    "limit": 4897.07,
    "basis": 4848.58,
    "width": 8.78,
-   "room": 0
+   "room": 0,
+   "exit": "2026-12-22",
+   "net": 0.1265,
+   "mkt": -0.0087,
+   "done": true
   },
   "ALIVUS|2|2026-11-20": {
    "sym": "ALIVUS",
@@ -978,7 +998,11 @@
    "limit": 1477.55,
    "basis": 1462.92,
    "width": 6.51,
-   "room": 0.96
+   "room": 0.96,
+   "exit": "2026-12-22",
+   "net": 0.0516,
+   "mkt": -0.0087,
+   "done": true
   },
   "CRAFTSMAN|2|2026-11-20": {
    "sym": "CRAFTSMAN",
@@ -991,7 +1015,11 @@
    "limit": 12229.25,
    "basis": 12108.17,
    "width": 9.23,
-   "room": 0.09
+   "room": 0.09,
+   "exit": "2026-12-22",
+   "net": 0.1256,
+   "mkt": -0.0087,
+   "done": true
   },
   "NAZARA|2|2026-11-20": {
    "sym": "NAZARA",
@@ -1004,7 +1032,11 @@
    "limit": 427.79,
    "basis": 423.55,
    "width": 4.63,
-   "room": 0.6
+   "room": 0.6,
+   "exit": "2026-12-22",
+   "net": -0.0904,
+   "mkt": -0.0087,
+   "done": true
   },
   "JAMNAAUTO|2|2026-11-20": {
    "sym": "JAMNAAUTO",
@@ -1017,7 +1049,11 @@
    "limit": 141.97,
    "basis": 140.56,
    "width": 7.78,
-   "room": 1.41
+   "room": 1.41,
+   "exit": "2026-12-22",
+   "net": -0.1374,
+   "mkt": -0.0087,
+   "done": true
   },
   "JAMNAAUTO|4|2026-11-20": {
    "sym": "JAMNAAUTO",
@@ -1030,7 +1066,11 @@
    "limit": 141.97,
    "basis": 140.56,
    "width": 7.78,
-   "room": 1.41
+   "room": 1.41,
+   "exit": "2026-12-22",
+   "net": -0.1374,
+   "mkt": -0.0087,
+   "done": true
   },
   "SYNCOMF|2|2026-11-20": {
    "sym": "SYNCOMF",
@@ -1043,7 +1083,11 @@
    "limit": 23,
    "basis": 22.77,
    "width": 9.95,
-   "room": 2.09
+   "room": 2.09,
+   "exit": "2026-12-22",
+   "net": 0.3362,
+   "mkt": -0.0087,
+   "done": true
   },
   "GRANULES|4|2026-11-23": {
    "sym": "GRANULES",
@@ -2448,6 +2492,123 @@
    "basis": 1482.46,
    "width": 6.81,
    "room": 0.71
+  },
+  "ZENTEC|2|2026-12-22": {
+   "sym": "ZENTEC",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 1970.93,
+   "stop": 1830.4,
+   "limit": 1990.64,
+   "basis": 1970.93,
+   "width": 7.13,
+   "room": 1.09
+  },
+  "ANTHEM|2|2026-12-22": {
+   "sym": "ANTHEM",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 1048.09,
+   "stop": 990.01,
+   "limit": 1058.57,
+   "basis": 1048.09,
+   "width": 5.54,
+   "room": 1.05
+  },
+  "CPPLUS|4|2026-12-22": {
+   "sym": "CPPLUS",
+   "id": "4",
+   "cls": "lowRoom",
+   "mom": true,
+   "date": "2026-12-22",
+   "trigger": 4326.64,
+   "stop": 4075.36,
+   "limit": 4369.91,
+   "basis": 4326.64,
+   "width": 5.81,
+   "room": 1.41
+  },
+  "SHILPAMED|2|2026-12-22": {
+   "sym": "SHILPAMED",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 975.3,
+   "stop": 909.09,
+   "limit": 985.05,
+   "basis": 975.3,
+   "width": 6.79,
+   "room": 1.81
+  },
+  "ICIL|2|2026-12-22": {
+   "sym": "ICIL",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 704.36,
+   "stop": 657,
+   "limit": 711.4,
+   "basis": 704.36,
+   "width": 6.72,
+   "room": 0.52
+  },
+  "MARINE|4|2026-12-22": {
+   "sym": "MARINE",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 449.9,
+   "stop": 413.55,
+   "limit": 454.4,
+   "basis": 449.9,
+   "width": 8.08,
+   "room": 1.33
+  },
+  "AEROFLEX|2|2026-12-22": {
+   "sym": "AEROFLEX",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 509.82,
+   "stop": 458.5,
+   "limit": 514.92,
+   "basis": 509.82,
+   "width": 10.07,
+   "room": 2.02
+  },
+  "SHYAMMETL|4|2026-12-22": {
+   "sym": "SHYAMMETL",
+   "id": "4",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 1313.52,
+   "stop": 1253.67,
+   "limit": 1326.66,
+   "basis": 1313.52,
+   "width": 4.56,
+   "room": 1.9
+  },
+  "AEROENTER|4|2026-12-22": {
+   "sym": "AEROENTER",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-22",
+   "trigger": 134.52,
+   "stop": 125.13,
+   "limit": 135.87,
+   "basis": 134.52,
+   "width": 6.98,
+   "room": 2.67
   }
  },
  "lastLogged": {
@@ -2470,7 +2631,7 @@
   "DIVISLAB|4": "2026-10-27",
   "GLAND|2": "2026-11-26",
   "GLAND|4": "2026-10-27",
-  "CPPLUS|4": "2026-10-28",
+  "CPPLUS|4": "2026-12-22",
   "PTCIL|2": "2026-11-30",
   "LALPATHLAB|2": "2026-10-28",
   "LALPATHLAB|4": "2026-10-28",
@@ -2517,7 +2678,7 @@
   "SYNCOMF|2": "2026-11-20",
   "GRANULES|4": "2026-11-23",
   "SBC|2": "2026-11-23",
-  "ANTHEM|2": "2026-11-23",
+  "ANTHEM|2": "2026-12-22",
   "SMSPHARMA|4": "2026-11-23",
   "KOPRAN|4": "2026-11-23",
   "SAREGAMA|2": "2026-11-25",
@@ -2606,29 +2767,36 @@
   "AVALON|2": "2026-12-21",
   "AEQUS|2": "2026-12-21",
   "FILATEX|4": "2026-12-21",
-  "AARTIDRUGS|2": "2026-12-21"
+  "AARTIDRUGS|2": "2026-12-21",
+  "ZENTEC|2": "2026-12-22",
+  "SHILPAMED|2": "2026-12-22",
+  "ICIL|2": "2026-12-22",
+  "MARINE|4": "2026-12-22",
+  "AEROFLEX|2": "2026-12-22",
+  "SHYAMMETL|4": "2026-12-22",
+  "AEROENTER|4": "2026-12-22"
  },
  "summary": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
     "momentum": {
-     "matured": 4,
-     "open": 6,
-     "meanNet": 0.0856,
-     "win": 0.75,
-     "excess": 0.0366
+     "matured": 6,
+     "open": 5,
+     "meanNet": 0.0694,
+     "win": 0.667,
+     "excess": 0.0396
     },
     "others": {
-     "matured": 10,
-     "open": 28,
-     "meanNet": 0.0181,
-     "win": 0.8,
-     "excess": -0.018
+     "matured": 12,
+     "open": 30,
+     "meanNet": 0.0119,
+     "win": 0.75,
+     "excess": -0.0168
     },
-    "diffNet": 0.0675,
-    "diffWin": -0.05,
+    "diffNet": 0.0575,
+    "diffWin": -0.083,
     "t": null
    },
    {
@@ -2654,41 +2822,41 @@
    {
     "group": "room under 3R",
     "momentum": {
-     "matured": 4,
-     "open": 6,
-     "meanNet": 0.0856,
-     "win": 0.75,
-     "excess": 0.0366
+     "matured": 6,
+     "open": 5,
+     "meanNet": 0.0694,
+     "win": 0.667,
+     "excess": 0.0396
     },
     "others": {
-     "matured": 10,
-     "open": 26,
-     "meanNet": 0.0181,
-     "win": 0.8,
-     "excess": -0.018
+     "matured": 12,
+     "open": 28,
+     "meanNet": 0.0119,
+     "win": 0.75,
+     "excess": -0.0168
     },
-    "diffNet": 0.0675,
-    "diffWin": -0.05,
+    "diffNet": 0.0575,
+    "diffWin": -0.083,
     "t": null
    },
    {
     "group": "stop too wide",
     "momentum": {
-     "matured": 13,
-     "open": 18,
-     "meanNet": 0.1077,
-     "win": 0.923,
-     "excess": 0.0659
+     "matured": 16,
+     "open": 15,
+     "meanNet": 0.1025,
+     "win": 0.875,
+     "excess": 0.0701
     },
     "others": {
-     "matured": 26,
+     "matured": 30,
      "open": 67,
-     "meanNet": 0.0405,
-     "win": 0.654,
-     "excess": 0.0053
+     "meanNet": 0.0346,
+     "win": 0.6,
+     "excess": 0.0052
     },
-    "diffNet": 0.0672,
-    "diffWin": 0.269,
+    "diffNet": 0.0679,
+    "diffWin": 0.275,
     "t": null
    }
   ]

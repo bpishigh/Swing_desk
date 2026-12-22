@@ -1,48 +1,18 @@
 {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "source": "NSE event calendar",
  "dates": {
-  "ACUTAAS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "FREDUN": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "AUROPHARMA": {
+  "LAURUSLABS": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "CYIENTDLM": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PGIL": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "NELCAST": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "ASTRAMICRO": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SAILIFE": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PARAS": {
+  "ACUTAAS": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -52,17 +22,32 @@
    "sessions": null,
    "inWindow": null
   },
-  "GLENMARK": {
+  "PARAS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "CENTUM": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "ROSSTECH": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SBC": {
+   "date": "2029-05-29",
+   "sessions": 634,
+   "inWindow": false
+  },
+  "ICIL": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
   "NITINSPIN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SANATHAN": {
    "date": null,
    "sessions": null,
    "inWindow": null

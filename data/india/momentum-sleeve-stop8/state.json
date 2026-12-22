@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 15.272063431739944,
+  "cash": 20.15738969174722,
   "shares": {
    "TFCILTD": 0.0211751180779131,
    "LAURUSLABS": 0.0020554195192874214,
@@ -23,7 +23,6 @@
    "KALYANKJIL": 0.007388992131169707,
    "GLENMARK": 0.0008118493962476465,
    "KOTAKBANK": 0.01005640542518454,
-   "PNB": 0.034654373095185924,
    "PAYTM": 0.0029137645539674263,
    "NYKAA": 0.0048203578967623995,
    "ETERNAL": 0.013947292632889425,
@@ -581,7 +580,6 @@
    "KALYANKJIL": 703.5,
    "GLENMARK": 2904.5,
    "KOTAKBANK": 516.9,
-   "PNB": 150,
    "PAYTM": 1784,
    "NYKAA": 354.4,
    "ETERNAL": 372.7,
@@ -590,8 +588,8 @@
   },
   "high": {
    "TFCILTD": 176.67,
-   "LAURUSLABS": 2826.5,
-   "DIVISLAB": 12920,
+   "LAURUSLABS": 2860,
+   "DIVISLAB": 12924,
    "ATHERENERG": 2205,
    "WELSPUNLIV": 292.3,
    "SAILIFE": 2157,
@@ -600,15 +598,14 @@
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
    "BOSCHLTD": 59100,
-   "ACUTAAS": 4356.1,
+   "ACUTAAS": 4443.5,
    "MCX": 4146.9,
-   "AUROPHARMA": 1939.2,
+   "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
    "SYRMA": 1708.5,
    "KALYANKJIL": 725.8,
-   "GLENMARK": 3291,
+   "GLENMARK": 3330.8,
    "KOTAKBANK": 529.95,
-   "PNB": 153.52,
    "PAYTM": 1784,
    "NYKAA": 385,
    "ETERNAL": 412.35,
@@ -842,6 +839,10 @@
   {
    "d": "2026-12-21",
    "v": 105.9408
+  },
+  {
+   "d": "2026-12-22",
+   "v": 105.5949
   }
  ],
  "monthly": {
@@ -850,8 +851,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-21",
-   "v": 105.9408
+   "d": "2026-12-22",
+   "v": 105.5949
   }
  },
  "stops": [
@@ -974,14 +975,34 @@
    "entry": 344.9,
    "price": 432.45,
    "ret": 0.2538
+  },
+  {
+   "sym": "PNB",
+   "signalDate": "2026-12-21",
+   "fillDate": "2026-12-22",
+   "entry": 150,
+   "price": 141.22,
+   "ret": -0.0585
   }
  ],
  "stopQueue": [
   {
-   "sym": "PNB",
-   "on": "2026-12-21"
+   "sym": "TFCILTD",
+   "on": "2026-12-22"
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "on": "2026-12-22"
+  },
+  {
+   "sym": "PAYTM",
+   "on": "2026-12-22"
+  },
+  {
+   "sym": "STYLEBAAZA",
+   "on": "2026-12-22"
   }
  ],
- "stopChecked": "2026-12-21",
+ "stopChecked": "2026-12-22",
  "gone": []
 }
