@@ -1,5 +1,8 @@
 # Swing Desk status: what is confident, what is not, what is left (17 Oct 2026)
 
+## Update 23 Dec 2026
+**One score per stock built (C-295, information only).** Owner asked for a consolidated score for each stock. It uses the registered SCORES rule unchanged (C-288): technical score from trend, 12-1 momentum, 52-week-high nearness, industry momentum and low volatility; fundamental score from quality, earnings yield, revenue growth, profit growth and low dilution; each part is a percentile among the top 500 by traded value, scores are plain averages, and the consolidated score is the average of the two. First run (23 Dec): 478 names, 393 with all three scores. Nightly step `scripts/stock-scores.mjs` in india-stocks, output `data/india/scores/latest.json` (dated monthly copy for a point-in-time log), folded table on the Overlap page. Marks which names are in tonight's MOMPROFIT and CARMOM signals. It is not a strategy: the tests (C-288, C-289) show the order is right but not a tradable edge after costs, and momentum alone does about as well. Tests 828 of 828.
+
 ## Update 20 Dec 2026
 - Strategy programme status: docs/SCOPE.md section L5 (checked against the Test Register to C-294).
 - 14 to 17 Dec: SCORES-LONG (C-289), COMBO-WINNERS (C-290), COMBO-2 (C-291) all fail; EARNMOM (C-293) passes its bar for earnings reaction plus momentum, with cautions. Two new forward paper books: mp-c291-momprofit (C-292) and cm-c293-carmom (C-294), both first fill 18 Dec. Company-figures table gained a `qyoy` field (latest quarter against the same quarter a year earlier).

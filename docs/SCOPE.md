@@ -400,6 +400,8 @@ Method: each package matched to Test Register rows by name and number. A package
 - 22 corporate actions: the buyback run-in book is closed as not buildable (lead time 5 and 2 days against 14 needed; CORPACT addendum 20 Dec). Not a feed fault.
 - Nothing in the 7 to 20 Dec work changed the "Open, no row found" list above except that quality plus momentum now has a row (C-293, quality only from Feb 2022).
 
-**Not started:** 33 feature store, 34 composite v1 (price-only), 35 composite v2. They wait for the live books to age (first reads at 6 and 12 months; seed track monthly).
+**Built 23 Dec 2026 (C-295):** one technical, fundamental and consolidated score per stock, nightly, information only (SCORES rule unchanged); the monthly dated copies in data/india/scores start the point-in-time log that package 33 needs.
+
+**Not started:** 33 feature store (full), 34 composite v1 (price-only), 35 composite v2 as a traded book. They wait for the live books to age (first reads at 6 and 12 months; seed track monthly).
 
 **Time-gated:** MOMPROFIT and CARMOM first reads (Jun to Jul 2027); live book reads at 6 and 12 months; fund manager, size, turnover and cost tests about Oct 2027; 2027 holiday calendars (India after NSE's December circular; the NYSE list is staged).
