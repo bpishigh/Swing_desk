@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "startDate": "2026-10-15",
  "version": "PAPER-1",
  "official": {
   "orders": 4,
   "open": 0,
-  "pending": 1,
-  "notFilled": 2,
+  "pending": 0,
+  "notFilled": 3,
   "closed": 1,
   "meanR": 0.3375297561346592,
   "winRate": 1
@@ -14,8 +14,8 @@
  "capwaived": {
   "orders": 39,
   "open": 2,
-  "pending": 1,
-  "notFilled": 20,
+  "pending": 0,
+  "notFilled": 21,
   "closed": 16,
   "meanR": -0.4619910699946155,
   "winRate": 0.375
@@ -30,24 +30,7 @@
   "winRate": 0.2631578947368421
  },
  "light": "yellow",
- "newOrdersTonight": [
-  {
-   "stream": "official",
-   "sym": "SYNA",
-   "setup": "4",
-   "trigger": 117.98,
-   "stop": 116.1,
-   "tags": []
-  },
-  {
-   "stream": "capwaived",
-   "sym": "SYNA",
-   "setup": "4",
-   "trigger": 117.98,
-   "stop": 116.1,
-   "tags": []
-  }
- ],
+ "newOrdersTonight": [],
  "open": [
   {
    "stream": "comparator",
@@ -68,14 +51,14 @@
    "sym": "FTNT",
    "setup": "4",
    "entry": 168.39,
-   "stop": 157.37
+   "stop": 168.39
   },
   {
    "stream": "capwaived",
    "sym": "ANET",
    "setup": "4",
    "entry": 196.66,
-   "stop": 180.76
+   "stop": 196.66
   },
   {
    "stream": "comparator",

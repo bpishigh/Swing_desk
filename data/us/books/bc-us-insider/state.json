@@ -48,6 +48,11 @@
    "date": "2026-12-16",
    "sym": "GEV",
    "width": 0.1743
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "MCHP",
+   "width": 0.1544
   }
  ],
  "slipCum": 0,
@@ -57,7 +62,7 @@
  },
  "started": null,
  "lastSignal": null,
- "lastStep": "2026-12-21",
+ "lastStep": "2026-12-22",
  "blocks": {
   "AI": {
    "date": "2026-12-03",
@@ -176,6 +181,16 @@
    "value": 987851,
    "ceoCfo": false,
    "lagDays": 4,
+   "distinct30": 1,
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "MCHP",
+   "value": 1977600,
+   "ceoCfo": true,
+   "lagDays": 3,
    "distinct30": 1,
    "taken": false,
    "why": "stop too wide"
