@@ -116,7 +116,7 @@ const bookRows = [...(bookSum?.books ?? []).map((b) => ({ ...b, market: 'India' 
 const books = bookRows.length ? { asOf: bookSum?.asOf ?? bookSumUs?.asOf, asOfUs: bookSumUs?.asOf ?? null, rows: bookRows, overlap: read('data/india/books/overlap.json', null), by: Object.fromEntries([...(bookSum?.books ?? []).map((b) => [b.id, slimBook(read(`data/india/books/${b.id}/latest.json`, null))]), ...(bookSumUs?.books ?? []).map((b) => [b.id, slimBook(read(`data/us/books/${b.id}/latest.json`, null))])]) } : null;
 const evidence = read('settings/evidence.json', null);   // what the registered tests found for each rule behind the Ready list: information only
 const ss = read('data/india/scores/latest.json', null);   // one score per stock (SCORES rule, C-288): information only
-const stockScores = ss ? { asOf: ss.asOf, counts: ss.counts, record: ss.record, rows: ss.rows.map((r) => [r.sym, r.industry, r.C, r.T, r.F, r.rankC, r.inMomProfit ? 1 : 0, r.inCarMom ? 1 : 0]) } : null;
+const stockScores = ss ? { asOf: ss.asOf, counts: ss.counts, record: ss.record, rows: ss.rows.map((r) => [r.sym, r.industry, r.C, r.T, r.F, r.rankC, r.passed, r.forward]), alignment: ss.alignment } : null;
 const out = { generatedAt: new Date(now).toISOString(), expected, india, us, health, store, scan, paper, scanIndia, paperIndia, names, strategies, momentum, momentumUs, momentumStops, momentumUsStops, momentumMonthly, momentumUsMonthly, books, stockScores, evidence };
 mkdirSync('site/data', { recursive: true });
 // Keep the old file when only the build time changed, so the tick does not commit every half hour.

@@ -30,14 +30,23 @@ const rows = stockScores({ el, series, t, fund, group });
 const dummy = { pos: {}, started: true }, ctx = { el, series, t, dates, held: new Set(), fund, st: dummy };
 const mp = new Set(momProfitFired(ctx).map((r) => r.sym)), cm = new Set(carMomFired(ctx).map((r) => r.sym));
 const rank = (key) => { const o = rows.filter((r) => r[key] != null).sort((a, b) => b[key] - a[key] || (a.sym < b.sym ? -1 : 1)); return new Map(o.map((r, i) => [r.sym, i + 1])); };
+// Link to the tests: which signals with a passed registered test is each stock in tonight. P: 12-1 momentum in the top third of the pool (momentum sleeve and books, C-129 to C-149), CARMOM signal (C-293 pass),
+// new-high leaders M3 or M4 as held by their paper books (C-257). Forward and unproven, shown apart: MOMPROFIT signal (C-292), low-volatility book (C-285, labelled exception).
+const held = (id) => new Set(Object.keys(R(`data/india/books/${id}/state.json`, { pos: {} }).pos ?? {}));
+const nh = new Set([...held('bc-hl-m3'), ...held('bc-hl-m4')]), lv = held('lv-c285-lowvol');
 const rC = rank('C'), rT = rank('T'), rF = rank('F');
-const out = rows.map((r) => ({ ...r, rankC: rC.get(r.sym) ?? null, rankT: rT.get(r.sym) ?? null, rankF: rF.get(r.sym) ?? null, inMomProfit: mp.has(r.sym), inCarMom: cm.has(r.sym) })).sort((a, b) => (b.C ?? -1) - (a.C ?? -1) || (b.T ?? -1) - (a.T ?? -1) || (a.sym < b.sym ? -1 : 1));
-const doc = { asOf: D, rule: 'SCORES (C-288): mean of percentile-ranked parts; C = mean of T and F', counts: { universe: el.length, scored: out.length, withT: out.filter((r) => r.T != null).length, withF: out.filter((r) => r.F != null).length, withC: out.filter((r) => r.C != null).length },
+const out = rows.map((r) => ({ ...r, rankC: rC.get(r.sym) ?? null, rankT: rT.get(r.sym) ?? null, rankF: rF.get(r.sym) ?? null, inMomProfit: mp.has(r.sym), inCarMom: cm.has(r.sym), passed: [...(r.tech.mom != null && r.tech.mom >= 2 / 3 ? ['MOMENTUM'] : []), ...(cm.has(r.sym) ? ['CARMOM'] : []), ...(nh.has(r.sym) ? ['NEWHIGH'] : [])], forward: [...(mp.has(r.sym) ? ['MOMPROFIT'] : []), ...(lv.has(r.sym) ? ['LOWVOL'] : [])] })).sort((a, b) => (b.C ?? -1) - (a.C ?? -1) || (b.T ?? -1) - (a.T ?? -1) || (a.sym < b.sym ? -1 : 1));
+const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length, spear = (a, b) => { const rk = (v) => { const o = v.map((x, i) => [x, i]).sort((p, q) => p[0] - q[0]); const r = new Array(v.length); let i = 0; while (i < o.length) { let j = i; while (j + 1 < o.length && o[j + 1][0] === o[i][0]) j++; for (let k = i; k <= j; k++) r[o[k][1]] = (i + j) / 2; i = j + 1; } return r; }, x = rk(a), y = rk(b), mx = mean(x), my = mean(y); let n = 0, dx = 0, dy = 0; for (let i = 0; i < x.length; i++) { n += (x[i] - mx) * (y[i] - my); dx += (x[i] - mx) ** 2; dy += (y[i] - my) ** 2; } return n / Math.sqrt(dx * dy); };
+const withC = out.filter((r) => r.C != null), cnt = (r) => r.passed.length;
+const alignment = { spearmanCvsPassedCount: Math.round(spear(withC.map((r) => r.C), withC.map(cnt)) * 1000) / 1000, spearmanTvsPassedCount: Math.round(spear(out.map((r) => r.T), out.map(cnt)) * 1000) / 1000, spearmanFvsPassedCount: Math.round(spear(withC.map((r) => r.F), withC.map(cnt)) * 1000) / 1000,
+  meanCByPassedCount: Object.fromEntries([0, 1, 2, 3].map((k) => { const g = withC.filter((r) => cnt(r) === k); return [k, { n: g.length, meanC: g.length ? Math.round(mean(g.map((r) => r.C)) * 1000) / 1000 : null }]; })) };
+const doc = { alignment, asOf: D, rule: 'SCORES (C-288): mean of percentile-ranked parts; C = mean of T and F', counts: { universe: el.length, scored: out.length, withT: out.filter((r) => r.T != null).length, withF: out.filter((r) => r.F != null).length, withC: out.filter((r) => r.C != null).length },
   record: 'Information only. C-288 (Jan 2021 to Oct 2026, monthly): top fifth minus bottom fifth +1.76% a month (t 3.8) for C, so the order is right; top fifth minus the universe after 1.3% costs +0.35% a month (t 1.3), which fails the bar. C-289 (3 to 24 month holds) fails too. Momentum alone does about as well.',
   rows: out };
 mkdirSync('data/india/scores', { recursive: true });
 writeFileSync('data/india/scores/latest.json', JSON.stringify(doc));
 if (isMonthStart(dates, t)) writeFileSync(`data/india/scores/${D}.json`, JSON.stringify(doc));
 console.log(`stock-scores ${D}: universe ${el.length}, scored ${out.length} (T ${doc.counts.withT}, F ${doc.counts.withF}, C ${doc.counts.withC}); in MOMPROFIT signal ${mp.size}, in CARMOM signal ${cm.size}`);
+console.log('alignment with passed-test signals:', JSON.stringify(alignment));
 console.log('top 15 by C:'); for (const r of out.slice(0, 15)) console.log(`  ${String(r.rankC).padStart(3)} ${r.sym.padEnd(12)} C ${r.C} T ${r.T} F ${r.F} ${r.industry ?? ''}${r.inMomProfit ? ' [MP]' : ''}${r.inCarMom ? ' [CM]' : ''}`);
 console.log('bottom 5 by C:'); for (const r of out.filter((x) => x.C != null).slice(-5)) console.log(`  ${String(r.rankC).padStart(3)} ${r.sym.padEnd(12)} C ${r.C} T ${r.T} F ${r.F}`);
