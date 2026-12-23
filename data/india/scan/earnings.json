@@ -1,7 +1,22 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "source": "NSE event calendar",
  "dates": {
+  "INDGN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SANATHAN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "DYNAMATECH": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "FREDUN": {
    "date": null,
    "sessions": null,
@@ -12,17 +27,12 @@
    "sessions": null,
    "inWindow": null
   },
+  "SAILIFE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "ACUTAAS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "AKUMS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "PARAS": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -32,27 +42,32 @@
    "sessions": null,
    "inWindow": null
   },
-  "ROSSTECH": {
+  "AVALON": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SBC": {
-   "date": "2029-05-29",
-   "sessions": 634,
-   "inWindow": false
-  },
-  "ICIL": {
+  "INOXINDIA": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "NITINSPIN": {
+  "SANSERA": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "PVRINOX": {
+  "LUMAXTECH": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "PGIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SEDEMAC": {
    "date": null,
    "sessions": null,
    "inWindow": null

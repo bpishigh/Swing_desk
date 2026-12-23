@@ -29,6 +29,12 @@
    "v": 99.7482,
    "vs": 99.7432,
    "x": 0.0476
+  },
+  {
+   "d": "2026-12-23",
+   "v": 99.6889,
+   "vs": 99.6839,
+   "x": 0.047
   }
  ],
  "skipped": [
@@ -141,11 +147,11 @@
  "slipCum": 0.005,
  "cashDays": {
   "credited": 0,
-  "missing": 2
+  "missing": 3
  },
  "started": "2026-12-21",
  "lastSignal": "2026-12-18",
- "lastStep": "2026-12-22",
+ "lastStep": "2026-12-23",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {

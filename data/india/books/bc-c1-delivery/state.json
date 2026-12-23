@@ -1,7 +1,7 @@
 {
  "id": "bc-c1-delivery",
  "startAfter": "2026-11-15",
- "cash": 29.041371815461396,
+ "cash": 38.00248842670295,
  "pos": {
   "PAYTM": {
    "sh": 0.002750151523499917,
@@ -23,13 +23,6 @@
    "entryDate": "2026-12-01",
    "high": 5392.5,
    "stop": 0.07408872562870866
-  },
-  "COLPAL": {
-   "sh": 0.0027570480928689883,
-   "entry": 1809,
-   "entryDate": "2026-12-01",
-   "high": 1809,
-   "stop": 0.0721843566206783
   },
   "ATHERENERG": {
    "sh": 0.00254720591987752,
@@ -65,13 +58,6 @@
    "entryDate": "2026-12-01",
    "high": 303,
    "stop": 0.08097879858657242
-  },
-  "GCSL": {
-   "sh": 0.005385108072909233,
-   "entry": 915.1,
-   "entryDate": "2026-12-21",
-   "high": 915.4,
-   "stop": 0.057794479365947046
   },
   "DIXON": {
    "sh": 0.0003841122824838856,
@@ -122,16 +108,7 @@
   "PERSISTENT": 2874437504.25
  },
  "pending": null,
- "stopQueue": [
-  {
-   "sym": "COLPAL",
-   "on": "2026-12-22"
-  },
-  {
-   "sym": "GCSL",
-   "on": "2026-12-22"
-  }
- ],
+ "stopQueue": [],
  "closed": [
   {
    "sym": "FEDERALBNK",
@@ -158,6 +135,24 @@
    "entry": 2432,
    "exit": 2130,
    "ret": -0.1242,
+   "why": "stop"
+  },
+  {
+   "sym": "COLPAL",
+   "entryDate": "2026-12-01",
+   "exitDate": "2026-12-23",
+   "entry": 1809,
+   "exit": 1622,
+   "ret": -0.1034,
+   "why": "stop"
+  },
+  {
+   "sym": "GCSL",
+   "entryDate": "2026-12-21",
+   "exitDate": "2026-12-23",
+   "entry": 915.1,
+   "exit": 837.8,
+   "ret": -0.0845,
    "why": "stop"
   }
  ],
@@ -257,17 +252,23 @@
    "v": 96.9241,
    "vs": 96.8258,
    "x": 0.7004
+  },
+  {
+   "d": "2026-12-23",
+   "v": 97.0522,
+   "vs": 96.9449,
+   "x": 0.6084
   }
  ],
  "skipped": [],
- "slipCum": 0.09832462156762424,
+ "slipCum": 0.10730819711774109,
  "cashDays": {
   "credited": 11,
-  "missing": 5
+  "missing": 6
  },
  "started": "2026-12-01",
  "lastSignal": "2026-12-18",
- "lastStep": "2026-12-22",
+ "lastStep": "2026-12-23",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -463,9 +464,20 @@
    ],
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "STLNETWORK",
+   "ratio": 1.56,
+   "reaction": 0.0484,
+   "tags": [
+    "expiry"
+   ],
+   "taken": false,
+   "why": "stop too wide"
   }
  ],
  "costs": {
-  "2026-12": 0.19796113318814712
+  "2026-12": 0.22042007206343925
  }
 }

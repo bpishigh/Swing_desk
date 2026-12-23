@@ -1,7 +1,7 @@
 {
  "id": "fw-c172-pullback",
  "startAfter": "2026-11-12",
- "cash": 49.23196076099674,
+ "cash": 54.021445084996614,
  "pos": {
   "TVSMOTOR": {
    "sh": 0.00111754836048851,
@@ -52,13 +52,6 @@
    "high": 523.9,
    "stop": 0.06832853025936601
   },
-  "TFCILTD": {
-   "sh": 0.030559749140613074,
-   "entry": 166,
-   "entryDate": "2026-12-15",
-   "high": 172.28,
-   "stop": 0.06434115523465704
-  },
   "LENSKART": {
    "sh": 0.007006735583498095,
    "entry": 723,
@@ -89,11 +82,26 @@
   "LENSKART": 2422385208.6,
   "ICICIBANK": 21656875117.35
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-23",
+  "buys": [
+   {
+    "sym": "TORNTPHARM",
+    "value": 1643857694.5,
+    "stop": 0.06852892561983473
+   },
+   {
+    "sym": "MARICO",
+    "value": 1686322762,
+    "stop": 0.0595848722884045
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [
   {
-   "sym": "TFCILTD",
-   "on": "2026-12-22"
+   "sym": "BOSCHLTD",
+   "on": "2026-12-23"
   }
  ],
  "closed": [
@@ -122,6 +130,15 @@
    "entry": 4599.7,
    "exit": 4290,
    "ret": -0.0673,
+   "why": "stop"
+  },
+  {
+   "sym": "TFCILTD",
+   "entryDate": "2026-12-15",
+   "exitDate": "2026-12-23",
+   "entry": 166,
+   "exit": 157,
+   "ret": -0.0542,
    "why": "stop"
   }
  ],
@@ -275,6 +292,12 @@
    "v": 100.1646,
    "vs": 100.0849,
    "x": 0.5085
+  },
+  {
+   "d": "2026-12-23",
+   "v": 95.0301,
+   "vs": 94.9455,
+   "x": 0.4315
   }
  ],
  "skipped": [
@@ -532,16 +555,36 @@
    "date": "2026-12-22",
    "sym": "KALYANKJIL",
    "width": 0.1181
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "CUPID",
+   "width": 0.1587
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "SONACOMS",
+   "width": 0.0837
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "SHALPAINTS",
+   "width": 0.1932
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "PVRINOX",
+   "width": 0.0987
   }
  ],
- "slipCum": 0.0797198350678067,
+ "slipCum": 0.08451771568288295,
  "cashDays": {
   "credited": 20,
-  "missing": 5
+  "missing": 6
  },
  "started": "2026-11-17",
- "lastSignal": "2026-12-17",
- "lastStep": "2026-12-22",
+ "lastSignal": "2026-12-23",
+ "lastStep": "2026-12-23",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -991,10 +1034,52 @@
    "dip": "average",
    "volRatio": 0.9313,
    "tight": 0.0591
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "CUPID",
+   "dip": "average",
+   "volRatio": 0.8781,
+   "tight": 0.1646
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "SONACOMS",
+   "dip": "average",
+   "volRatio": 0.5424,
+   "tight": 0.0399
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "SHALPAINTS",
+   "dip": "average",
+   "volRatio": 1.3523,
+   "tight": 0.2336
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "PVRINOX",
+   "dip": "run",
+   "volRatio": 0.4568,
+   "tight": 0.0593
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "TORNTPHARM",
+   "dip": "average",
+   "volRatio": 0.5042,
+   "tight": 0.0583
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "MARICO",
+   "dip": "average",
+   "volRatio": 0.5469,
+   "tight": 0.0349
   }
  ],
  "costs": {
   "2026-11": 0.03501155155625587,
-  "2026-12": 0.10449815981240586
+  "2026-12": 0.1128944508887893
  }
 }

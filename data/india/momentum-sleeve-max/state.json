@@ -275,7 +275,7 @@
   },
   "high": {
    "TFCILTD": 176.67,
-   "LAURUSLABS": 2860,
+   "LAURUSLABS": 2881.3,
    "ATHERENERG": 2205,
    "WELCORP": 2391.4,
    "SONACOMS": 1005,
@@ -284,7 +284,7 @@
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
    "BOSCHLTD": 59100,
-   "ACUTAAS": 4443.5,
+   "ACUTAAS": 4525,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
@@ -295,7 +295,7 @@
    "PAYTM": 1939.9,
    "PNB": 155.33,
    "ETERNAL": 412.35,
-   "AEGISLOG": 1481.9,
+   "AEGISLOG": 1574.1,
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
    "HFCL": 215,
@@ -495,6 +495,10 @@
   {
    "d": "2026-12-22",
    "v": 102.6609
+  },
+  {
+   "d": "2026-12-23",
+   "v": 101.5685
   }
  ],
  "monthly": {
@@ -503,8 +507,8 @@
    "v": 102.9456
   },
   "2026-12": {
-   "d": "2026-12-22",
-   "v": 102.6609
+   "d": "2026-12-23",
+   "v": 101.5685
   }
  },
  "stops": [
@@ -517,7 +521,12 @@
    "ret": -0.2888
   }
  ],
- "stopQueue": [],
- "stopChecked": "2026-12-22",
+ "stopQueue": [
+  {
+   "sym": "BOSCHLTD",
+   "on": "2026-12-23"
+  }
+ ],
+ "stopChecked": "2026-12-23",
  "gone": []
 }

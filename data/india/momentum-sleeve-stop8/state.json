@@ -2,13 +2,11 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 20.15738969174722,
+  "cash": 31.966164044398965,
   "shares": {
-   "TFCILTD": 0.0211751180779131,
    "LAURUSLABS": 0.0020554195192874214,
    "DIVISLAB": 0.000428395909368542,
    "ATHERENERG": 0.0026589033065360043,
-   "WELSPUNLIV": 0.009164599106541636,
    "SAILIFE": 0.0009473907665336172,
    "SONACOMS": 0.0026049409941499503,
    "PVRINOX": 0.0009254350228922561,
@@ -23,10 +21,8 @@
    "KALYANKJIL": 0.007388992131169707,
    "GLENMARK": 0.0008118493962476465,
    "KOTAKBANK": 0.01005640542518454,
-   "PAYTM": 0.0029137645539674263,
    "NYKAA": 0.0048203578967623995,
    "ETERNAL": 0.013947292632889425,
-   "STYLEBAAZA": 0.0021386835309196613,
    "COFORGE": 0.0021084025633367086
   },
   "lastValue": {
@@ -561,11 +557,9 @@
    "ASAHIINDIA": 225570332.6
   },
   "entry": {
-   "TFCILTD": 158.16,
    "LAURUSLABS": 2529,
    "DIVISLAB": 9965,
    "ATHERENERG": 1774.6,
-   "WELSPUNLIV": 283,
    "SAILIFE": 1860.4,
    "SONACOMS": 909.7,
    "PVRINOX": 1520,
@@ -580,25 +574,21 @@
    "KALYANKJIL": 703.5,
    "GLENMARK": 2904.5,
    "KOTAKBANK": 516.9,
-   "PAYTM": 1784,
    "NYKAA": 354.4,
    "ETERNAL": 372.7,
-   "STYLEBAAZA": 535,
    "COFORGE": 2104.9
   },
   "high": {
-   "TFCILTD": 176.67,
-   "LAURUSLABS": 2860,
+   "LAURUSLABS": 2881.3,
    "DIVISLAB": 12924,
    "ATHERENERG": 2205,
-   "WELSPUNLIV": 292.3,
-   "SAILIFE": 2157,
+   "SAILIFE": 2217.9,
    "SONACOMS": 1005,
    "PVRINOX": 1740.1,
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
    "BOSCHLTD": 59100,
-   "ACUTAAS": 4443.5,
+   "ACUTAAS": 4525,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
@@ -606,10 +596,8 @@
    "KALYANKJIL": 725.8,
    "GLENMARK": 3330.8,
    "KOTAKBANK": 529.95,
-   "PAYTM": 1784,
    "NYKAA": 385,
    "ETERNAL": 412.35,
-   "STYLEBAAZA": 719,
    "COFORGE": 2330
   },
   "startedFill": "2026-11-03"
@@ -843,6 +831,10 @@
   {
    "d": "2026-12-22",
    "v": 105.5949
+  },
+  {
+   "d": "2026-12-23",
+   "v": 104.2928
   }
  ],
  "monthly": {
@@ -851,8 +843,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-22",
-   "v": 105.5949
+   "d": "2026-12-23",
+   "v": 104.2928
   }
  },
  "stops": [
@@ -983,26 +975,46 @@
    "entry": 150,
    "price": 141.22,
    "ret": -0.0585
+  },
+  {
+   "sym": "TFCILTD",
+   "signalDate": "2026-12-22",
+   "fillDate": "2026-12-23",
+   "entry": 158.16,
+   "price": 157,
+   "ret": -0.0073
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "signalDate": "2026-12-22",
+   "fillDate": "2026-12-23",
+   "entry": 283,
+   "price": 261.2,
+   "ret": -0.077
+  },
+  {
+   "sym": "PAYTM",
+   "signalDate": "2026-12-22",
+   "fillDate": "2026-12-23",
+   "entry": 1784,
+   "price": 1632,
+   "ret": -0.0852
+  },
+  {
+   "sym": "STYLEBAAZA",
+   "signalDate": "2026-12-22",
+   "fillDate": "2026-12-23",
+   "entry": 535,
+   "price": 634,
+   "ret": 0.185
   }
  ],
  "stopQueue": [
   {
-   "sym": "TFCILTD",
-   "on": "2026-12-22"
-  },
-  {
-   "sym": "WELSPUNLIV",
-   "on": "2026-12-22"
-  },
-  {
-   "sym": "PAYTM",
-   "on": "2026-12-22"
-  },
-  {
-   "sym": "STYLEBAAZA",
-   "on": "2026-12-22"
+   "sym": "BOSCHLTD",
+   "on": "2026-12-23"
   }
  ],
- "stopChecked": "2026-12-22",
+ "stopChecked": "2026-12-23",
  "gone": []
 }

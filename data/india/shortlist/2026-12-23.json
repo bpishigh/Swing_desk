@@ -1,0 +1,42 @@
+{
+ "signalDate": "2026-12-23",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "DYNAMATECH",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 15410.76,
+   "limit": 15564.87,
+   "stop": 14402,
+   "atrPct": 2.99
+  },
+  {
+   "sym": "FREDUN",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1811.91,
+   "limit": 1830.03,
+   "stop": 1682.9,
+   "atrPct": 2.93
+  },
+  {
+   "sym": "INDGN",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 727.45,
+   "limit": 734.73,
+   "stop": 687.25,
+   "atrPct": 2.9
+  },
+  {
+   "sym": "SANATHAN",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 646.29,
+   "limit": 652.75,
+   "stop": 602.55,
+   "atrPct": 4.29
+  }
+ ]
+}

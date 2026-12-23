@@ -78,7 +78,17 @@
   "ANURAS": 649477373.2950001,
   "SHADOWFAX": 1160737184.8075001
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-23",
+  "buys": [
+   {
+    "sym": "MANKIND",
+    "value": 1183328642.835,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -207,17 +217,23 @@
    "v": 99.1121,
    "vs": 99.0941,
    "x": 0.1686
+  },
+  {
+   "d": "2026-12-23",
+   "v": 99.3621,
+   "vs": 99.3441,
+   "x": 0.1707
   }
  ],
  "skipped": [],
  "slipCum": 0.018032075861711173,
  "cashDays": {
   "credited": 16,
-  "missing": 5
+  "missing": 6
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-18",
- "lastStep": "2026-12-22",
+ "lastSignal": "2026-12-23",
+ "lastStep": "2026-12-23",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -423,6 +439,13 @@
    "ret126": 1.103,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "MANKIND",
+   "ret126": 0.119,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

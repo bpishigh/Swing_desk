@@ -77,7 +77,7 @@
    "sh": 0.0018764097744360902,
    "entry": 2660,
    "entryDate": "2026-11-12",
-   "high": 2832.5,
+   "high": 2840,
    "stop": 0.25
   },
   "DRREDDY": {
@@ -98,7 +98,7 @@
    "sh": 0.0012506299052722058,
    "entry": 4090,
    "entryDate": "2026-12-02",
-   "high": 4443.5,
+   "high": 4525,
    "stop": 0.25
   },
   "BOSCHLTD": {
@@ -174,7 +174,12 @@
   "WOCKPHARMA": 1628741059.4
  },
  "pending": null,
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "BOSCHLTD",
+   "on": "2026-12-23"
+  }
+ ],
  "closed": [
   {
    "sym": "APOLLO",
@@ -406,17 +411,23 @@
    "v": 103.127,
    "vs": 102.9567,
    "x": 1.0001
+  },
+  {
+   "d": "2026-12-23",
+   "v": 99.2926,
+   "vs": 99.1224,
+   "x": 1.0001
   }
  ],
  "skipped": [],
  "slipCum": 0.1702832898480556,
  "cashDays": {
   "credited": 23,
-  "missing": 5
+  "missing": 6
  },
  "started": "2026-11-12",
  "lastSignal": "2026-12-01",
- "lastStep": "2026-12-22",
+ "lastStep": "2026-12-23",
  "lastNavDate": "2026-12-16",
  "costs": {
   "2026-11": 0.1750000000000001,
