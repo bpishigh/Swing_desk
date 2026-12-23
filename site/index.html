@@ -247,6 +247,7 @@ button.stk { font:inherit; font-weight:700; color:var(--ink); background:none; b
   <nav role="tablist" aria-label="Sections">
     <button role="tab" id="t-today" aria-selected="true">Today</button>
     <button role="tab" id="t-strat" aria-selected="false">Strategies</button>
+    <button role="tab" id="t-scores" aria-selected="false">Stock scores</button>
     <button role="tab" id="t-portfolio" aria-selected="false">Portfolio</button>
     <button role="tab" id="t-funds" aria-selected="false">Funds</button>
     <button role="tab" id="t-ref" aria-selected="false">Reference</button>
@@ -264,9 +265,9 @@ const pctVs = (c, s) => (typeof c === 'number' && typeof s === 'number' && s ? (
 const ist = (iso) => (iso ? new Date(iso).toLocaleString('en-GB', { timeZone: 'Asia/Kolkata', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }) + ' IST' : '–');
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : '–');
 let D = null; let tab = 'today';
-const GROUPS = { today: ['today', 'market'], strat: ['scan', 'paper'], portfolio: ['portfolio'], funds: ['funds', 'fundsall'], ref: ['rules', 'howto', 'docs'] };
+const GROUPS = { today: ['today', 'market'], strat: ['scan', 'paper'], portfolio: ['portfolio'], funds: ['funds', 'fundsall'], scores: ['stockscores'], ref: ['rules', 'howto', 'docs'] };
 const SUBS = { today: [['today', 'Overview'], ['market', 'Market detail']], funds: [['funds', 'By category'], ['fundsall', 'All funds vs index']], ref: [['rules', 'Engine Rules'], ['howto', 'How to use'], ['docs', 'Docs']] };
-const lastIn = { ref: 'rules', today: 'today', funds: 'funds', strat: 'scan' };
+const lastIn = { scores: 'stockscores', ref: 'rules', today: 'today', funds: 'funds', strat: 'scan' };
 const groupOf = (t) => Object.keys(GROUPS).find((g) => GROUPS[g].includes(t));
 const subNav = (t) => { const g = groupOf(t); if (!SUBS[g]) return ''; return `<div class="subnav chips" role="group" aria-label="Section pages">${SUBS[g].map(([k, l]) => `<button class="chip-btn" data-go="${k}" aria-pressed="${t === k}">${l}</button>`).join('')}</div>`; };
 const sortState = { screen: { key: 'sector', dir: 1 }, sectIndia: { key: 'rank', dir: 1 }, sectUS: { key: 'rank', dir: 1 } };
@@ -606,16 +607,26 @@ function stratHead(s) {
   const stt = stratState(s), live = s.status === 'live';
   return `<div class="shead"><div class="eyebrow">${esc(FAMS[p.fam][0])}${s.rule ? ' · ' + esc(s.rule) : ''}</div><div class="stitle"><h2>${esc(s.name.replace(/ \(US\)$/, ''))}</h2><span class="pill ${live ? 'live' : ''}">${live ? 'Live: sends real alerts' : 'Paper only'}</span><span class="pill ${stateCls(stt)}">${esc(stt)}</span></div><p class="lead">${esc(p.short)}</p><button class="defbtn" data-def="1" aria-expanded="${defOpen}">${defOpen ? 'Hide definition' : 'Show full definition'}</button>${defOpen ? `<div class="defbox"><p class="what">${esc(p.what)}</p><div class="facts"><div class="fact"><b>When it trades</b><span>${esc(p.when)}</span></div><div class="fact"><b>Protection</b><span>${esc(p.stop)}</span></div><div class="fact"><b>Why we test it</b><span>${esc(p.why)}</span></div></div>${s.market === 'us' && !live ? `<p class="us">${US_NOTE}</p>` : ''}</div>` : ''}</div>`;
 }
-function stockScoreFold() {
-  const z = D.stockScores; if (!z?.rows?.length) return '';
-  const f = (v) => (v == null ? '' : Math.round(v * 100)), body = (rows) => rows.map((r) => `<tr><td class="num">${r[5] ?? ''}</td><td><b>${esc(r[0])}</b></td><td>${esc(r[1] || '')}</td><td class="num"><b>${f(r[2])}</b></td><td class="num">${f(r[3])}</td><td class="num">${f(r[4])}</td><td>${esc((r[6] || []).map((x) => ({ MOMENTUM: 'Momentum', CARMOM: 'Earnings reaction + momentum', NEWHIGH: 'New highs' }[x] || x)).join(', '))}${r[7]?.length ? `<span class="note"> · forward: ${esc(r[7].map((x) => ({ MOMPROFIT: 'Momentum + profit growth', LOWVOL: 'Low volatility' }[x] || x)).join(', '))}</span>` : ''}</td></tr>`).join('');
-  const ranked = z.rows.filter((r) => r[2] != null);
-  return `<details class="fold"><summary>One score per stock (${z.counts.withC} scored)</summary><p class="note">Each stock gets a technical score (trend, 12-1 month momentum, nearness to the 52-week high, industry momentum, low volatility) and a fundamental score (quality, earnings yield, revenue growth, profit growth, low dilution). Each part is its percentile among tonight's top 500 by traded value, a score is the plain average of its parts, and the consolidated score is the average of the two, 0 to 100. Information only. In the monthly test since 2021 the order is right (top fifth beat bottom fifth by 1.8% a month) but the top fifth did not beat the whole list by enough after costs to pass, and momentum alone did about as well, so nothing is traded on it. The last column lists which signals that passed a registered test the stock is in tonight (12-1 momentum in the top third, earnings reaction with momentum, new-high leaders), and, in small type, the two forward books still being proven. Tonight the overall score rises with the number of passed signals (rank correlation ${z.alignment?.spearmanCvsPassedCount ?? ''}); almost all of that link comes from the technical half (${z.alignment?.spearmanTvsPassedCount ?? ''}), the fundamental half barely moves with it (${z.alignment?.spearmanFvsPassedCount ?? ''}). As of ${esc(z.asOf)}.</p><div class="tablewrap"><table style="min-width:640px"><thead><tr><th class="num">Rank</th><th>Stock</th><th>Industry</th><th class="num">Overall</th><th class="num">Technical</th><th class="num">Fundamental</th><th>Signals with a passed test</th></tr></thead><tbody>${body(ranked)}</tbody></table></div></details>`;
+let ssq = '', ssSort = 'C';
+const SSN = { MOMENTUM: 'Momentum', CARMOM: 'Earnings reaction + momentum', NEWHIGH: 'New highs', MOMPROFIT: 'Momentum + profit growth', LOWVOL: 'Low volatility' };
+function viewStockScores() {
+  const z = D.stockScores;
+  if (!z?.rows?.length) return '<div class="shead"><div class="stitle"><h2>Stock scores</h2></div></div><div class="sbody"><p class="note">No scores yet. They appear after the first night the company figures are built.</p></div>';
+  const f = (v) => (v == null ? '' : Math.round(v * 100)), col = { C: 2, T: 3, F: 4 }[ssSort];
+  const rows = z.rows.filter((r) => r[col] != null).slice().sort((a, b) => b[col] - a[col] || (a[0] < b[0] ? -1 : 1));
+  const tr = rows.map((r, i) => `<tr data-q="${esc((r[0] + ' ' + (r[1] || '')).toLowerCase())}"><td class="num">${i + 1}</td><td><b>${esc(r[0])}</b></td><td>${esc(r[1] || '')}</td><td class="num">${ssSort === 'C' ? '<b>' + f(r[2]) + '</b>' : f(r[2])}</td><td class="num">${ssSort === 'T' ? '<b>' + f(r[3]) + '</b>' : f(r[3])}</td><td class="num">${ssSort === 'F' ? '<b>' + f(r[4]) + '</b>' : f(r[4])}</td><td>${esc((r[6] || []).map((x) => SSN[x] || x).join(', '))}${r[7]?.length ? `<span class="note"> · forward: ${esc(r[7].map((x) => SSN[x] || x).join(', '))}</span>` : ''}</td></tr>`).join('');
+  const al = z.alignment || {};
+  return `<div class="shead"><div class="eyebrow">Information only</div><div class="stitle"><h2>Stock scores</h2></div><p class="lead">One technical, one fundamental and one overall score (0 to 100) for each of the top 500 stocks by traded value. Nothing is traded on these.</p></div>
+  <div class="sbody"><div class="row" style="gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 12px"><input id="ssearch" class="sel" type="search" placeholder="Search a stock or industry" value="${esc(ssq)}" aria-label="Search stock scores" style="min-width:240px"><div class="chips" role="group" aria-label="Sort by">${[['C', 'Overall'], ['T', 'Technical'], ['F', 'Fundamental']].map(([k, l]) => `<button class="chip-btn" data-sssort="${k}" aria-pressed="${ssSort === k}">${l}</button>`).join('')}</div><span class="note" id="sscount"></span></div>
+  <div class="tablewrap"><table style="min-width:680px"><thead><tr><th class="num">Rank</th><th>Stock</th><th>Industry</th><th class="num">Overall</th><th class="num">Technical</th><th class="num">Fundamental</th><th>Signals with a passed test</th></tr></thead><tbody>${tr}</tbody></table></div>
+  <details class="fold"><summary>How to read this</summary><p class="note">The technical score averages five parts: trend, 12-1 month momentum, nearness to the 52-week high, industry momentum and low volatility. The fundamental score averages five: quality, earnings yield, revenue growth, profit growth and low dilution. Each part is the stock's percentile among tonight's 500 names; a score is the plain average of its parts; the overall score is the average of the technical and fundamental scores. A stock needs at least four technical and three fundamental parts to get that score, so banks, recent listings and names behind a demerger often show a technical score only.</p>
+  <p class="note">What the tests say: in the monthly test since 2021 the order is right (top fifth beat bottom fifth by about 1.8% a month), but the top fifth did not beat the whole list by enough after costs to pass, and momentum alone did about as well. The last column lists the signals that passed a registered test (12-1 momentum in the top third, earnings reaction with momentum, new-high leaders) that the stock is in tonight, and in small type the two forward books still being proven. Tonight the overall score rises with the number of passed signals (rank correlation ${al.spearmanCvsPassedCount ?? ''}); nearly all of that comes from the technical half (${al.spearmanTvsPassedCount ?? ''}); the fundamental half barely moves with it (${al.spearmanFvsPassedCount ?? ''}). As of ${esc(z.asOf)}.</p></details></div>`;
 }
+function applyS() { const q = ssq.trim().toLowerCase(); let n = 0; document.querySelectorAll('tr[data-q]').forEach((r) => { const hit = !q || r.dataset.q.includes(q); r.style.display = hit ? '' : 'none'; if (hit) n++; }); const c = document.getElementById('sscount'); if (c) c.textContent = q ? `${n} shown` : ''; }
 function overlapPage(m) {
   const o = D.books?.overlap, head = `<div class="shead"><div class="eyebrow">Compare</div><div class="stitle"><h2>Overlap: which stocks the books share</h2></div><p class="lead">A stock qualifies in a book when it ranks in that book's top 20. Stocks that qualify in the most books come first. For diagnosis only: it shows whether the books are separate ideas or one idea counted several times, and it adds no pass or kill line. Paper only.</p></div>`;
   if (m !== 'in') return head + '<div class="sbody"><p class="note">India only for now.</p></div>';
-  if (!o || !o.names?.length) return head + '<div class="sbody"><p class="note">No overlap yet. It appears after the first night the company figures are built and the books read them.</p>' + stockScoreFold() + '</div>';
+  if (!o || !o.names?.length) return head + '<div class="sbody"><p class="note">No overlap yet. It appears after the first night the company figures are built and the books read them.</p></div>';
   const bs = o.books, n = bs.length, shorts = bs.map((b) => b.short);
   const grp = (c) => (c >= 3 ? `In ${c} of ${n} books` : c === 2 ? 'In two books' : 'In one book only');
   const rows = (list) => list.map((x) => `<tr><td><b>${esc(x.sym)}</b></td><td>${esc(x.industry || '')}</td><td class="num">${x.count}</td>${shorts.map((s) => `<td class="num">${x.ranks[s] ?? ''}</td>`).join('')}</tr>`).join('');
@@ -628,7 +639,7 @@ function overlapPage(m) {
   return head + `<div class="sbody">${top.length ? top.map(sect).join('') : '<p class="note">No stock qualifies in more than one book tonight.</p>'}
   <details class="fold"${top.length ? '' : ' open'}><summary>${esc(grp(1))} (${rest.length})</summary><div class="tablewrap"><table style="table-layout:fixed;min-width:640px"><thead>${heads}</thead><tbody>${rows(rest)}</tbody></table></div></details>
   <details class="fold"><summary>Pair overlap and rank likeness</summary><p class="note">Each cell is the number of top-20 names two books share; the figure in brackets is how alike their full rankings are over the names both rank (+1 identical order, 0 unrelated, -1 reversed; left out under 10 common names). The diagonal is each book's own count of qualifying names. Cell numbers in the table above are each book's rank.</p>${grid}</details>
-  <p class="note">As of ${esc(o.asOf)}. ${hist.length > 1 ? 'Month by month history is kept in docs and the data folder.' : ''}</p>${stockScoreFold()}</div>`;
+  <p class="note">As of ${esc(o.asOf)}. ${hist.length > 1 ? 'Month by month history is kept in docs and the data folder.' : ''}</p></div>`;
 }
 function scoresPage(m) {
   const bs = (D.strategies || []).filter((x) => x.market === m && x.view === 'book_list' && bk(x.id)?.scorecard);
@@ -1151,10 +1162,10 @@ function swCopy() {
 function render() {
   if (!D) return;
   SPARKS.length = 0; const g = groupOf(tab); if (g && lastIn[g] !== undefined) lastIn[g] = tab;
-  $('#main').innerHTML = subNav(tab) + { today: viewToday, market: viewMarket, funds: viewFunds, fundsall: viewFundsAll, health: viewHealth, portfolio: viewPortfolio, store: viewStore, scan: viewScan, paper: viewPaper, rules: viewRules, log: viewLog, docs: viewDocs, howto: viewHowto }[tab]();
+  $('#main').innerHTML = subNav(tab) + { today: viewToday, market: viewMarket, funds: viewFunds, fundsall: viewFundsAll, health: viewHealth, stockscores: viewStockScores, portfolio: viewPortfolio, store: viewStore, scan: viewScan, paper: viewPaper, rules: viewRules, log: viewLog, docs: viewDocs, howto: viewHowto }[tab]();
   document.querySelectorAll('nav button').forEach((b) => b.setAttribute('aria-selected', String(b.id === 't-' + g)));
   if (tab === 'scan') hydrateCharts();
-  drawSparks(); tidyLong(); applyRq();
+  drawSparks(); tidyLong(); applyRq(); if (tab === 'stockscores') applyS();
   $('#foot').innerHTML = [['log', 'Engine Rules change log'], ['store', 'Data store'], ['health', 'Data health']].map(([k, l]) => `<button data-foot="${k}" ${tab === k ? 'aria-current="page"' : ''}>${l}</button>`).join('');
 }
 const toggleRow = (r) => { const k = r.dataset.open; scanOpen.has(k) ? scanOpen.delete(k) : scanOpen.add(k); render(); };
@@ -1263,7 +1274,7 @@ document.addEventListener('pointermove', (e) => {
 });
 let rq = '';
 function applyRq() { const q = rq.trim().toLowerCase(); document.querySelectorAll('details.rsec').forEach((d) => { const hit = !q || d.textContent.toLowerCase().includes(q); d.style.display = hit ? '' : 'none'; if (q && hit) d.open = true; }); }
-document.addEventListener('input', (e) => { if (e.target.id === 'rsearch') { rq = e.target.value; applyRq(); } });
+document.addEventListener('input', (e) => { if (e.target.id === 'rsearch') { rq = e.target.value; applyRq(); } if (e.target.id === 'ssearch') { ssq = e.target.value; applyS(); } });
 document.addEventListener('keydown', (e) => { if (e.key !== 'Enter' && e.key !== ' ') return; const r = e.target.closest?.('tr[data-open]'); if (r) { e.preventDefault(); toggleRow(r); } });
 document.addEventListener('click', (e) => {
   const sb = e.target.closest('[data-stock]'); if (sb) { e.stopPropagation(); return openStock(sb.dataset.stock); }
@@ -1279,6 +1290,7 @@ document.addEventListener('click', (e) => {
   if (t.dataset.foot) { tab = t.dataset.foot; history.replaceState(null, '', '#' + tab); window.scrollTo(0, 0); return render(); }
   if (t.dataset.bg) { const [to, id] = t.dataset.bg.split(':'); stratSel.in = id; scoresView = false; overlapView = false; scanMkt = paperMkt = 'in'; tab = to; history.replaceState(null, '', '#' + tab); window.scrollTo(0, 0); return render(); }
   if (t.dataset.def) { defOpen = !defOpen; return render(); }
+  if (t.dataset.sssort) { ssSort = t.dataset.sssort; return render(); }
   if (t.dataset.overlap) { overlapView = true; scoresView = false; if (groupOf(tab) !== 'strat') tab = 'scan'; window.scrollTo(0, 0); return render(); }
   if (t.dataset.scores) { scoresView = true; overlapView = false; if (groupOf(tab) !== 'strat') tab = 'scan'; window.scrollTo(0, 0); return render(); }
   if (t.dataset.strat) { const [m, id] = t.dataset.strat.split(':'); stratSel[m] = id; scoresView = false; overlapView = false; window.scrollTo(0, 0); return render(); }
