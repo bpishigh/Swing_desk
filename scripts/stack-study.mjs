@@ -102,5 +102,5 @@ const diffs = (a, b) => { const A = new Map(RR[b].map((r) => [r.D, r])), rows = 
 log('\nNESTED on the same start months (6-month hold): STACK minus each control, net');
 for (const c of ['MOM', 'NH', 'CARMOM']) { const d = diffs(`STACK${PH}`, `${c}${PH}`); log(`  STACK vs ${c}: ${pc(d.mean)} (years positive ${pc(d.posYears)}, months ${d.n})`); }
 const dx = diffs(`EXTRA${PH}`, `CARMOM${PH}`); log(`  EXTRA vs CARMOM: ${pc(dx.mean)} (years positive ${pc(dx.posYears)}, months ${dx.n})`);
-const ov = months.map((m) => (m.sets.STACK.size ? [...m.sets.CARMOM].filter((s) => m.sets.STACK.has(s)).length / m.sets.STACK.size : null)).filter(ok); log(`\nshare of the STACK basket that is CARMOM names: ${pc(mean(ov))}; basket size ${Math.round(mean(months.map((m) => m.sets.STACK.size)))} names a month`);
+const ovl = months.map((m) => (m.sets.STACK.size ? [...m.sets.CARMOM].filter((s) => m.sets.STACK.has(s)).length / m.sets.STACK.size : null)).filter(ok); log(`\nshare of the STACK basket that is CARMOM names: ${pc(mean(ovl))}; basket size ${Math.round(mean(months.map((m) => m.sets.STACK.size)))} names a month`);
 writeFileSync('docs/replay/STACK-explore-output.txt', out.join('\n') + '\n');
