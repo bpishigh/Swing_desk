@@ -1,5 +1,8 @@
 # Swing Desk status: what is confident, what is not, what is left (17 Oct 2026)
 
+## Update 24 Dec 2026
+**STACK forward book registered and started (C-296).** Owner go on the proposal to stack the signals that passed tests. Book sk-c296-stack buys names carrying two or more of: 12-1 momentum top third, the CARMOM signal, a new 252-session high in the last 21 sessions. Forward only (no backtest; the inputs passed on the same history). First look 117 names (69 CARMOM). First signal at the first close after 24 Dec; reads Jun and Dec 2027; pass bar in docs/replay/STACK-PREREG.md. Stock scores moved to its own tab with search and sort (23 to 24 Dec).
+
 ## Update 23 Dec 2026
 **One score per stock built (C-295, information only).** Owner asked for a consolidated score for each stock. It uses the registered SCORES rule unchanged (C-288): technical score from trend, 12-1 momentum, 52-week-high nearness, industry momentum and low volatility; fundamental score from quality, earnings yield, revenue growth, profit growth and low dilution; each part is a percentile among the top 500 by traded value, scores are plain averages, and the consolidated score is the average of the two. First run (23 Dec): 478 names, 393 with all three scores. Nightly step `scripts/stock-scores.mjs` in india-stocks, output `data/india/scores/latest.json` (dated monthly copy for a point-in-time log), folded table on the Overlap page. Marks which names are in tonight's MOMPROFIT and CARMOM signals. It is not a strategy: the tests (C-288, C-289) show the order is right but not a tradable edge after costs, and momentum alone does about as well. Tests 828 of 828.
 

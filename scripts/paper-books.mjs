@@ -16,6 +16,7 @@ import { magic, magicRanked, piotroski, piotroskiRanked, piotroskiPool, fullQual
 import { lowVol } from '../src/engine/low-vol.ts';
 import { momProfit } from '../src/engine/mom-profit.ts';
 import { carMom } from '../src/engine/car-mom.ts';
+import { stack } from '../src/engine/stack-signals.ts';
 import { stepEw } from '../src/engine/equal-weight.ts';
 import { selectSleeve } from '../src/engine/momentum-sleeve.ts';
 import { trendTemplate } from '../src/engine/sleeve-filters.ts';
@@ -127,6 +128,7 @@ for (const b of books) {
       if (b.signal === 'deliveryAccum') return deliveryAccum({ el: el500, series, t, dates, held, fund: fundRows, st: stx, group: (sym) => industry[sym] ?? null }, delivEnv, plog);
     if (BA_SIGNALS.has(b.signal)) { if (!fundOk) { st.fundMissing = (st.fundMissing ?? 0) + 1; return null; } const bx = { el: el500, series, t, dates, held, fund: fundRows, st: stx, group: (sym) => industry[sym] ?? null };
       return b.signal === 'valueLite' ? valueLite(bx) : b.signal === 'qualityLite' ? qualityLite(bx) : b.signal === 'fallen' ? fallen(bx) : b.signal === 'compounder' ? compounder(bx) : b.signal === 'magic' ? magic(bx) : b.signal === 'piotroski' ? piotroski(bx) : b.signal === 'fullQuality' ? fullQuality(bx) : pead(bx, wide, plog); }
+    if (b.signal === 'stack') { if (!fundOk) { st.fundMissing = (st.fundMissing ?? 0) + 1; return null; } return stack({ el: el500, series, t, dates, held, fund: fundRows, st: stx }, { started: !!stx.started }); }
     if (b.signal === 'carMom') { if (!fundOk) { st.fundMissing = (st.fundMissing ?? 0) + 1; return null; } return carMom({ el: el500, series, t, dates, held, fund: fundRows, st: stx }, { started: !!stx.started }); }
     if (b.signal === 'momProfit') { if (!fundOk) { st.fundMissing = (st.fundMissing ?? 0) + 1; return null; } return momProfit({ el: el500, series, t, dates, held, fund: fundRows, st: stx }, { started: !!stx.started }); }
     if (b.signal === 'lowVol') { const m = +D.slice(5, 7); return lowVol({ el: el500, series, t, dates, held }, { quarterEnd: [3, 6, 9, 12].includes(m) && sessionsLeftInMonth(D, cal.sessionsBetween.bind(cal)) === 0, started: !!stx.started }); }

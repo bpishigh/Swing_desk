@@ -243,6 +243,15 @@
       "startAfter": "2026-12-18",
       "comparator": "n500",
       "batch": "A"
+    },
+    {
+      "id": "sk-c296-stack",
+      "rule": "C-296",
+      "name": "Stacked passed signals (momentum, earnings reaction, new highs)",
+      "signal": "stack",
+      "startAfter": "2026-12-24",
+      "comparator": "n500",
+      "batch": "A"
     }
   ],
   "navFunds": [

@@ -1039,6 +1039,24 @@
       ],
       "checks": [],
       "stops": {}
+    },
+    {
+      "id": "sk-c296-stack",
+      "name": "Stacked passed signals (momentum, earnings reaction, new highs)",
+      "market": "in",
+      "status": "paper_only",
+      "rule": "C-296",
+      "view": "book_list",
+      "startAfter": "2026-12-24",
+      "dataFile": "data/india/books/sk-c296-stack/latest.json",
+      "benchmarks": [
+        "nifty200",
+        "nifty500",
+        "monthly-twin",
+        "momentum-fund"
+      ],
+      "checks": [],
+      "stops": {}
     }
   ]
 }
