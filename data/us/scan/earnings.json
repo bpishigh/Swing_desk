@@ -1,44 +1,28 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "source": "Nasdaq earnings-date (estimates)",
  "dates": {
   "ATEN": {
    "date": "2027-02-03",
-   "sessions": 30,
+   "sessions": 29,
    "inWindow": false,
    "estimated": true
   },
-  "ZIM": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "PANW": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
+   "date": "2027-02-16",
+   "sessions": 38,
+   "inWindow": false,
+   "estimated": true
   },
   "ANET": {
    "date": "2027-02-11",
-   "sessions": 36,
-   "inWindow": false,
-   "estimated": true
-  },
-  "BIP": {
-   "date": "2027-02-04",
-   "sessions": 31,
+   "sessions": 35,
    "inWindow": false,
    "estimated": true
   },
   "VVV": {
    "date": "2027-02-03",
-   "sessions": 30,
-   "inWindow": false,
-   "estimated": true
-  },
-  "RCL": {
-   "date": "2027-02-04",
-   "sessions": 31,
+   "sessions": 29,
    "inWindow": false,
    "estimated": true
   }
