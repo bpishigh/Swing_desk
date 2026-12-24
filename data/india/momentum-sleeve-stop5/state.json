@@ -571,13 +571,13 @@
    "AEGISLOG": 1280.7
   },
   "high": {
-   "DIVISLAB": 12924,
+   "DIVISLAB": 12929,
    "ATHERENERG": 2205,
-   "SAILIFE": 2217.9,
+   "SAILIFE": 2250.6,
    "SONACOMS": 1005,
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
-   "ACUTAAS": 4525,
+   "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
@@ -586,7 +586,7 @@
    "KOTAKBANK": 529.95,
    "NYKAA": 385,
    "ETERNAL": 412.35,
-   "AEGISLOG": 1574.1
+   "AEGISLOG": 1576.6
   },
   "startedFill": "2026-11-03"
  },
@@ -825,6 +825,10 @@
   {
    "d": "2026-12-23",
    "v": 100.7611
+  },
+  {
+   "d": "2026-12-24",
+   "v": 100.6279
   }
  ],
  "monthly": {
@@ -833,8 +837,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-23",
-   "v": 100.7611
+   "d": "2026-12-24",
+   "v": 100.6279
   }
  },
  "stops": [
@@ -1128,6 +1132,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-23",
+ "stopChecked": "2026-12-24",
  "gone": []
 }

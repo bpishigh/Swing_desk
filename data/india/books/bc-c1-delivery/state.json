@@ -70,7 +70,7 @@
    "sh": 0.004910257972629668,
    "entry": 1004.35,
    "entryDate": "2026-12-21",
-   "high": 1004.35,
+   "high": 1015.2,
    "stop": 0.09164409867546414
   },
   "KPITTECH": {
@@ -107,7 +107,17 @@
   "KPITTECH": 794579619.075,
   "PERSISTENT": 2874437504.25
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-24",
+  "buys": [
+   {
+    "sym": "STLNETWORK",
+    "value": 292185940.52,
+    "stop": 0.14937745740498032
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -258,17 +268,23 @@
    "v": 97.0522,
    "vs": 96.9449,
    "x": 0.6084
+  },
+  {
+   "d": "2026-12-24",
+   "v": 96.5746,
+   "vs": 96.4673,
+   "x": 0.6065
   }
  ],
  "skipped": [],
  "slipCum": 0.10730819711774109,
  "cashDays": {
   "credited": 11,
-  "missing": 6
+  "missing": 7
  },
  "started": "2026-12-01",
- "lastSignal": "2026-12-18",
- "lastStep": "2026-12-23",
+ "lastSignal": "2026-12-24",
+ "lastStep": "2026-12-24",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -475,6 +491,17 @@
    ],
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "STLNETWORK",
+   "ratio": 2.01,
+   "reaction": 0.0306,
+   "tags": [
+    "expiry"
+   ],
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {

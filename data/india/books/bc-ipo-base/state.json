@@ -15,7 +15,12 @@
   "SBIFUNDS": 803477533.1875
  },
  "pending": null,
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "SBIFUNDS",
+   "on": "2026-12-24"
+  }
+ ],
  "closed": [],
  "daily": [
   {
@@ -35,6 +40,12 @@
    "v": 99.6889,
    "vs": 99.6839,
    "x": 0.047
+  },
+  {
+   "d": "2026-12-24",
+   "v": 99.5692,
+   "vs": 99.5642,
+   "x": 0.0459
   }
  ],
  "skipped": [
@@ -147,11 +158,11 @@
  "slipCum": 0.005,
  "cashDays": {
   "credited": 0,
-  "missing": 3
+  "missing": 4
  },
  "started": "2026-12-21",
  "lastSignal": "2026-12-18",
- "lastStep": "2026-12-23",
+ "lastStep": "2026-12-24",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {

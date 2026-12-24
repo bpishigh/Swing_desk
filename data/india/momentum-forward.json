@@ -1185,7 +1185,11 @@
    "limit": 2489.57,
    "basis": 2464.92,
    "width": 7.8,
-   "room": 0.12
+   "room": 0.12,
+   "exit": "2026-12-24",
+   "net": 0.1606,
+   "mkt": -0.0169,
+   "done": true
   },
   "ACUTAAS|2|2026-11-25": {
    "sym": "ACUTAAS",
@@ -1198,7 +1202,11 @@
    "limit": 4041,
    "basis": 4000.99,
    "width": 7.02,
-   "room": 0.46
+   "room": 0.46,
+   "exit": "2026-12-24",
+   "net": 0.1093,
+   "mkt": -0.0169,
+   "done": true
   },
   "ZYDUSLIFE|2|2026-11-25": {
    "sym": "ZYDUSLIFE",
@@ -1211,7 +1219,11 @@
    "limit": 1250.85,
    "basis": 1238.47,
    "width": 4.3,
-   "room": 0.53
+   "room": 0.53,
+   "exit": "2026-12-24",
+   "net": 0.0936,
+   "mkt": -0.0169,
+   "done": true
   },
   "SAREGAMA|2|2026-11-25": {
    "sym": "SAREGAMA",
@@ -1224,7 +1236,11 @@
    "limit": 646.58,
    "basis": 640.18,
    "width": 7.57,
-   "room": 1.1
+   "room": 1.1,
+   "exit": "2026-12-24",
+   "net": -0.0926,
+   "mkt": -0.0169,
+   "done": true
   },
   "GLAND|2|2026-11-26": {
    "sym": "GLAND",
@@ -2733,6 +2749,71 @@
    "basis": 523.54,
    "width": 7.97,
    "room": 0.27
+  },
+  "NEULANDLAB|2|2026-12-24": {
+   "sym": "NEULANDLAB",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-24",
+   "trigger": 24002.91,
+   "stop": 22405,
+   "limit": 24242.94,
+   "basis": 24002.91,
+   "width": 6.66,
+   "room": 0.14
+  },
+  "GLAND|2|2026-12-24": {
+   "sym": "GLAND",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": true,
+   "date": "2026-12-24",
+   "trigger": 3426.24,
+   "stop": 3232,
+   "limit": 3460.5,
+   "basis": 3426.24,
+   "width": 5.67,
+   "room": 0.55
+  },
+  "TIPSMUSIC|4|2026-12-24": {
+   "sym": "TIPSMUSIC",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-24",
+   "trigger": 781.56,
+   "stop": 717.3,
+   "limit": 789.38,
+   "basis": 781.56,
+   "width": 8.22,
+   "room": 1.06
+  },
+  "SPORTKING|4|2026-12-24": {
+   "sym": "SPORTKING",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-24",
+   "trigger": 240.68,
+   "stop": 219.61,
+   "limit": 243.09,
+   "basis": 240.68,
+   "width": 8.75,
+   "room": 1.51
+  },
+  "SMSPHARMA|2|2026-12-24": {
+   "sym": "SMSPHARMA",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-24",
+   "trigger": 519.74,
+   "stop": 483.5,
+   "limit": 524.94,
+   "basis": 519.74,
+   "width": 6.97,
+   "room": 0.42
   }
  },
  "lastLogged": {
@@ -2753,7 +2834,7 @@
   "ACUTAAS|4": "2026-10-26",
   "DIVISLAB|2": "2026-10-27",
   "DIVISLAB|4": "2026-10-27",
-  "GLAND|2": "2026-11-26",
+  "GLAND|2": "2026-12-24",
   "GLAND|4": "2026-12-23",
   "CPPLUS|4": "2026-12-22",
   "PTCIL|2": "2026-11-30",
@@ -2809,7 +2890,7 @@
   "SHREEJISPG|2": "2026-11-26",
   "KMEW|2": "2026-11-26",
   "IGIL|2": "2026-11-26",
-  "SMSPHARMA|2": "2026-11-26",
+  "SMSPHARMA|2": "2026-12-24",
   "SBC|1": "2026-11-27",
   "AKUMS|2": "2026-11-27",
   "SANATHAN|2": "2026-11-27",
@@ -2898,29 +2979,32 @@
   "MARINE|4": "2026-12-22",
   "AEROFLEX|2": "2026-12-22",
   "SHYAMMETL|4": "2026-12-22",
-  "AEROENTER|4": "2026-12-22"
+  "AEROENTER|4": "2026-12-22",
+  "NEULANDLAB|2": "2026-12-24",
+  "TIPSMUSIC|4": "2026-12-24",
+  "SPORTKING|4": "2026-12-24"
  },
  "summary": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
     "momentum": {
      "matured": 6,
-     "open": 7,
+     "open": 8,
      "meanNet": 0.0694,
      "win": 0.667,
      "excess": 0.0396
     },
     "others": {
-     "matured": 14,
-     "open": 28,
-     "meanNet": 0.0282,
-     "win": 0.786,
-     "excess": 0.0045
+     "matured": 15,
+     "open": 29,
+     "meanNet": 0.0325,
+     "win": 0.8,
+     "excess": 0.0116
     },
-    "diffNet": 0.0412,
-    "diffWin": -0.119,
+    "diffNet": 0.0369,
+    "diffWin": -0.133,
     "t": null
    },
    {
@@ -2947,40 +3031,40 @@
     "group": "room under 3R",
     "momentum": {
      "matured": 6,
-     "open": 7,
+     "open": 8,
      "meanNet": 0.0694,
      "win": 0.667,
      "excess": 0.0396
     },
     "others": {
-     "matured": 14,
-     "open": 26,
-     "meanNet": 0.0282,
-     "win": 0.786,
-     "excess": 0.0045
+     "matured": 15,
+     "open": 27,
+     "meanNet": 0.0325,
+     "win": 0.8,
+     "excess": 0.0116
     },
-    "diffNet": 0.0412,
-    "diffWin": -0.119,
+    "diffNet": 0.0369,
+    "diffWin": -0.133,
     "t": null
    },
    {
     "group": "stop too wide",
     "momentum": {
-     "matured": 16,
-     "open": 17,
-     "meanNet": 0.1025,
-     "win": 0.875,
-     "excess": 0.0701
+     "matured": 18,
+     "open": 15,
+     "meanNet": 0.1061,
+     "win": 0.889,
+     "excess": 0.0792
     },
     "others": {
-     "matured": 33,
-     "open": 68,
-     "meanNet": 0.0342,
-     "win": 0.606,
-     "excess": 0.0081
+     "matured": 34,
+     "open": 69,
+     "meanNet": 0.0305,
+     "win": 0.588,
+     "excess": 0.0056
     },
-    "diffNet": 0.0683,
-    "diffWin": 0.269,
+    "diffNet": 0.0756,
+    "diffWin": 0.301,
     "t": null
    }
   ]

@@ -155,17 +155,23 @@
    "v": 100.233,
    "vs": 100.219,
    "x": 0.1393
+  },
+  {
+   "d": "2026-12-24",
+   "v": 100.1547,
+   "vs": 100.1407,
+   "x": 0.1387
   }
  ],
  "skipped": [],
  "slipCum": 0.014014303934063294,
  "cashDays": {
   "credited": 10,
-  "missing": 5
+  "missing": 6
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-21",
- "lastStep": "2026-12-23",
+ "lastStep": "2026-12-24",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -649,6 +655,27 @@
    "date": "2026-12-23",
    "sym": "ALEMBICLTD",
    "ret126": 0.234,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "ARIS",
+   "ret126": 0.771,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "DBOL",
+   "ret126": 0.418,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "SANGAMIND",
+   "ret126": 0.343,
    "taken": false,
    "why": "already held"
   }

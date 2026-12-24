@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 3.9978860096218476,
+  "cash": 4.151465238736901,
   "shares": {
    "TFCILTD": 0.028622193830417298,
    "WELSPUNLIV": 0.013898945016024218,
@@ -12,7 +12,6 @@
    "SKYGOLD": 0.0025766145741572535,
    "PVRINOX": 0.0013987562544896701,
    "NAVINFLUOR": 0.0003852724817616735,
-   "BOSCHLTD": 0.000050032020789244246,
    "ACUTAAS": 0.0007551753120502872,
    "AUROPHARMA": 0.002153323345828621,
    "INDHOTEL": 0.005467434633377107,
@@ -233,7 +232,6 @@
    "SKYGOLD": 1010,
    "PVRINOX": 1583.4,
    "NAVINFLUOR": 9735.5,
-   "BOSCHLTD": 50580,
    "ACUTAAS": 3947,
    "AUROPHARMA": 1813.1,
    "INDHOTEL": 878.05,
@@ -259,13 +257,12 @@
    "TFCILTD": 176.67,
    "WELSPUNLIV": 292.3,
    "WELCORP": 2391.4,
-   "SAILIFE": 2217.9,
+   "SAILIFE": 2250.6,
    "SONACOMS": 1005,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1740.1,
    "NAVINFLUOR": 12090,
-   "BOSCHLTD": 59100,
-   "ACUTAAS": 4525,
+   "ACUTAAS": 4540,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
    "SYRMA": 1708.5,
@@ -274,7 +271,7 @@
    "NYKAA": 385,
    "PNB": 155.33,
    "STYLEBAAZA": 719,
-   "AEGISLOG": 1574.1,
+   "AEGISLOG": 1576.6,
    "MAHABANK": 107.16,
    "RADICO": 4808.6,
    "TORNTPHARM": 5264,
@@ -487,6 +484,10 @@
   {
    "d": "2026-12-23",
    "v": 97.6193
+  },
+  {
+   "d": "2026-12-24",
+   "v": 97.1137
   }
  ],
  "monthly": {
@@ -495,8 +496,8 @@
    "v": 99.547
   },
   "2026-12": {
-   "d": "2026-12-23",
-   "v": 97.6193
+   "d": "2026-12-24",
+   "v": 97.1137
   }
  },
  "stops": [
@@ -507,14 +508,17 @@
    "entry": 736.9,
    "price": 524.1,
    "ret": -0.2888
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "BOSCHLTD",
-   "on": "2026-12-23"
+   "signalDate": "2026-12-23",
+   "fillDate": "2026-12-24",
+   "entry": 50580,
+   "price": 3075,
+   "ret": -0.9392
   }
  ],
- "stopChecked": "2026-12-23",
+ "stopQueue": [],
+ "stopChecked": "2026-12-24",
  "gone": []
 }

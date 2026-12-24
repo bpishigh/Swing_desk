@@ -34,7 +34,13 @@
   "ACUTAAS": 1097945058,
   "ENRIN": 1438018586
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-24",
+  "buys": [],
+  "sells": [
+   "ENRIN"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -482,17 +488,23 @@
    "v": 104.7728,
    "vs": 104.5635,
    "x": 0.0544
+  },
+  {
+   "d": "2026-12-24",
+   "v": 104.6699,
+   "vs": 104.4606,
+   "x": 0.0535
   }
  ],
  "skipped": [],
  "slipCum": 0.209275846495356,
  "cashDays": {
   "credited": 24,
-  "missing": 20
+  "missing": 21
  },
  "started": "2026-10-21",
- "lastSignal": "2026-11-27",
- "lastStep": "2026-12-23",
+ "lastSignal": "2026-12-24",
+ "lastStep": "2026-12-24",
  "signalLog": [
   {
    "date": "2026-10-19",

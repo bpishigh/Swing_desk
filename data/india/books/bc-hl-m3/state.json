@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m3",
  "startAfter": "2026-11-19",
- "cash": 0.08869044126903655,
+ "cash": 1.654116007273894,
  "pos": {
   "TFCILTD": {
    "sh": 0.01156720741599073,
@@ -122,13 +122,6 @@
    "high": 2205,
    "stop": 0.35
   },
-  "RATNAVEER": {
-   "sh": 0.004898393016768778,
-   "entry": 405,
-   "entryDate": "2026-11-25",
-   "high": 514.55,
-   "stop": 0.35
-  },
   "SHALPAINTS": {
    "sh": 0.018327571167173942,
    "entry": 108,
@@ -175,14 +168,14 @@
    "sh": 0.0008047727551530316,
    "entry": 2457.9,
    "entryDate": "2026-11-26",
-   "high": 2881.3,
+   "high": 2916,
    "stop": 0.35
   },
   "DIVISLAB": {
    "sh": 0.00016846663159652826,
    "entry": 11741.5,
    "entryDate": "2026-11-26",
-   "high": 12924,
+   "high": 12929,
    "stop": 0.35
   },
   "SHIVAUM": {
@@ -336,7 +329,7 @@
    "sh": 0.0008074928304228967,
    "entry": 2500,
    "entryDate": "2026-12-01",
-   "high": 2580.5,
+   "high": 2594.8,
    "stop": 0.35
   },
   "ETERNAL": {
@@ -344,13 +337,6 @@
    "entry": 382,
    "entryDate": "2026-12-01",
    "high": 412.35,
-   "stop": 0.35
-  },
-  "BOSCHLTD": {
-   "sh": 0.00003773699299007098,
-   "entry": 53535,
-   "entryDate": "2026-12-01",
-   "high": 59100,
    "stop": 0.35
   }
  },
@@ -406,18 +392,38 @@
   "ETERNAL": 8533032954.219999,
   "BOSCHLTD": 2179773267.5
  },
- "pending": null,
- "stopQueue": [
+ "pending": {
+  "signalDate": "2026-12-24",
+  "buys": [
+   {
+    "sym": "FINEORG",
+    "value": 266527273.6,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
+ "stopQueue": [],
+ "closed": [
   {
    "sym": "RATNAVEER",
-   "on": "2026-12-23"
+   "entryDate": "2026-11-25",
+   "exitDate": "2026-12-24",
+   "entry": 405,
+   "exit": 296.45,
+   "ret": -0.268,
+   "why": "stop"
   },
   {
    "sym": "BOSCHLTD",
-   "on": "2026-12-23"
+   "entryDate": "2026-12-01",
+   "exitDate": "2026-12-24",
+   "entry": 53535,
+   "exit": 3075,
+   "ret": -0.9426,
+   "why": "stop"
   }
  ],
- "closed": [],
  "daily": [
   {
    "d": "2026-11-23",
@@ -550,104 +556,26 @@
    "v": 99.5918,
    "vs": 99.4918,
    "x": 0.9991
+  },
+  {
+   "d": "2026-12-24",
+   "v": 98.6952,
+   "vs": 98.5937,
+   "x": 0.9832
   }
  ],
  "skipped": [],
- "slipCum": 0.0999784179288875,
+ "slipCum": 0.10154658779215307,
  "cashDays": {
   "credited": 16,
-  "missing": 6
+  "missing": 7
  },
  "started": "2026-11-23",
- "lastSignal": "2026-11-30",
- "lastStep": "2026-12-23",
+ "lastSignal": "2026-12-24",
+ "lastStep": "2026-12-24",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
-  {
-   "date": "2026-12-04",
-   "sym": "NECCLTD",
-   "ret126": 0.881,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "LAURUSLABS",
-   "ret126": 0.859,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "PARAS",
-   "ret126": 0.827,
-   "taken": false,
-   "why": "no slot"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "AARTIPHARM",
-   "ret126": 0.8,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "UTTAMSUGAR",
-   "ret126": 0.756,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "SANSERA",
-   "ret126": 0.75,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "SAMBHV",
-   "ret126": 0.691,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "STYLEBAAZA",
-   "ret126": 0.689,
-   "taken": false,
-   "why": "signalled in the last 126 sessions"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "MANOMAY",
-   "ret126": 0.65,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "SBCL",
-   "ret126": 0.632,
-   "taken": false,
-   "why": "no slot"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "KOPRAN",
-   "ret126": 0.616,
-   "taken": false,
-   "why": "signalled in the last 126 sessions"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "URBANCO",
-   "ret126": 0.598,
-   "taken": false,
-   "why": "already held"
-  },
   {
    "date": "2026-12-04",
    "sym": "DALMIASUG",
@@ -3363,10 +3291,94 @@
    "ret126": 0.386,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "LAURUSLABS",
+   "ret126": 0.969,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "DIVISLAB",
+   "ret126": 0.916,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "SAILIFE",
+   "ret126": 0.848,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "SCPL",
+   "ret126": 0.69,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "AETHER",
+   "ret126": 0.676,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "TCPLPACK",
+   "ret126": 0.654,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "KMEW",
+   "ret126": 0.634,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "LUMAXTECH",
+   "ret126": 0.624,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "AEGISLOG",
+   "ret126": 0.493,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "FINEORG",
+   "ret126": 0.426,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "ACUTAAS",
+   "ret126": 0.385,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "SHAILY",
+   "ret126": 0.38,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
   }
  ],
  "costs": {
   "2026-11": 0.21638183049923468,
-  "2026-12": 0.04857099731867048
+  "2026-12": 0.051315294579385225
  }
 }

@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 0,
+  "cash": 0.11425339977734142,
   "shares": {
    "CUPID": 0.011954736713035105,
    "TFCILTD": 0.023125111341423126,
@@ -15,7 +15,6 @@
    "SKYGOLD": 0.0020598631893774515,
    "PVRINOX": 0.0011051730432714451,
    "LENSKART": 0.005877180317839087,
-   "BOSCHLTD": 0.00003722071341183377,
    "NAVINFLUOR": 0.0002807738013260936,
    "ACUTAAS": 0.0005230672300279712,
    "MCX": 0.0012994409304369235,
@@ -113,7 +112,6 @@
    "SKYGOLD": 1010,
    "PVRINOX": 1583.4,
    "LENSKART": 730,
-   "BOSCHLTD": 50580,
    "NAVINFLUOR": 9735.5,
    "ACUTAAS": 3947,
    "MCX": 3990,
@@ -136,18 +134,17 @@
   "high": {
    "CUPID": 470.1,
    "TFCILTD": 176.67,
-   "LAURUSLABS": 2881.3,
-   "DIVISLAB": 12924,
+   "LAURUSLABS": 2916,
+   "DIVISLAB": 12929,
    "ATHERENERG": 2205,
    "WELSPUNLIV": 292.3,
-   "SAILIFE": 2217.9,
+   "SAILIFE": 2250.6,
    "SONACOMS": 1005,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1740.1,
    "LENSKART": 730,
-   "BOSCHLTD": 59100,
    "NAVINFLUOR": 12090,
-   "ACUTAAS": 4525,
+   "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
@@ -360,6 +357,10 @@
   {
    "d": "2026-12-23",
    "v": 104.0624
+  },
+  {
+   "d": "2026-12-24",
+   "v": 103.3831
   }
  ],
  "monthly": {
@@ -368,17 +369,21 @@
    "v": 103.3983
   },
   "2026-12": {
-   "d": "2026-12-23",
-   "v": 104.0624
+   "d": "2026-12-24",
+   "v": 103.3831
   }
  },
- "stops": [],
- "stopQueue": [
+ "stops": [
   {
    "sym": "BOSCHLTD",
-   "on": "2026-12-23"
+   "signalDate": "2026-12-23",
+   "fillDate": "2026-12-24",
+   "entry": 50580,
+   "price": 3075,
+   "ret": -0.9392
   }
  ],
- "stopChecked": "2026-12-23",
+ "stopQueue": [],
+ "stopChecked": "2026-12-24",
  "gone": []
 }

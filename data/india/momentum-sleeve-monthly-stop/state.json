@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 3.090683602422414,
+  "cash": 3.1971109606862647,
   "shares": {
    "CUPID": 0.011879649330298987,
    "TFCILTD": 0.022159186764462366,
@@ -17,7 +17,6 @@
    "PVRINOX": 0.0009684426521349083,
    "LENSKART": 0.0053681040437336906,
    "NAVINFLUOR": 0.0002663612782382608,
-   "BOSCHLTD": 0.00003467119760844914,
    "ACUTAAS": 0.0005205030004092802,
    "MCX": 0.0012912791765791155,
    "AUROPHARMA": 0.0014902707948472827,
@@ -571,7 +570,6 @@
    "PVRINOX": 1583.4,
    "LENSKART": 730,
    "NAVINFLUOR": 9735.5,
-   "BOSCHLTD": 50580,
    "ACUTAAS": 3947,
    "MCX": 3990,
    "AUROPHARMA": 1813.1,
@@ -591,19 +589,18 @@
   "high": {
    "CUPID": 470.1,
    "TFCILTD": 176.67,
-   "LAURUSLABS": 2881.3,
-   "DIVISLAB": 12924,
+   "LAURUSLABS": 2916,
+   "DIVISLAB": 12929,
    "ATHERENERG": 2205,
    "WELSPUNLIV": 292.3,
    "WELCORP": 2391.4,
-   "SAILIFE": 2217.9,
+   "SAILIFE": 2250.6,
    "SONACOMS": 1005,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1740.1,
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
-   "BOSCHLTD": 59100,
-   "ACUTAAS": 4525,
+   "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
@@ -616,7 +613,7 @@
    "PAYTM": 1939.9,
    "NYKAA": 385,
    "ETERNAL": 412.35,
-   "AEGISLOG": 1574.1,
+   "AEGISLOG": 1576.6,
    "HFCL": 215
   },
   "startedFill": "2026-11-12"
@@ -818,6 +815,10 @@
   {
    "d": "2026-12-23",
    "v": 102.731
+  },
+  {
+   "d": "2026-12-24",
+   "v": 102.2892
   }
  ],
  "monthly": {
@@ -826,8 +827,8 @@
    "v": 102.3077
   },
   "2026-12": {
-   "d": "2026-12-23",
-   "v": 102.731
+   "d": "2026-12-24",
+   "v": 102.2892
   }
  },
  "stops": [
@@ -838,14 +839,17 @@
    "entry": 736.9,
    "price": 524.1,
    "ret": -0.2888
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "BOSCHLTD",
-   "on": "2026-12-23"
+   "signalDate": "2026-12-23",
+   "fillDate": "2026-12-24",
+   "entry": 50580,
+   "price": 3075,
+   "ret": -0.9392
   }
  ],
- "stopChecked": "2026-12-23",
+ "stopQueue": [],
+ "stopChecked": "2026-12-24",
  "gone": []
 }

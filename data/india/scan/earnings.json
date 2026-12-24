@@ -1,27 +1,7 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "source": "NSE event calendar",
  "dates": {
-  "INDGN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SANATHAN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "DYNAMATECH": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "FREDUN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "LAURUSLABS": {
    "date": null,
    "sessions": null,
@@ -37,27 +17,7 @@
    "sessions": null,
    "inWindow": null
   },
-  "CENTUM": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "AVALON": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "INOXINDIA": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "SANSERA": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "LUMAXTECH": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -67,7 +27,27 @@
    "sessions": null,
    "inWindow": null
   },
-  "SEDEMAC": {
+  "LUMAXTECH": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "DHOOTTRANS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SBC": {
+   "date": "2029-05-29",
+   "sessions": 632,
+   "inWindow": false
+  },
+  "ICIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "PVRINOX": {
    "date": null,
    "sessions": null,
    "inWindow": null

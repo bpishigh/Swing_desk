@@ -6448,36 +6448,40 @@
    "run": 0.05,
    "rea": 0.0219,
    "top": true,
-   "signal": true
+   "signal": true,
+   "exit": "2026-12-24",
+   "r": 0.0857,
+   "m": -0.0137,
+   "done": true
   }
  },
  "summary": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "cut": 0.0226,
   "groups": [
    {
     "group": "signal (ran up + reaction >= +2%)",
-    "matured": 57,
-    "open": 1,
-    "meanNet": 0.0418,
-    "win": 0.684,
-    "market": 0.0512
+    "matured": 58,
+    "open": 0,
+    "meanNet": 0.0425,
+    "win": 0.69,
+    "market": 0.0501
    },
    {
     "group": "ran up, any reaction",
-    "matured": 174,
-    "open": 1,
-    "meanNet": 0.0373,
-    "win": 0.655,
-    "market": 0.0433
+    "matured": 175,
+    "open": 0,
+    "meanNet": 0.0376,
+    "win": 0.657,
+    "market": 0.043
    },
    {
     "group": "all results stocks",
-    "matured": 460,
-    "open": 1,
-    "meanNet": 0.0389,
-    "win": 0.639,
-    "market": 0.0444
+    "matured": 461,
+    "open": 0,
+    "meanNet": 0.039,
+    "win": 0.64,
+    "market": 0.0443
    }
   ]
  }

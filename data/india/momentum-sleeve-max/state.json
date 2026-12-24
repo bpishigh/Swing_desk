@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 3.4679829237108595,
+  "cash": 3.584477363692624,
   "shares": {
    "TFCILTD": 0.02453183984659426,
    "LAURUSLABS": 0.0020373880054490676,
@@ -13,7 +13,6 @@
    "PVRINOX": 0.001061269602590238,
    "LENSKART": 0.005899176815381228,
    "NAVINFLUOR": 0.0002925305382881,
-   "BOSCHLTD": 0.000037950784598825045,
    "ACUTAAS": 0.000574152649507299,
    "MCX": 0.0012913669839049353,
    "AUROPHARMA": 0.0016344098212161642,
@@ -252,7 +251,6 @@
    "PVRINOX": 1583.4,
    "LENSKART": 730,
    "NAVINFLUOR": 9735.5,
-   "BOSCHLTD": 50580,
    "ACUTAAS": 4090,
    "MCX": 3610,
    "AUROPHARMA": 1813.1,
@@ -275,7 +273,7 @@
   },
   "high": {
    "TFCILTD": 176.67,
-   "LAURUSLABS": 2881.3,
+   "LAURUSLABS": 2916,
    "ATHERENERG": 2205,
    "WELCORP": 2391.4,
    "SONACOMS": 1005,
@@ -283,8 +281,7 @@
    "PVRINOX": 1740.1,
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
-   "BOSCHLTD": 59100,
-   "ACUTAAS": 4525,
+   "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
@@ -295,7 +292,7 @@
    "PAYTM": 1939.9,
    "PNB": 155.33,
    "ETERNAL": 412.35,
-   "AEGISLOG": 1574.1,
+   "AEGISLOG": 1576.6,
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
    "HFCL": 215,
@@ -499,6 +496,10 @@
   {
    "d": "2026-12-23",
    "v": 101.5685
+  },
+  {
+   "d": "2026-12-24",
+   "v": 101.0127
   }
  ],
  "monthly": {
@@ -507,8 +508,8 @@
    "v": 102.9456
   },
   "2026-12": {
-   "d": "2026-12-23",
-   "v": 101.5685
+   "d": "2026-12-24",
+   "v": 101.0127
   }
  },
  "stops": [
@@ -519,14 +520,17 @@
    "entry": 736.9,
    "price": 524.1,
    "ret": -0.2888
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "BOSCHLTD",
-   "on": "2026-12-23"
+   "signalDate": "2026-12-23",
+   "fillDate": "2026-12-24",
+   "entry": 50580,
+   "price": 3075,
+   "ret": -0.9392
   }
  ],
- "stopChecked": "2026-12-23",
+ "stopQueue": [],
+ "stopChecked": "2026-12-24",
  "gone": []
 }
