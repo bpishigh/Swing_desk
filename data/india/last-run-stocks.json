@@ -1,25 +1,26 @@
 {
- "ts": "2026-12-23T14:08:06.227Z",
- "date": "2026-12-23",
+ "ts": "2026-12-24T14:07:55.495Z",
+ "date": "2026-12-24",
  "status": "written",
  "fetched": [
-  "2026-12-23"
+  "2026-12-24"
  ],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 292,
+ "sessionsStored": 293,
  "stocks": 2981,
  "flags": [
-  "2458 of 2981 stocks have a 200 SMA; 2812 have a warm EMA",
-  "corporate actions: 104 breaks adjusted (5 approximate, 7 derived from a published average), 2 accepted as real moves, 0 unresolved (averages omitted), 1 older than the averages now reach",
-  "NSE circulars: 49 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
+  "circular list not refreshed: fetch failed (using the stored circulars)",
+  "2459 of 2981 stocks have a 200 SMA; 2809 have a warm EMA",
+  "corporate actions: 103 breaks adjusted (4 approximate, 7 derived from a published average), 2 accepted as real moves, 0 unresolved (averages omitted), 1 older than the averages now reach",
+  "NSE circulars: 48 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
  ],
  "circulars": {
-  "checked": 518,
+  "checked": 0,
   "newlyRead": 0,
   "unreadable": [],
-  "errors": 10,
-  "problem": null
+  "errors": 0,
+  "problem": "circular list not refreshed: fetch failed (using the stored circulars)"
  },
  "derivation": {
   "tried": 1,
