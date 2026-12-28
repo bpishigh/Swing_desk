@@ -1,7 +1,7 @@
 {
  "id": "bc-c1-delivery",
  "startAfter": "2026-11-15",
- "cash": 38.00248842670295,
+ "cash": 33.18444173409411,
  "pos": {
   "PAYTM": {
    "sh": 0.002750151523499917,
@@ -86,6 +86,13 @@
    "entryDate": "2026-12-21",
    "high": 6330,
    "stop": 0.0915538964069062
+  },
+  "STLNETWORK": {
+   "sh": 0.10447829512776785,
+   "entry": 46,
+   "entryDate": "2026-12-28",
+   "high": 46,
+   "stop": 0.14937745740498032
   }
  },
  "lastValue": {
@@ -105,19 +112,10 @@
   "DIXON": 4446618624,
   "INDUSINDBK": 2407021760.8,
   "KPITTECH": 794579619.075,
-  "PERSISTENT": 2874437504.25
+  "PERSISTENT": 2874437504.25,
+  "STLNETWORK": 292185940.52
  },
- "pending": {
-  "signalDate": "2026-12-24",
-  "buys": [
-   {
-    "sym": "STLNETWORK",
-    "value": 292185940.52,
-    "stop": 0.14937745740498032
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [
   {
@@ -274,17 +272,23 @@
    "v": 96.5746,
    "vs": 96.4673,
    "x": 0.6065
+  },
+  {
+   "d": "2026-12-28",
+   "v": 96.7005,
+   "vs": 96.5884,
+   "x": 0.6568
   }
  ],
  "skipped": [],
- "slipCum": 0.10730819711774109,
+ "slipCum": 0.11212624381034993,
  "cashDays": {
   "credited": 11,
-  "missing": 7
+  "missing": 8
  },
  "started": "2026-12-01",
  "lastSignal": "2026-12-24",
- "lastStep": "2026-12-24",
+ "lastStep": "2026-12-28",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -502,9 +506,20 @@
    ],
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "SHALPAINTS",
+   "ratio": 2.03,
+   "reaction": 0.0999,
+   "tags": [
+    "expiry"
+   ],
+   "taken": false,
+   "why": "stop too wide"
   }
  ],
  "costs": {
-  "2026-12": 0.22042007206343925
+  "2026-12": 0.23246518879496136
  }
 }

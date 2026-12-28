@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 80.41782859911125,
+ "cash": 78.42793582306673,
  "pos": {
   "GCSL": {
    "sh": 0.002334152334152334,
@@ -72,6 +72,13 @@
    "entryDate": "2026-12-24",
    "high": 2851.4,
    "stop": 0.35
+  },
+  "ACUTAAS": {
+   "sh": 0.0004374871630187072,
+   "entry": 4540.5,
+   "entryDate": "2026-12-28",
+   "high": 4540.5,
+   "stop": 0.35
   }
  },
  "lastValue": {
@@ -84,20 +91,26 @@
   "MOTILALOFS": 1736614713.8674998,
   "ANURAS": 649477373.2950001,
   "SHADOWFAX": 1160737184.8075001,
-  "MANKIND": 1183328642.835
+  "MANKIND": 1183328642.835,
+  "ACUTAAS": 1911930737.61
  },
  "pending": {
-  "signalDate": "2026-12-24",
+  "signalDate": "2026-12-28",
   "buys": [
    {
-    "sym": "ACUTAAS",
-    "value": 1911930737.61,
+    "sym": "AEGISVOPAK",
+    "value": 329960709.52199996,
     "stop": 0.35
    }
   ],
   "sells": []
  },
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "SHIVAUM",
+   "on": "2026-12-28"
+  }
+ ],
  "closed": [],
  "daily": [
   {
@@ -237,17 +250,23 @@
    "v": 99.3036,
    "vs": 99.2836,
    "x": 0.1902
+  },
+  {
+   "d": "2026-12-28",
+   "v": 98.3865,
+   "vs": 98.3645,
+   "x": 0.2029
   }
  ],
  "skipped": [],
- "slipCum": 0.020019717571721555,
+ "slipCum": 0.022009610347766072,
  "cashDays": {
   "credited": 16,
-  "missing": 7
+  "missing": 8
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-24",
- "lastStep": "2026-12-24",
+ "lastSignal": "2026-12-28",
+ "lastStep": "2026-12-28",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -467,10 +486,17 @@
    "ret126": 0.385,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "AEGISVOPAK",
+   "ret126": 0.4,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {
   "2026-11": 0.016507497693803646,
-  "2026-12": 0.03354966606512953
+  "2026-12": 0.03703197842320744
  }
 }

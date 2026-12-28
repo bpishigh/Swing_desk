@@ -1,0 +1,39 @@
+{
+ "signalDate": "2026-12-28",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "DHOOTTRANS",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1949.7,
+   "limit": 1969.2,
+   "stop": 1760.4,
+   "atrPct": 3.63
+  },
+  {
+   "sym": "SANSERA",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 5410.8,
+   "limit": 5464.91,
+   "stop": 5147.28,
+   "atrPct": 3.28,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 1010.02,
+   "limit": 1020.12,
+   "stop": 961.4,
+   "atrPct": 2.4,
+   "tags": [
+    "room fail"
+   ]
+  }
+ ]
+}

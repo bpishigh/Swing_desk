@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m3",
  "startAfter": "2026-11-19",
- "cash": 1.654116007273894,
+ "cash": -0.00414565415356849,
  "pos": {
   "TFCILTD": {
    "sh": 0.01156720741599073,
@@ -175,7 +175,7 @@
    "sh": 0.00016846663159652826,
    "entry": 11741.5,
    "entryDate": "2026-11-26",
-   "high": 12929,
+   "high": 12954,
    "stop": 0.35
   },
   "SHIVAUM": {
@@ -329,7 +329,7 @@
    "sh": 0.0008074928304228967,
    "entry": 2500,
    "entryDate": "2026-12-01",
-   "high": 2594.8,
+   "high": 2719,
    "stop": 0.35
   },
   "ETERNAL": {
@@ -337,6 +337,13 @@
    "entry": 382,
    "entryDate": "2026-12-01",
    "high": 412.35,
+   "stop": 0.35
+  },
+  "FINEORG": {
+   "sh": 0.00023069958260444823,
+   "entry": 7170,
+   "entryDate": "2026-12-28",
+   "high": 7624.5,
    "stop": 0.35
   }
  },
@@ -390,20 +397,26 @@
   "GLAND": 1407070019.8700001,
   "LUMAXTECH": 458366166.26500005,
   "ETERNAL": 8533032954.219999,
-  "BOSCHLTD": 2179773267.5
+  "BOSCHLTD": 2179773267.5,
+  "FINEORG": 266527273.6
  },
  "pending": {
-  "signalDate": "2026-12-24",
+  "signalDate": "2026-12-28",
   "buys": [
    {
-    "sym": "FINEORG",
-    "value": 266527273.6,
+    "sym": "AEGISVOPAK",
+    "value": 329960709.52199996,
     "stop": 0.35
    }
   ],
   "sells": []
  },
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "SHIVAUM",
+   "on": "2026-12-28"
+  }
+ ],
  "closed": [
   {
    "sym": "RATNAVEER",
@@ -562,69 +575,26 @@
    "v": 98.6952,
    "vs": 98.5937,
    "x": 0.9832
+  },
+  {
+   "d": "2026-12-28",
+   "v": 97.5854,
+   "vs": 97.4822,
+   "x": 1
   }
  ],
  "skipped": [],
- "slipCum": 0.10154658779215307,
+ "slipCum": 0.10320484945358054,
  "cashDays": {
   "credited": 16,
-  "missing": 7
+  "missing": 8
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-24",
- "lastStep": "2026-12-24",
+ "lastSignal": "2026-12-28",
+ "lastStep": "2026-12-28",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
-  {
-   "date": "2026-12-04",
-   "sym": "DALMIASUG",
-   "ret126": 0.583,
-   "taken": false,
-   "why": "no slot"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "AKUMS",
-   "ret126": 0.574,
-   "taken": false,
-   "why": "no slot"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "INOXINDIA",
-   "ret126": 0.565,
-   "taken": false,
-   "why": "no slot"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "RUBICON",
-   "ret126": 0.557,
-   "taken": false,
-   "why": "already held"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "MEESHO",
-   "ret126": 0.532,
-   "taken": false,
-   "why": "signalled in the last 126 sessions"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "AVTNPL",
-   "ret126": 0.518,
-   "taken": false,
-   "why": "signalled in the last 126 sessions"
-  },
-  {
-   "date": "2026-12-04",
-   "sym": "CYIENT",
-   "ret126": 0.47,
-   "taken": false,
-   "why": "no slot"
-  },
   {
    "date": "2026-12-04",
    "sym": "PARAGMILK",
@@ -3375,10 +3345,59 @@
    "ret126": 0.38,
    "taken": false,
    "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "DIVISLAB",
+   "ret126": 0.918,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "LUMAXTECH",
+   "ret126": 0.807,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "SCPL",
+   "ret126": 0.699,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "SONACOMS",
+   "ret126": 0.618,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "BAJAJHCARE",
+   "ret126": 0.561,
+   "taken": false,
+   "why": "signalled in the last 126 sessions"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "FINEORG",
+   "ret126": 0.447,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "AEGISVOPAK",
+   "ret126": 0.4,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {
   "2026-11": 0.21638183049923468,
-  "2026-12": 0.051315294579385225
+  "2026-12": 0.05546094873295388
  }
 }

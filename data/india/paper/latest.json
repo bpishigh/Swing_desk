@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24",
+ "asOf": "2026-12-28",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
@@ -12,9 +12,9 @@
   "winRate": 1
  },
  "capwaived": {
-  "orders": 40,
+  "orders": 42,
   "open": 6,
-  "pending": 0,
+  "pending": 2,
   "notFilled": 13,
   "closed": 21,
   "meanR": 0.17642246654232452,
@@ -30,5 +30,36 @@
   "winRate": 0.7777777777777778
  },
  "light": "green",
- "newOrdersTonight": []
+ "newOrdersTonight": [
+  {
+   "stream": "capwaived",
+   "sym": "SONACOMS",
+   "setup": "2",
+   "trigger": 1010.02,
+   "stop": 961.4,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [
+    "room fail"
+   ],
+   "stopPct": 4.81,
+   "maxStopPct": 7,
+   "roomR": 0.07
+  },
+  {
+   "stream": "capwaived",
+   "sym": "SANSERA",
+   "setup": "2",
+   "trigger": 5410.8,
+   "stop": 5147.28,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [
+    "room fail"
+   ],
+   "stopPct": 4.87,
+   "maxStopPct": 7,
+   "roomR": 0.34
+  }
+ ]
 }

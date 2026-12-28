@@ -293,17 +293,23 @@
    "v": 99.8613,
    "vs": 99.8173,
    "x": 0.4374
+  },
+  {
+   "d": "2026-12-28",
+   "v": 99.3857,
+   "vs": 99.3417,
+   "x": 0.4347
   }
  ],
  "skipped": [],
  "slipCum": 0.044000000000000025,
  "cashDays": {
   "credited": 11,
-  "missing": 7
+  "missing": 8
  },
  "started": "2026-12-01",
  "lastSignal": "2026-11-30",
- "lastStep": "2026-12-24",
+ "lastStep": "2026-12-28",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "gcCounts": [

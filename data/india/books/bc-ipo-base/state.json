@@ -1,27 +1,24 @@
 {
  "id": "bc-ipo-base",
  "startAfter": "2026-11-18",
- "cash": 95,
- "pos": {
-  "SBIFUNDS": {
-   "sh": 0.00913294268449002,
-   "entry": 546.1,
-   "entryDate": "2026-12-21",
-   "high": 546.1,
-   "stop": 0.07077791947531425
-  }
- },
+ "cash": 99.56462077973356,
+ "pos": {},
  "lastValue": {
   "SBIFUNDS": 803477533.1875
  },
  "pending": null,
- "stopQueue": [
+ "stopQueue": [],
+ "closed": [
   {
    "sym": "SBIFUNDS",
-   "on": "2026-12-24"
+   "entryDate": "2026-12-21",
+   "exitDate": "2026-12-28",
+   "entry": 546.1,
+   "exit": 501.05,
+   "ret": -0.0825,
+   "why": "stop"
   }
  ],
- "closed": [],
  "daily": [
   {
    "d": "2026-12-21",
@@ -46,6 +43,12 @@
    "v": 99.5692,
    "vs": 99.5642,
    "x": 0.0459
+  },
+  {
+   "d": "2026-12-28",
+   "v": 99.5646,
+   "vs": 99.555,
+   "x": 0
   }
  ],
  "skipped": [
@@ -153,16 +156,21 @@
    "date": "2026-12-22",
    "sym": "TONBO",
    "width": 0.1421
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "MKJEWELS",
+   "width": 0.1377
   }
  ],
- "slipCum": 0.005,
+ "slipCum": 0.009576060932063726,
  "cashDays": {
   "credited": 0,
-  "missing": 4
+  "missing": 5
  },
  "started": "2026-12-21",
  "lastSignal": "2026-12-18",
- "lastStep": "2026-12-24",
+ "lastStep": "2026-12-28",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -340,9 +348,17 @@
    "volRatio": 4.2,
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "MKJEWELS",
+   "sessions": 35,
+   "volRatio": 19.28,
+   "taken": false,
+   "why": "stop too wide"
   }
  ],
  "costs": {
-  "2026-12": 0.0125
+  "2026-12": 0.023940152330159312
  }
 }

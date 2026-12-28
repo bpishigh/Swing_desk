@@ -62,7 +62,17 @@
   "BAJFINANCE": 8505825212.0725,
   "ALEMBICLTD": 65776600.03899999
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-28",
+  "buys": [
+   {
+    "sym": "ARFIN",
+    "value": 313465933.71599996,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -161,17 +171,23 @@
    "v": 100.1547,
    "vs": 100.1407,
    "x": 0.1387
+  },
+  {
+   "d": "2026-12-28",
+   "v": 99.9974,
+   "vs": 99.9834,
+   "x": 0.1373
   }
  ],
  "skipped": [],
  "slipCum": 0.014014303934063294,
  "cashDays": {
   "credited": 10,
-  "missing": 6
+  "missing": 7
  },
  "started": "2026-12-03",
- "lastSignal": "2026-12-21",
- "lastStep": "2026-12-24",
+ "lastSignal": "2026-12-28",
+ "lastStep": "2026-12-28",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -676,6 +692,27 @@
    "date": "2026-12-24",
    "sym": "SANGAMIND",
    "ret126": 0.343,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "RKFORGE",
+   "ret126": 0.6,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "ARFIN",
+   "ret126": 0.266,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "ALEMBICLTD",
+   "ret126": 0.193,
    "taken": false,
    "why": "already held"
   }
