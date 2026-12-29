@@ -2,14 +2,13 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 32.067865063570466,
+  "cash": 33.53294408342039,
   "shares": {
    "LAURUSLABS": 0.0020554195192874214,
    "DIVISLAB": 0.000428395909368542,
    "ATHERENERG": 0.0026589033065360043,
    "SAILIFE": 0.0009473907665336172,
    "SONACOMS": 0.0026049409941499503,
-   "PVRINOX": 0.0009254350228922561,
    "LENSKART": 0.005129711581423264,
    "NAVINFLUOR": 0.00025453242386694975,
    "ACUTAAS": 0.0004973879506828542,
@@ -561,7 +560,6 @@
    "ATHERENERG": 1774.6,
    "SAILIFE": 1860.4,
    "SONACOMS": 909.7,
-   "PVRINOX": 1520,
    "LENSKART": 730,
    "NAVINFLUOR": 10563,
    "ACUTAAS": 3892,
@@ -578,11 +576,10 @@
   },
   "high": {
    "LAURUSLABS": 2916,
-   "DIVISLAB": 12954,
+   "DIVISLAB": 13253,
    "ATHERENERG": 2205,
    "SAILIFE": 2250.6,
-   "SONACOMS": 1005,
-   "PVRINOX": 1740.1,
+   "SONACOMS": 1010,
    "LENSKART": 730,
    "NAVINFLUOR": 12090,
    "ACUTAAS": 4540,
@@ -590,7 +587,7 @@
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
    "SYRMA": 1708.5,
-   "KALYANKJIL": 725.8,
+   "KALYANKJIL": 726,
    "GLENMARK": 3330.8,
    "KOTAKBANK": 529.95,
    "NYKAA": 385,
@@ -840,6 +837,10 @@
   {
    "d": "2026-12-28",
    "v": 103.8816
+  },
+  {
+   "d": "2026-12-29",
+   "v": 104.3242
   }
  ],
  "monthly": {
@@ -848,8 +849,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-28",
-   "v": 103.8816
+   "d": "2026-12-29",
+   "v": 104.3242
   }
  },
  "stops": [
@@ -1020,14 +1021,17 @@
    "entry": 48995,
    "price": 3075,
    "ret": -0.9372
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "PVRINOX",
-   "on": "2026-12-28"
+   "signalDate": "2026-12-28",
+   "fillDate": "2026-12-29",
+   "entry": 1520,
+   "price": 1585.9,
+   "ret": 0.0434
   }
  ],
- "stopChecked": "2026-12-28",
+ "stopQueue": [],
+ "stopChecked": "2026-12-29",
  "gone": []
 }

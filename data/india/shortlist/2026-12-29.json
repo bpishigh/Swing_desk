@@ -1,0 +1,54 @@
+{
+ "signalDate": "2026-12-29",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "CRAFTSMAN",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 13774.49,
+   "limit": 13912.24,
+   "stop": 12880,
+   "atrPct": 3.53,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "DHOOTTRANS",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1949.7,
+   "limit": 1969.2,
+   "stop": 1760.4,
+   "atrPct": 3.6
+  },
+  {
+   "sym": "INDGN",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 734.27,
+   "limit": 741.61,
+   "stop": 695,
+   "atrPct": 2.87
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "official",
+   "trigger": 1018.48,
+   "limit": 1028.67,
+   "stop": 961.4,
+   "atrPct": 2.42
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1018.48,
+   "limit": 1028.67,
+   "stop": 961.4,
+   "atrPct": 2.42
+  }
+ ]
+}

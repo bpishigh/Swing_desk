@@ -1338,7 +1338,11 @@
    "limit": 72.37,
    "basis": 71.29,
    "width": 6.35,
-   "room": null
+   "room": null,
+   "exit": "2026-12-29",
+   "net": 0.1133,
+   "mkt": -0.0294,
+   "done": true
   },
   "AKUMS|2|2026-11-27": {
    "sym": "AKUMS",
@@ -1351,7 +1355,11 @@
    "limit": 774.2,
    "basis": 766.53,
    "width": 9.51,
-   "room": 0.99
+   "room": 0.99,
+   "exit": "2026-12-29",
+   "net": 0.2599,
+   "mkt": -0.0294,
+   "done": true
   },
   "SANATHAN|2|2026-11-27": {
    "sym": "SANATHAN",
@@ -1364,7 +1372,11 @@
    "limit": 576.7,
    "basis": 570.99,
    "width": 6.93,
-   "room": 1.17
+   "room": 1.17,
+   "exit": "2026-12-29",
+   "net": 0.1081,
+   "mkt": -0.0294,
+   "done": true
   },
   "APOLLO|2|2026-11-30": {
    "sym": "APOLLO",
@@ -2886,6 +2898,45 @@
    "basis": 639.63,
    "width": 6.08,
    "room": 0.14
+  },
+  "CRAFTSMAN|2|2026-12-29": {
+   "sym": "CRAFTSMAN",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": true,
+   "date": "2026-12-29",
+   "trigger": 13774.49,
+   "stop": 12880,
+   "limit": 13912.23,
+   "basis": 13774.49,
+   "width": 6.49,
+   "room": 0.06
+  },
+  "METROPOLIS|2|2026-12-29": {
+   "sym": "METROPOLIS",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-29",
+   "trigger": 681.51,
+   "stop": 625.05,
+   "limit": 688.33,
+   "basis": 681.51,
+   "width": 8.28,
+   "room": null
+  },
+  "KOPRAN|4|2026-12-29": {
+   "sym": "KOPRAN",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-29",
+   "trigger": 277.55,
+   "stop": 254.11,
+   "limit": 280.33,
+   "basis": 277.55,
+   "width": 8.45,
+   "room": 1.59
   }
  },
  "lastLogged": {
@@ -2948,7 +2999,7 @@
   "SSWL|2": "2026-11-20",
   "SANSERA|2": "2026-12-28",
   "ALIVUS|2": "2026-12-21",
-  "CRAFTSMAN|2": "2026-11-20",
+  "CRAFTSMAN|2": "2026-12-29",
   "NAZARA|2": "2026-11-20",
   "JAMNAAUTO|2": "2026-11-20",
   "JAMNAAUTO|4": "2026-11-20",
@@ -2957,7 +3008,7 @@
   "SBC|2": "2026-12-23",
   "ANTHEM|2": "2026-12-22",
   "SMSPHARMA|4": "2026-12-23",
-  "KOPRAN|4": "2026-11-23",
+  "KOPRAN|4": "2026-12-29",
   "SAREGAMA|2": "2026-11-25",
   "SHREEJISPG|2": "2026-11-26",
   "KMEW|2": "2026-11-26",
@@ -3054,29 +3105,30 @@
   "AEROENTER|4": "2026-12-22",
   "NEULANDLAB|2": "2026-12-24",
   "TIPSMUSIC|4": "2026-12-24",
-  "SPORTKING|4": "2026-12-24"
+  "SPORTKING|4": "2026-12-24",
+  "METROPOLIS|2": "2026-12-29"
  },
  "summary": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
     "momentum": {
      "matured": 7,
-     "open": 8,
+     "open": 9,
      "meanNet": 0.0579,
      "win": 0.571,
      "excess": 0.0351
     },
     "others": {
-     "matured": 18,
-     "open": 27,
-     "meanNet": 0.0274,
-     "win": 0.778,
-     "excess": 0.0131
+     "matured": 20,
+     "open": 25,
+     "meanNet": 0.0358,
+     "win": 0.8,
+     "excess": 0.0258
     },
-    "diffNet": 0.0305,
-    "diffWin": -0.207,
+    "diffNet": 0.0221,
+    "diffWin": -0.229,
     "t": null
    },
    {
@@ -3089,11 +3141,11 @@
      "excess": null
     },
     "others": {
-     "matured": 0,
-     "open": 2,
-     "meanNet": null,
-     "win": null,
-     "excess": null
+     "matured": 1,
+     "open": 1,
+     "meanNet": 0.1133,
+     "win": 1,
+     "excess": 0.1427
     },
     "diffNet": null,
     "diffWin": null,
@@ -3103,20 +3155,20 @@
     "group": "room under 3R",
     "momentum": {
      "matured": 7,
-     "open": 8,
+     "open": 9,
      "meanNet": 0.0579,
      "win": 0.571,
      "excess": 0.0351
     },
     "others": {
-     "matured": 18,
-     "open": 25,
-     "meanNet": 0.0274,
-     "win": 0.778,
-     "excess": 0.0131
+     "matured": 19,
+     "open": 24,
+     "meanNet": 0.0317,
+     "win": 0.789,
+     "excess": 0.0196
     },
-    "diffNet": 0.0305,
-    "diffWin": -0.207,
+    "diffNet": 0.0262,
+    "diffWin": -0.218,
     "t": null
    },
    {
@@ -3129,14 +3181,14 @@
      "excess": 0.0792
     },
     "others": {
-     "matured": 35,
-     "open": 68,
-     "meanNet": 0.0316,
-     "win": 0.6,
-     "excess": 0.008
+     "matured": 36,
+     "open": 69,
+     "meanNet": 0.0379,
+     "win": 0.611,
+     "excess": 0.0158
     },
-    "diffNet": 0.0745,
-    "diffWin": 0.289,
+    "diffNet": 0.0682,
+    "diffWin": 0.278,
     "t": null
    }
   ]

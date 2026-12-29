@@ -115,7 +115,20 @@
   "PERSISTENT": 2874437504.25,
   "STLNETWORK": 292185940.52
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-29",
+  "buys": [],
+  "sells": [
+   "PAYTM",
+   "SIEMENS",
+   "ALKEM",
+   "ATHERENERG",
+   "PNB",
+   "ABCAPITAL",
+   "GVT&D",
+   "BANKBARODA"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -278,17 +291,23 @@
    "v": 96.7005,
    "vs": 96.5884,
    "x": 0.6568
+  },
+  {
+   "d": "2026-12-29",
+   "v": 96.3546,
+   "vs": 96.2424,
+   "x": 0.6556
   }
  ],
  "skipped": [],
  "slipCum": 0.11212624381034993,
  "cashDays": {
   "credited": 11,
-  "missing": 8
+  "missing": 9
  },
  "started": "2026-12-01",
- "lastSignal": "2026-12-24",
- "lastStep": "2026-12-28",
+ "lastSignal": "2026-12-29",
+ "lastStep": "2026-12-29",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -511,6 +530,17 @@
    "date": "2026-12-28",
    "sym": "SHALPAINTS",
    "ratio": 2.03,
+   "reaction": 0.0999,
+   "tags": [
+    "expiry"
+   ],
+   "taken": false,
+   "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "SHALPAINTS",
+   "ratio": 1.71,
    "reaction": 0.0999,
    "tags": [
     "expiry"

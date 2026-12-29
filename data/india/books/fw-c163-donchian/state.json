@@ -77,7 +77,7 @@
    "sh": 0.004905278855254165,
    "entry": 967,
    "entryDate": "2026-12-04",
-   "high": 1005,
+   "high": 1010,
    "stop": 0.0797832817337461
   },
   "AUROPHARMA": {
@@ -98,7 +98,7 @@
    "sh": 0.00039371927690997797,
    "entry": 12950,
    "entryDate": "2026-12-15",
-   "high": 12954,
+   "high": 13253,
    "stop": 0.07141139976735168
   },
   "TORNTPHARM": {
@@ -126,7 +126,7 @@
    "sh": 0.0006232044511152194,
    "entry": 7600,
    "entryDate": "2026-12-18",
-   "high": 7600,
+   "high": 7633,
    "stop": 0.06910145888594166
   },
   "MANKIND": {
@@ -170,8 +170,20 @@
   "ABB": 1635990812.5,
   "MANKIND": 1038176075.3
  },
- "pending": null,
- "stopQueue": [],
+ "pending": {
+  "signalDate": "2026-12-29",
+  "buys": [],
+  "sells": [
+   "TATACONSUM",
+   "HDFCBANK"
+  ]
+ },
+ "stopQueue": [
+  {
+   "sym": "TATACONSUM",
+   "on": "2026-12-29"
+  }
+ ],
  "closed": [
   {
    "sym": "INDUSTOWER",
@@ -466,6 +478,12 @@
    "v": 96.6237,
    "vs": 96.4169,
    "x": 0.9983
+  },
+  {
+   "d": "2026-12-29",
+   "v": 96.5203,
+   "vs": 96.3135,
+   "x": 0.9983
   }
  ],
  "skipped": [
@@ -758,16 +776,56 @@
    "date": "2026-12-28",
    "sym": "FORTIS",
    "width": 0.0856
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "ENGINERSIN",
+   "width": 0.109
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "MOTILALOFS",
+   "width": 0.0913
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "KALYANKJIL",
+   "width": 0.111
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "FORCEMOT",
+   "width": 0.1053
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "FORTIS",
+   "width": 0.0847
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "IVALUE",
+   "width": 0.2275
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "YESBANK",
+   "width": 0.0871
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "POLICYBZR",
+   "width": 0.1031
   }
  ],
  "slipCum": 0.20681565995827644,
  "cashDays": {
   "credited": 23,
-  "missing": 8
+  "missing": 9
  },
  "started": "2026-11-12",
- "lastSignal": "2026-12-23",
- "lastStep": "2026-12-28",
+ "lastSignal": "2026-12-29",
+ "lastStep": "2026-12-29",
  "lastNavDate": "2026-12-16",
  "costs": {
   "2026-11": 0.1750000000000001,

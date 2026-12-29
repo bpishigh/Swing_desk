@@ -1,21 +1,21 @@
 {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
-  "orders": 5,
+  "orders": 6,
   "open": 2,
-  "pending": 0,
+  "pending": 1,
   "notFilled": 2,
   "closed": 1,
   "meanR": 0.22833211951904409,
   "winRate": 1
  },
  "capwaived": {
-  "orders": 42,
-  "open": 6,
-  "pending": 2,
-  "notFilled": 13,
+  "orders": 43,
+  "open": 7,
+  "pending": 1,
+  "notFilled": 14,
   "closed": 21,
   "meanR": 0.17642246654232452,
   "winRate": 0.6190476190476191
@@ -32,34 +32,32 @@
  "light": "green",
  "newOrdersTonight": [
   {
-   "stream": "capwaived",
+   "stream": "official",
    "sym": "SONACOMS",
    "setup": "2",
-   "trigger": 1010.02,
+   "trigger": 1018.48,
    "stop": 961.4,
    "status": "pending",
    "kind": "trigger",
-   "tags": [
-    "room fail"
-   ],
-   "stopPct": 4.81,
+   "tags": [],
+   "stopPct": 5.6,
    "maxStopPct": 7,
-   "roomR": 0.07
+   "roomR": null
   },
   {
    "stream": "capwaived",
-   "sym": "SANSERA",
+   "sym": "CRAFTSMAN",
    "setup": "2",
-   "trigger": 5410.8,
-   "stop": 5147.28,
+   "trigger": 13774.49,
+   "stop": 12880,
    "status": "pending",
    "kind": "trigger",
    "tags": [
     "room fail"
    ],
-   "stopPct": 4.87,
+   "stopPct": 6.49,
    "maxStopPct": 7,
-   "roomR": 0.34
+   "roomR": 0.06
   }
  ]
 }

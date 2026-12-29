@@ -1,8 +1,18 @@
 {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "source": "NSE event calendar",
  "dates": {
+  "SONACOMS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
   "DHOOTTRANS": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "INDGN": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -12,7 +22,7 @@
    "sessions": null,
    "inWindow": null
   },
-  "ACUTAAS": {
+  "SYNCOMF": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -22,37 +32,32 @@
    "sessions": null,
    "inWindow": null
   },
-  "SONACOMS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SANSERA": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "LUMAXTECH": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "SANATHAN": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "PGIL": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "CRAFTSMAN": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "RKFORGE": {
+   "date": null,
+   "sessions": null,
+   "inWindow": null
+  },
+  "SEDEMAC": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
   "SBC": {
    "date": "2029-05-29",
-   "sessions": 631,
+   "sessions": 630,
    "inWindow": false
   },
-  "PVRINOX": {
+  "ICIL": {
    "date": null,
    "sessions": null,
    "inWindow": null

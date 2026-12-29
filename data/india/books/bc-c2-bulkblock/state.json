@@ -1,7 +1,7 @@
 {
  "id": "bc-c2-bulkblock",
  "startAfter": "2026-11-15",
- "cash": 90.33562245738143,
+ "cash": 70.22488406911035,
  "pos": {
   "SCHAEFFLER": {
    "sh": 0.0013664383561643836,
@@ -16,38 +16,45 @@
    "entryDate": "2026-11-30",
    "high": 5392.5,
    "stop": 0.07242690058479531
+  },
+  "DIVISLAB": {
+   "sh": 0.00038906094178472095,
+   "entry": 12900,
+   "entryDate": "2026-12-29",
+   "high": 13253,
+   "stop": 0.07030453913849004
+  },
+  "TITAN": {
+   "sh": 0.001051956853704234,
+   "entry": 4771,
+   "entryDate": "2026-12-29",
+   "high": 4772,
+   "stop": 0.06872534902648213
+  },
+  "RELIANCE": {
+   "sh": 0.004077080543479204,
+   "entry": 1231,
+   "entryDate": "2026-12-29",
+   "high": 1231,
+   "stop": 0.05668888166449935
+  },
+  "DMART": {
+   "sh": 0.0014621327654737897,
+   "entry": 3430,
+   "entryDate": "2026-12-29",
+   "high": 3430,
+   "stop": 0.06919143356643365
   }
  },
  "lastValue": {
   "SCHAEFFLER": 265452919.89999998,
-  "ALKEM": 599518818
+  "ALKEM": 599518818,
+  "DIVISLAB": 6484947917,
+  "TITAN": 5173347041.95,
+  "RELIANCE": 19214265748.4,
+  "DMART": 975917323
  },
- "pending": {
-  "signalDate": "2026-12-28",
-  "buys": [
-   {
-    "sym": "DIVISLAB",
-    "value": 6484947917,
-    "stop": 0.07030453913849004
-   },
-   {
-    "sym": "TITAN",
-    "value": 5173347041.95,
-    "stop": 0.06872534902648213
-   },
-   {
-    "sym": "RELIANCE",
-    "value": 19214265748.4,
-    "stop": 0.05668888166449935
-   },
-   {
-    "sym": "DMART",
-    "value": 975917323,
-    "stop": 0.06919143356643365
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -170,54 +177,32 @@
    "v": 100.5527,
    "vs": 100.5427,
    "x": 0.1016
+  },
+  {
+   "d": "2026-12-29",
+   "v": 100.5699,
+   "vs": 100.5398,
+   "x": 0.3017
   }
  ],
  "skipped": [],
- "slipCum": 0.01,
+ "slipCum": 0.030110738388271073,
  "cashDays": {
   "credited": 12,
-  "missing": 8
+  "missing": 9
  },
  "started": "2026-11-30",
  "lastSignal": "2026-12-28",
- "lastStep": "2026-12-28",
+ "lastStep": "2026-12-29",
  "lastNavDate": "2026-12-16",
  "dealCounts": {
   "kept": 6,
-  "roundTrip": 294,
+  "roundTrip": 296,
   "keyword": 6,
   "promoter": 5,
-  "small": 87
+  "small": 88
  },
  "signalLog": [
-  {
-   "date": "2026-11-26",
-   "sym": "JWL",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "kind": "bulk",
-   "value": 828702935,
-   "price": 235.37,
-   "buyer": "other",
-   "promoterTag": true,
-   "sameDaySells": 6,
-   "gap": null,
-   "taken": false,
-   "why": "round trip"
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "RATNAVEER",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "kind": "bulk",
-   "value": 747056564,
-   "price": 410.76,
-   "buyer": "other",
-   "promoterTag": true,
-   "sameDaySells": 5,
-   "gap": null,
-   "taken": false,
-   "why": "round trip"
-  },
   {
    "date": "2026-11-26",
    "sym": "GREAVESCOT",
@@ -5534,7 +5519,7 @@
    "buyer": "other",
    "promoterTag": false,
    "sameDaySells": 1,
-   "gap": null,
+   "gap": 0.0009,
    "taken": true,
    "why": "bought next open"
   },
@@ -5590,7 +5575,7 @@
    "buyer": "other",
    "promoterTag": false,
    "sameDaySells": 1,
-   "gap": null,
+   "gap": -0.0066,
    "taken": true,
    "why": "bought next open"
   },
@@ -5660,7 +5645,7 @@
    "buyer": "other",
    "promoterTag": false,
    "sameDaySells": 1,
-   "gap": null,
+   "gap": 0.0047,
    "taken": true,
    "why": "bought next open"
   },
@@ -5688,7 +5673,7 @@
    "buyer": "other",
    "promoterTag": false,
    "sameDaySells": 1,
-   "gap": null,
+   "gap": 0.0047,
    "taken": true,
    "why": "bought next open"
   },
@@ -5789,9 +5774,37 @@
    "gap": null,
    "taken": false,
    "why": "round trip"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "SHALPAINTS",
+   "client": "INVENTURE GROWTH & SECURITIES LTD",
+   "kind": "bulk",
+   "value": 291221617,
+   "price": 114.41,
+   "buyer": "other",
+   "promoterTag": true,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
+  },
+  {
+   "date": "2026-12-28",
+   "sym": "SHALPAINTS",
+   "client": "HRTI PRIVATE LIMITED",
+   "kind": "bulk",
+   "value": 200838313,
+   "price": 114.67,
+   "buyer": "other",
+   "promoterTag": false,
+   "sameDaySells": 3,
+   "gap": null,
+   "taken": false,
+   "why": "round trip"
   }
  ],
- "dealsMissing": 23,
+ "dealsMissing": 24,
  "dealsMissingDates": [
   "2026-11-19",
   "2026-11-23",
@@ -5815,9 +5828,11 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-29"
  ],
  "costs": {
-  "2026-11": 0.025
+  "2026-11": 0.025,
+  "2026-12": 0.03896455562727521
  }
 }

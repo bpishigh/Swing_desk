@@ -1,7 +1,7 @@
 {
  "id": "fw-c172-pullback",
  "startAfter": "2026-11-12",
- "cash": 49.5645694024977,
+ "cash": 44.803993342167466,
  "pos": {
   "AUROPHARMA": {
    "sh": 0.002737112714197038,
@@ -65,6 +65,13 @@
    "entryDate": "2026-12-24",
    "high": 958.4,
    "stop": 0.0595848722884045
+  },
+  "SONACOMS": {
+   "sh": 0.004727896385837595,
+   "entry": 1005.15,
+   "entryDate": "2026-12-29",
+   "high": 1010,
+   "stop": 0.07807462686567164
   }
  },
  "lastValue": {
@@ -82,15 +89,16 @@
   "LENSKART": 2422385208.6,
   "ICICIBANK": 21656875117.35,
   "TORNTPHARM": 1643857694.5,
-  "MARICO": 1686322762
+  "MARICO": 1686322762,
+  "SONACOMS": 1450720965
  },
  "pending": {
-  "signalDate": "2026-12-28",
+  "signalDate": "2026-12-29",
   "buys": [
    {
-    "sym": "SONACOMS",
-    "value": 1450720965,
-    "stop": 0.07807462686567164
+    "sym": "ZYDUSLIFE",
+    "value": 985818693.5999999,
+    "stop": 0.07196651120116217
    }
   ],
   "sells": []
@@ -320,6 +328,12 @@
    "v": 95.2025,
    "vs": 95.1034,
    "x": 0.4794
+  },
+  {
+   "d": "2026-12-29",
+   "v": 95.1612,
+   "vs": 95.0573,
+   "x": 0.5292
   }
  ],
  "skipped": [
@@ -612,16 +626,56 @@
    "date": "2026-12-28",
    "sym": "COFORGE",
    "width": 0.0921
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "SBC",
+   "width": 0.1174
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "WELCORP",
+   "width": 0.1028
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "GLENMARK",
+   "width": 0.0894
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "SHALPAINTS",
+   "width": 0.2327
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "MCX",
+   "width": 0.0964
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "PARAS",
+   "width": 0.1682
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "BOSCHLTD",
+   "width": 0.1287
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "COFORGE",
+   "width": 0.0863
   }
  ],
- "slipCum": 0.09906624427939466,
+ "slipCum": 0.1038268203397249,
  "cashDays": {
   "credited": 20,
-  "missing": 8
+  "missing": 9
  },
  "started": "2026-11-17",
- "lastSignal": "2026-12-28",
- "lastStep": "2026-12-28",
+ "lastSignal": "2026-12-29",
+ "lastStep": "2026-12-29",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -1141,10 +1195,73 @@
    "dip": "average",
    "volRatio": 0.3146,
    "tight": 0.0675
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "SBC",
+   "dip": "average",
+   "volRatio": 1.0888,
+   "tight": 0.0827
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "WELCORP",
+   "dip": "average",
+   "volRatio": 0.6989,
+   "tight": 0.0736
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "GLENMARK",
+   "dip": "run",
+   "volRatio": 0.522,
+   "tight": 0.0748
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "SHALPAINTS",
+   "dip": "average",
+   "volRatio": 0.7004,
+   "tight": 0.3956
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "MCX",
+   "dip": "run",
+   "volRatio": 0.7393,
+   "tight": 0.0808
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "PARAS",
+   "dip": "run",
+   "volRatio": 0.2422,
+   "tight": 0.1314
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "BOSCHLTD",
+   "dip": "average",
+   "volRatio": 1.3434,
+   "tight": 0.1904
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "COFORGE",
+   "dip": "average",
+   "volRatio": 0.2901,
+   "tight": 0.0667
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "ZYDUSLIFE",
+   "dip": "run",
+   "volRatio": 0.8836,
+   "tight": 0.0658
   }
  ],
  "costs": {
   "2026-11": 0.03501155155625587,
-  "2026-12": 0.13835437593268474
+  "2026-12": 0.14668538403826265
  }
 }

@@ -1,0 +1,625 @@
+{
+ "version": "IND-SCAN-1",
+ "asOf": "2026-12-29",
+ "light": "green",
+ "funnel": {
+  "tickers": 1111,
+  "passFloors": 949,
+  "universe": 949,
+  "universeFloorDollarVolumeM": 50.2,
+  "withRs": 878,
+  "rsGate": 191,
+  "template": 126,
+  "qualified": 56,
+  "baseQuality": 0,
+  "withSetup": 3
+ },
+ "groups": [
+  {
+   "group": "Textiles",
+   "members": 21,
+   "medianRs": 84.26,
+   "passes": true
+  },
+  {
+   "group": "Healthcare",
+   "members": 83,
+   "medianRs": 74,
+   "passes": true
+  },
+  {
+   "group": "Media Entertainment & Publication",
+   "members": 8,
+   "medianRs": 66.7,
+   "passes": true
+  },
+  {
+   "group": "Automobile and Auto Components",
+   "members": 63,
+   "medianRs": 66.36,
+   "passes": true
+  },
+  {
+   "group": "Capital Goods",
+   "members": 150,
+   "medianRs": 63.85,
+   "passes": false
+  },
+  {
+   "group": "Services",
+   "members": 23,
+   "medianRs": 55.42,
+   "passes": false
+  },
+  {
+   "group": "Chemicals",
+   "members": 65,
+   "medianRs": 48.8,
+   "passes": false
+  },
+  {
+   "group": "Oil Gas & Consumable Fuels",
+   "members": 20,
+   "medianRs": 48.29,
+   "passes": false
+  },
+  {
+   "group": "Realty",
+   "members": 23,
+   "medianRs": 43.56,
+   "passes": false
+  },
+  {
+   "group": "Financial Services",
+   "members": 125,
+   "medianRs": 43.1,
+   "passes": false
+  },
+  {
+   "group": "Information Technology",
+   "members": 48,
+   "medianRs": 43.04,
+   "passes": false
+  },
+  {
+   "group": "Fast Moving Consumer Goods",
+   "members": 47,
+   "medianRs": 42.42,
+   "passes": false
+  },
+  {
+   "group": "Consumer Durables",
+   "members": 44,
+   "medianRs": 40.14,
+   "passes": false
+  },
+  {
+   "group": "Construction Materials",
+   "members": 12,
+   "medianRs": 38.77,
+   "passes": false
+  },
+  {
+   "group": "Power",
+   "members": 19,
+   "medianRs": 37.06,
+   "passes": false
+  },
+  {
+   "group": "Consumer Services",
+   "members": 47,
+   "medianRs": 36.6,
+   "passes": false
+  },
+  {
+   "group": "Telecommunication",
+   "members": 16,
+   "medianRs": 33.87,
+   "passes": false
+  },
+  {
+   "group": "Metals & Mining",
+   "members": 27,
+   "medianRs": 31.24,
+   "passes": false
+  },
+  {
+   "group": "Construction",
+   "members": 31,
+   "medianRs": 20.41,
+   "passes": false
+  }
+ ],
+ "ready": [
+  {
+   "sym": "SONACOMS",
+   "type": "CS",
+   "group": "Automobile and Auto Components",
+   "path": "main",
+   "rsPct": 92.36,
+   "close": 1010,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 68.51,
+   "tightness": 0.94,
+   "distPivot": 0.63,
+   "setup": {
+    "id": "2",
+    "short": "20 EMA pullback",
+    "basis": 1016.45,
+    "trigger": 1018.48,
+    "limit": 1028.67,
+    "stop": 961.4,
+    "stopWidthPct": 5.6,
+    "roomR": null
+   },
+   "gb": {
+    "pct": 57.6,
+    "n": 66
+   },
+   "diag": {
+    "rs121": 80.7,
+    "rs6m2w": 67.49,
+    "atr14": 24.48,
+    "sma50": 913.4,
+    "sma200": 728.94,
+    "high52": 1016.45,
+    "low52": 437.7,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 92.4th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.6% below its 52-week high (limit 25%) and 130.8% above its 52-week low (needs 30%).",
+    "Group: Automobile and Auto Components ranks 4 of 19 (median strength 66.4); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 57.6% of the 66 stocks in Automobile and Auto Components are above their 50-day.",
+    "Ready: 20 EMA pullback. Buy above 1018.48 (limit 1028.67), stop 961.4, 5.6% wide (cap 7%)."
+   ]
+  },
+  {
+   "sym": "DHOOTTRANS",
+   "type": "CS",
+   "group": "Automobile and Auto Components",
+   "path": "ipo",
+   "rsPct": 89.45,
+   "close": 1891.1,
+   "tags": [
+    "results date not checked",
+    "IPO path: 3-month return rank, shorter template"
+   ],
+   "clears50M": true,
+   "composite": 61.11,
+   "tightness": 0.86,
+   "distPivot": 2.52,
+   "setup": {
+    "id": "1ipo",
+    "short": "IPO base",
+    "basis": 1940,
+    "trigger": 1949.7,
+    "limit": 1969.2,
+    "stop": 1760.4,
+    "stopWidthPct": 9.71,
+    "roomR": null
+   },
+   "gb": {
+    "pct": 57.6,
+    "n": 66
+   },
+   "diag": {
+    "rs121": null,
+    "rs6m2w": null,
+    "atr14": 68.08,
+    "sma50": 1644.99,
+    "sma200": null,
+    "high52": 1940,
+    "low52": 1131,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 89.5th percentile on the weighted four-quarter return (needs 80 or more).",
+    "IPO path: no full year of history, so ranked on the 3-month return; close above the 50-day with a formed base.",
+    "Group: Automobile and Auto Components ranks 4 of 19 (median strength 66.4); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 57.6% of the 66 stocks in Automobile and Auto Components are above their 50-day.",
+    "Ready: IPO base. Buy above 1949.7 (limit 1969.2), stop 1760.4, 9.7% wide (cap 10%)."
+   ]
+  },
+  {
+   "sym": "INDGN",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "main",
+   "rsPct": 81.64,
+   "close": 724.3,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 60.51,
+   "tightness": 1.06,
+   "distPivot": 1.16,
+   "setup": {
+    "id": "2",
+    "short": "20 EMA pullback",
+    "basis": 732.8,
+    "trigger": 734.27,
+    "limit": 741.61,
+    "stop": 695,
+    "stopWidthPct": 5.35,
+    "roomR": null
+   },
+   "gb": {
+    "pct": 75.3,
+    "n": 89
+   },
+   "diag": {
+    "rs121": 25.21,
+    "rs6m2w": 38.18,
+    "atr14": 20.8,
+    "sma50": 653.75,
+    "sma200": 558.32,
+    "high52": 732.8,
+    "low52": 414,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 81.6th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.2% below its 52-week high (limit 25%) and 75% above its 52-week low (needs 30%).",
+    "Group: Healthcare ranks 2 of 19 (median strength 74); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 75.3% of the 89 stocks in Healthcare are above their 50-day.",
+    "Ready: 20 EMA pullback. Buy above 734.27 (limit 741.61), stop 695, 5.4% wide (cap 7%)."
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "sym": "DIVISLAB",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "main",
+   "rsPct": 95.67,
+   "close": 13253,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 71.79,
+   "tightness": 0.9,
+   "distPivot": 0.2,
+   "setup": null,
+   "gb": {
+    "pct": 75.3,
+    "n": 89
+   },
+   "diag": {
+    "rs121": 81.19,
+    "rs6m2w": 93.75,
+    "atr14": 287,
+    "sma50": 11350.33,
+    "sma200": 8423.92,
+    "high52": 13280,
+    "low52": 5647.5,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 95.7th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 0.2% below its 52-week high (limit 25%) and 134.7% above its 52-week low (needs 30%).",
+    "Group: Healthcare ranks 2 of 19 (median strength 74); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 75.3% of the 89 stocks in Healthcare are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 0.9, needs under 0.7); price is 0.2% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "SYNCOMF",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "main",
+   "rsPct": 98.86,
+   "close": 32.21,
+   "tags": [
+    "results date not checked",
+    "extended: more than 25% above the 50-day"
+   ],
+   "clears50M": true,
+   "composite": 70.73,
+   "tightness": 1.24,
+   "distPivot": 1.2,
+   "setup": null,
+   "gb": {
+    "pct": 75.3,
+    "n": 89
+   },
+   "diag": {
+    "rs121": 67.01,
+    "rs6m2w": 102.01,
+    "atr14": 1.99,
+    "sma50": 24.5,
+    "sma200": 17.67,
+    "high52": 32.6,
+    "low52": 10.21,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 98.9th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.2% below its 52-week high (limit 25%) and 215.5% above its 52-week low (needs 30%).",
+    "Group: Healthcare ranks 2 of 19 (median strength 74); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 75.3% of the 89 stocks in Healthcare are above their 50-day.",
+    "Watch: extended, 31.5% above its 50-day (limit 25%). Wait for a pullback."
+   ]
+  },
+  {
+   "sym": "SAILIFE",
+   "type": "CS",
+   "group": "Healthcare",
+   "path": "main",
+   "rsPct": 97.95,
+   "close": 2240,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 70.59,
+   "tightness": 1.15,
+   "distPivot": 1.06,
+   "setup": null,
+   "gb": {
+    "pct": 75.3,
+    "n": 89
+   },
+   "diag": {
+    "rs121": 106.05,
+    "rs6m2w": 71.82,
+    "atr14": 72.1,
+    "sma50": 1811.31,
+    "sma200": 1393.91,
+    "high52": 2264,
+    "low52": 783.85,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 97.9th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.1% below its 52-week high (limit 25%) and 185.8% above its 52-week low (needs 30%).",
+    "Group: Healthcare ranks 2 of 19 (median strength 74); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 75.3% of the 89 stocks in Healthcare are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.2, needs under 0.7); price is 1.1% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "PGIL",
+   "type": "CS",
+   "group": "Textiles",
+   "path": "main",
+   "rsPct": 96.58,
+   "close": 1776.9,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 66.33,
+   "tightness": 1.17,
+   "distPivot": 2.21,
+   "setup": null,
+   "gb": {
+    "pct": 77.3,
+    "n": 22
+   },
+   "diag": {
+    "rs121": 76.39,
+    "rs6m2w": 91.05,
+    "atr14": 70.6,
+    "sma50": 1438.49,
+    "sma200": 1086.64,
+    "high52": 1817,
+    "low52": 675,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 96.6th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 2.2% below its 52-week high (limit 25%) and 163.2% above its 52-week low (needs 30%).",
+    "Group: Textiles ranks 1 of 19 (median strength 84.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 77.3% of the 22 stocks in Textiles are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.2, needs under 0.7); price is 2.2% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "CRAFTSMAN",
+   "type": "CS",
+   "group": "Automobile and Auto Components",
+   "path": "main",
+   "rsPct": 91.56,
+   "close": 13641,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 65.84,
+   "tightness": 0.91,
+   "distPivot": 1.37,
+   "setup": null,
+   "gb": {
+    "pct": 57.6,
+    "n": 66
+   },
+   "diag": {
+    "rs121": 69.77,
+    "rs6m2w": 50.41,
+    "atr14": 481.07,
+    "sma50": 11815.54,
+    "sma200": 9849.27,
+    "high52": 13830,
+    "low52": 6451.5,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 91.6th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.4% below its 52-week high (limit 25%) and 111.4% above its 52-week low (needs 30%).",
+    "Group: Automobile and Auto Components ranks 4 of 19 (median strength 66.4); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 57.6% of the 66 stocks in Automobile and Auto Components are above their 50-day.",
+    "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
+   ]
+  },
+  {
+   "sym": "RKFORGE",
+   "type": "CS",
+   "group": "Automobile and Auto Components",
+   "path": "main",
+   "rsPct": 91.33,
+   "close": 913.15,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 64.08,
+   "tightness": 1.13,
+   "distPivot": 1.91,
+   "setup": null,
+   "gb": {
+    "pct": 57.6,
+    "n": 66
+   },
+   "diag": {
+    "rs121": 63.32,
+    "rs6m2w": 52.06,
+    "atr14": 31.5,
+    "sma50": 771.94,
+    "sma200": 654.97,
+    "high52": 930.9,
+    "low52": 460.15,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 91.3th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 1.9% below its 52-week high (limit 25%) and 98.4% above its 52-week low (needs 30%).",
+    "Group: Automobile and Auto Components ranks 4 of 19 (median strength 66.4); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 57.6% of the 66 stocks in Automobile and Auto Components are above their 50-day.",
+    "Watch: no entry pattern yet. Breakout needs a tight base and price near its high: base is NOT tight (volatility ratio 1.1, needs under 0.7); price is 1.9% below its 50-day high (within 5%). A pullback entry needs a dip to the 20 or 50-day average and a close back above it, which has not happened."
+   ]
+  },
+  {
+   "sym": "SEDEMAC",
+   "type": "CS",
+   "group": "Automobile and Auto Components",
+   "path": "ipo",
+   "rsPct": 85.65,
+   "close": 3817.6,
+   "tags": [
+    "results date not checked",
+    "IPO path: 3-month return rank, shorter template"
+   ],
+   "clears50M": true,
+   "composite": 62.39,
+   "tightness": 1.21,
+   "distPivot": 1.33,
+   "setup": null,
+   "gb": {
+    "pct": 57.6,
+    "n": 66
+   },
+   "diag": {
+    "rs121": null,
+    "rs6m2w": 30.28,
+    "atr14": 148.84,
+    "sma50": 3287.6,
+    "sma200": null,
+    "high52": 3869.2,
+    "low52": 1413.1,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 85.7th percentile on the weighted four-quarter return (needs 80 or more).",
+    "IPO path: no full year of history, so ranked on the 3-month return; close above the 50-day with a formed base.",
+    "Group: Automobile and Auto Components ranks 4 of 19 (median strength 66.4); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 57.6% of the 66 stocks in Automobile and Auto Components are above their 50-day.",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "SBC",
+   "type": "CS",
+   "group": "Textiles",
+   "path": "main",
+   "rsPct": 99.66,
+   "close": 78.39,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 59.79,
+   "tightness": 1.58,
+   "distPivot": 9.87,
+   "setup": null,
+   "gb": {
+    "pct": 77.3,
+    "n": 22
+   },
+   "diag": {
+    "rs121": 138.86,
+    "rs6m2w": 118.12,
+    "atr14": 3.43,
+    "sma50": 70.98,
+    "sma200": 48,
+    "high52": 86.97,
+    "low52": 24.27,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 99.7th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 9.9% below its 52-week high (limit 25%) and 223% above its 52-week low (needs 30%).",
+    "Group: Textiles ranks 1 of 19 (median strength 84.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 77.3% of the 22 stocks in Textiles are above their 50-day.",
+    "Watch: a pattern is forming but the stop would be wider than the setup allows."
+   ]
+  },
+  {
+   "sym": "ICIL",
+   "type": "CS",
+   "group": "Textiles",
+   "path": "main",
+   "rsPct": 99.43,
+   "close": 679.75,
+   "tags": [
+    "results date not checked"
+   ],
+   "clears50M": true,
+   "composite": 59.66,
+   "tightness": 1.09,
+   "distPivot": 6.76,
+   "setup": null,
+   "gb": {
+    "pct": 77.3,
+    "n": 22
+   },
+   "diag": {
+    "rs121": 121.91,
+    "rs6m2w": 114.36,
+    "atr14": 31.82,
+    "sma50": 574.94,
+    "sma200": 414.78,
+    "high52": 729,
+    "low52": 216.9,
+    "failingNights": 0
+   },
+   "why": [
+    "Strength: 99.4th percentile on the weighted four-quarter return (needs 80 or more).",
+    "Trend: close above the 50, 150 and 200-day averages, 150 above 200, 200 rising, 50 above 150; 6.8% below its 52-week high (limit 25%) and 213.4% above its 52-week low (needs 30%).",
+    "Group: Textiles ranks 1 of 19 (median strength 84.3); the 4 strongest groups are traded in the green light.",
+    "Sector breadth: 77.3% of the 22 stocks in Textiles are above their 50-day.",
+    "Watch: a pattern is forming but there is under 3R of room before the next overhead high."
+   ]
+  }
+ ],
+ "noGroup": {
+  "qualified": 0
+ },
+ "thinGroup": {
+  "qualified": 0
+ },
+ "qualifiedTotal": 56,
+ "notes": [
+  "Setup detection definitions are provisional (see us-scan-settings.ts).",
+  "IND-SCAN-1: the US scan method with India settings (src/ingest/india-scan-settings.ts). The universe is the NSE index lists (Nifty 500 and the segment lists in segments.json) because only they carry an industry; groups are NSE's broad industries. Results dates are not checked."
+ ],
+ "regimeDate": "2026-12-29",
+ "industryCovered": 1115,
+ "coreCovered": 500
+}

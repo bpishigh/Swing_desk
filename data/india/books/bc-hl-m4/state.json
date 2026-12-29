@@ -1,7 +1,7 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 78.42793582306673,
+ "cash": 77.57007722141205,
  "pos": {
   "GCSL": {
    "sh": 0.002334152334152334,
@@ -15,13 +15,6 @@
    "entry": 173.66,
    "entryDate": "2026-11-26",
    "high": 176.67,
-   "stop": 0.35
-  },
-  "SHIVAUM": {
-   "sh": 0.0035404950816367072,
-   "entry": 563,
-   "entryDate": "2026-11-26",
-   "high": 563,
    "stop": 0.35
   },
   "SHREEJISPG": {
@@ -49,7 +42,7 @@
    "sh": 0.0015420634385296594,
    "entry": 1297.5,
    "entryDate": "2026-12-14",
-   "high": 1316.7,
+   "high": 1325,
    "stop": 0.35
   },
   "ANURAS": {
@@ -79,6 +72,13 @@
    "entryDate": "2026-12-28",
    "high": 4540.5,
    "stop": 0.35
+  },
+  "AEGISVOPAK": {
+   "sh": 0.006019042659292113,
+   "entry": 324.5,
+   "entryDate": "2026-12-29",
+   "high": 324.5,
+   "stop": 0.35
   }
  },
  "lastValue": {
@@ -92,14 +92,15 @@
   "ANURAS": 649477373.2950001,
   "SHADOWFAX": 1160737184.8075001,
   "MANKIND": 1183328642.835,
-  "ACUTAAS": 1911930737.61
+  "ACUTAAS": 1911930737.61,
+  "AEGISVOPAK": 329960709.52199996
  },
  "pending": {
-  "signalDate": "2026-12-28",
+  "signalDate": "2026-12-29",
   "buys": [
    {
-    "sym": "AEGISVOPAK",
-    "value": 329960709.52199996,
+    "sym": "KRISHANA",
+    "value": 223743448.37450004,
     "stop": 0.35
    }
   ],
@@ -107,11 +108,21 @@
  },
  "stopQueue": [
   {
-   "sym": "SHIVAUM",
-   "on": "2026-12-28"
+   "sym": "GCSL",
+   "on": "2026-12-29"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "sym": "SHIVAUM",
+   "entryDate": "2026-11-26",
+   "exitDate": "2026-12-29",
+   "entry": 563,
+   "exit": 312,
+   "ret": -0.4458,
+   "why": "stop"
+  }
+ ],
  "daily": [
   {
    "d": "2026-11-23",
@@ -256,17 +267,23 @@
    "v": 98.3865,
    "vs": 98.3645,
    "x": 0.2029
+  },
+  {
+   "d": "2026-12-29",
+   "v": 97.8024,
+   "vs": 97.7773,
+   "x": 0.2069
   }
  ],
  "skipped": [],
- "slipCum": 0.022009610347766072,
+ "slipCum": 0.025072319342500173,
  "cashDays": {
   "credited": 16,
-  "missing": 8
+  "missing": 9
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-28",
- "lastStep": "2026-12-28",
+ "lastSignal": "2026-12-29",
+ "lastStep": "2026-12-29",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -493,10 +510,17 @@
    "ret126": 0.4,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2026-12-29",
+   "sym": "KRISHANA",
+   "ret126": 0.784,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {
   "2026-11": 0.016507497693803646,
-  "2026-12": 0.03703197842320744
+  "2026-12": 0.046345702608248676
  }
 }

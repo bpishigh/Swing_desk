@@ -590,12 +590,12 @@
    "CUPID": 470.1,
    "TFCILTD": 176.67,
    "LAURUSLABS": 2916,
-   "DIVISLAB": 12954,
+   "DIVISLAB": 13253,
    "ATHERENERG": 2205,
    "WELSPUNLIV": 292.3,
    "WELCORP": 2391.4,
    "SAILIFE": 2250.6,
-   "SONACOMS": 1005,
+   "SONACOMS": 1010,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1740.1,
    "LENSKART": 730,
@@ -605,7 +605,7 @@
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
    "SYRMA": 1708.5,
-   "KALYANKJIL": 725.8,
+   "KALYANKJIL": 726,
    "GLENMARK": 3330.8,
    "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
@@ -823,6 +823,10 @@
   {
    "d": "2026-12-28",
    "v": 101.8075
+  },
+  {
+   "d": "2026-12-29",
+   "v": 102.198
   }
  ],
  "monthly": {
@@ -831,8 +835,8 @@
    "v": 102.3077
   },
   "2026-12": {
-   "d": "2026-12-28",
-   "v": 101.8075
+   "d": "2026-12-29",
+   "v": 102.198
   }
  },
  "stops": [
@@ -854,6 +858,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-28",
+ "stopChecked": "2026-12-29",
  "gone": []
 }
