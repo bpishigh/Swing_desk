@@ -1389,7 +1389,11 @@
    "limit": 453.39,
    "basis": 448.9,
    "width": 7.95,
-   "room": 0.82
+   "room": 0.82,
+   "exit": "2026-12-30",
+   "net": -0.0766,
+   "mkt": -0.0464,
+   "done": true
   },
   "APOLLO|4|2026-11-30": {
    "sym": "APOLLO",
@@ -1402,7 +1406,11 @@
    "limit": 453.39,
    "basis": 448.9,
    "width": 7.95,
-   "room": 0.82
+   "room": 0.82,
+   "exit": "2026-12-30",
+   "net": -0.0766,
+   "mkt": -0.0464,
+   "done": true
   },
   "BHEL|2|2026-11-30": {
    "sym": "BHEL",
@@ -1415,7 +1423,11 @@
    "limit": 439.72,
    "basis": 435.37,
    "width": 6.07,
-   "room": 1.08
+   "room": 1.08,
+   "exit": "2026-12-30",
+   "net": -0.0491,
+   "mkt": -0.0464,
+   "done": true
   },
   "BHEL|4|2026-11-30": {
    "sym": "BHEL",
@@ -1428,7 +1440,11 @@
    "limit": 439.72,
    "basis": 435.37,
    "width": 6.07,
-   "room": 1.08
+   "room": 1.08,
+   "exit": "2026-12-30",
+   "net": -0.0491,
+   "mkt": -0.0464,
+   "done": true
   },
   "CPPLUS|2|2026-11-30": {
    "sym": "CPPLUS",
@@ -1441,7 +1457,11 @@
    "limit": 4483.25,
    "basis": 4438.86,
    "width": 10.08,
-   "room": 0.4
+   "room": 0.4,
+   "exit": "2026-12-30",
+   "net": 0.1013,
+   "mkt": -0.0464,
+   "done": true
   },
   "ASTRAMICRO|2|2026-11-30": {
    "sym": "ASTRAMICRO",
@@ -1454,7 +1474,11 @@
    "limit": 1767.79,
    "basis": 1750.29,
    "width": 8.81,
-   "room": 1.36
+   "room": 1.36,
+   "exit": "2026-12-30",
+   "net": 0.0525,
+   "mkt": -0.0464,
+   "done": true
   },
   "ASTRAMICRO|4|2026-11-30": {
    "sym": "ASTRAMICRO",
@@ -1467,7 +1491,11 @@
    "limit": 1767.79,
    "basis": 1750.29,
    "width": 8.81,
-   "room": 1.36
+   "room": 1.36,
+   "exit": "2026-12-30",
+   "net": 0.0525,
+   "mkt": -0.0464,
+   "done": true
   },
   "ROLEXRINGS|2|2026-11-30": {
    "sym": "ROLEXRINGS",
@@ -1480,7 +1508,11 @@
    "limit": 202.95,
    "basis": 200.94,
    "width": 8.18,
-   "room": 1.16
+   "room": 1.16,
+   "exit": "2026-12-30",
+   "net": -0.05,
+   "mkt": -0.0464,
+   "done": true
   },
   "GRAPHITE|2|2026-11-30": {
    "sym": "GRAPHITE",
@@ -1493,7 +1525,11 @@
    "limit": 821.76,
    "basis": 813.62,
    "width": 6.57,
-   "room": 1.14
+   "room": 1.14,
+   "exit": "2026-12-30",
+   "net": -0.0639,
+   "mkt": -0.0464,
+   "done": true
   },
   "GRAPHITE|4|2026-11-30": {
    "sym": "GRAPHITE",
@@ -1506,7 +1542,11 @@
    "limit": 821.76,
    "basis": 813.62,
    "width": 6.57,
-   "room": 1.14
+   "room": 1.14,
+   "exit": "2026-12-30",
+   "net": -0.0639,
+   "mkt": -0.0464,
+   "done": true
   },
   "SHYAMMETL|2|2026-11-30": {
    "sym": "SHYAMMETL",
@@ -1519,7 +1559,11 @@
    "limit": 1343.25,
    "basis": 1329.95,
    "width": 5.24,
-   "room": 0.75
+   "room": 0.75,
+   "exit": "2026-12-30",
+   "net": -0.1028,
+   "mkt": -0.0464,
+   "done": true
   },
   "PTCIL|2|2026-11-30": {
    "sym": "PTCIL",
@@ -1532,7 +1576,11 @@
    "limit": 26302.4,
    "basis": 26041.98,
    "width": 8.51,
-   "room": 0.02
+   "room": 0.02,
+   "exit": "2026-12-30",
+   "net": -0.0239,
+   "mkt": -0.0464,
+   "done": true
   },
   "PTCIL|4|2026-11-30": {
    "sym": "PTCIL",
@@ -1545,7 +1593,11 @@
    "limit": 26302.4,
    "basis": 26041.98,
    "width": 8.51,
-   "room": 0.02
+   "room": 0.02,
+   "exit": "2026-12-30",
+   "net": -0.0239,
+   "mkt": -0.0464,
+   "done": true
   },
   "UNIMECH|2|2026-11-30": {
    "sym": "UNIMECH",
@@ -1558,7 +1610,11 @@
    "limit": 1907.66,
    "basis": 1888.77,
    "width": 9.94,
-   "room": 0.73
+   "room": 0.73,
+   "exit": "2026-12-30",
+   "net": 0.0486,
+   "mkt": -0.0464,
+   "done": true
   },
   "MANAKCOAT|2|2026-11-30": {
    "sym": "MANAKCOAT",
@@ -1571,7 +1627,11 @@
    "limit": 170.04,
    "basis": 168.36,
    "width": 10.01,
-   "room": 0.98
+   "room": 0.98,
+   "exit": "2026-12-30",
+   "net": -0.2405,
+   "mkt": -0.0464,
+   "done": true
   },
   "YATHARTH|2|2026-11-30": {
    "sym": "YATHARTH",
@@ -1584,7 +1644,11 @@
    "limit": 1128.4,
    "basis": 1117.23,
    "width": 5.57,
-   "room": 1.07
+   "room": 1.07,
+   "exit": "2026-12-30",
+   "net": -0.0758,
+   "mkt": -0.0464,
+   "done": true
   },
   "MMFL|2|2026-11-30": {
    "sym": "MMFL",
@@ -1597,7 +1661,11 @@
    "limit": 646.68,
    "basis": 640.28,
    "width": 7.96,
-   "room": 1.23
+   "room": 1.23,
+   "exit": "2026-12-30",
+   "net": 0.0191,
+   "mkt": -0.0464,
+   "done": true
   },
   "ROSSTECH|2|2026-11-30": {
    "sym": "ROSSTECH",
@@ -1610,7 +1678,11 @@
    "limit": 1570.65,
    "basis": 1555.1,
    "width": 10.49,
-   "room": 0.88
+   "room": 0.88,
+   "exit": "2026-12-30",
+   "net": -0.0098,
+   "mkt": -0.0464,
+   "done": true
   },
   "NELCAST|2|2026-11-30": {
    "sym": "NELCAST",
@@ -1623,7 +1695,11 @@
    "limit": 150.97,
    "basis": 149.48,
    "width": 7.68,
-   "room": 2.07
+   "room": 2.07,
+   "exit": "2026-12-30",
+   "net": 0.2438,
+   "mkt": -0.0464,
+   "done": true
   },
   "AUROPHARMA|2|2026-12-01": {
    "sym": "AUROPHARMA",
@@ -2937,6 +3013,32 @@
    "basis": 277.55,
    "width": 8.45,
    "room": 1.59
+  },
+  "FAZE3Q|2|2026-12-30": {
+   "sym": "FAZE3Q",
+   "id": "2",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2026-12-30",
+   "trigger": 655.11,
+   "stop": 589.69,
+   "limit": 661.66,
+   "basis": 655.11,
+   "width": 9.99,
+   "room": 0.93
+  },
+  "CORONA|2|2026-12-30": {
+   "sym": "CORONA",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": false,
+   "date": "2026-12-30",
+   "trigger": 2644.28,
+   "stop": 2518.3,
+   "limit": 2670.72,
+   "basis": 2644.28,
+   "width": 4.76,
+   "room": 1.2
   }
  },
  "lastLogged": {
@@ -3106,29 +3208,31 @@
   "NEULANDLAB|2": "2026-12-24",
   "TIPSMUSIC|4": "2026-12-24",
   "SPORTKING|4": "2026-12-24",
-  "METROPOLIS|2": "2026-12-29"
+  "METROPOLIS|2": "2026-12-29",
+  "FAZE3Q|2": "2026-12-30",
+  "CORONA|2": "2026-12-30"
  },
  "summary": {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
     "momentum": {
-     "matured": 7,
-     "open": 9,
-     "meanNet": 0.0579,
-     "win": 0.571,
-     "excess": 0.0351
+     "matured": 8,
+     "open": 8,
+     "meanNet": 0.0446,
+     "win": 0.5,
+     "excess": 0.0304
     },
     "others": {
-     "matured": 20,
-     "open": 25,
-     "meanNet": 0.0358,
-     "win": 0.8,
-     "excess": 0.0258
+     "matured": 23,
+     "open": 23,
+     "meanNet": 0.0206,
+     "win": 0.696,
+     "excess": 0.0179
     },
-    "diffNet": 0.0221,
-    "diffWin": -0.229,
+    "diffNet": 0.024,
+    "diffWin": -0.196,
     "t": null
    },
    {
@@ -3154,41 +3258,41 @@
    {
     "group": "room under 3R",
     "momentum": {
-     "matured": 7,
-     "open": 9,
-     "meanNet": 0.0579,
-     "win": 0.571,
-     "excess": 0.0351
+     "matured": 8,
+     "open": 8,
+     "meanNet": 0.0446,
+     "win": 0.5,
+     "excess": 0.0304
     },
     "others": {
-     "matured": 19,
-     "open": 24,
-     "meanNet": 0.0317,
-     "win": 0.789,
-     "excess": 0.0196
+     "matured": 22,
+     "open": 22,
+     "meanNet": 0.0163,
+     "win": 0.682,
+     "excess": 0.0123
     },
-    "diffNet": 0.0262,
-    "diffWin": -0.218,
+    "diffNet": 0.0283,
+    "diffWin": -0.182,
     "t": null
    },
    {
     "group": "stop too wide",
     "momentum": {
-     "matured": 18,
-     "open": 17,
-     "meanNet": 0.1061,
-     "win": 0.889,
-     "excess": 0.0792
+     "matured": 20,
+     "open": 15,
+     "meanNet": 0.0981,
+     "win": 0.85,
+     "excess": 0.0785
     },
     "others": {
-     "matured": 36,
-     "open": 69,
-     "meanNet": 0.0379,
-     "win": 0.611,
-     "excess": 0.0158
+     "matured": 49,
+     "open": 57,
+     "meanNet": 0.0248,
+     "win": 0.551,
+     "excess": 0.0209
     },
-    "diffNet": 0.0682,
-    "diffWin": 0.278,
+    "diffNet": 0.0733,
+    "diffWin": 0.299,
     "t": null
    }
   ]

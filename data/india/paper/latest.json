@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
   "orders": 6,
-  "open": 2,
-  "pending": 1,
+  "open": 3,
+  "pending": 0,
   "notFilled": 2,
   "closed": 1,
   "meanR": 0.22833211951904409,
@@ -13,8 +13,8 @@
  },
  "capwaived": {
   "orders": 43,
-  "open": 7,
-  "pending": 1,
+  "open": 8,
+  "pending": 0,
   "notFilled": 14,
   "closed": 21,
   "meanR": 0.17642246654232452,
@@ -29,35 +29,6 @@
   "meanR": 0.13053424317810272,
   "winRate": 0.7777777777777778
  },
- "light": "green",
- "newOrdersTonight": [
-  {
-   "stream": "official",
-   "sym": "SONACOMS",
-   "setup": "2",
-   "trigger": 1018.48,
-   "stop": 961.4,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [],
-   "stopPct": 5.6,
-   "maxStopPct": 7,
-   "roomR": null
-  },
-  {
-   "stream": "capwaived",
-   "sym": "CRAFTSMAN",
-   "setup": "2",
-   "trigger": 13774.49,
-   "stop": 12880,
-   "status": "pending",
-   "kind": "trigger",
-   "tags": [
-    "room fail"
-   ],
-   "stopPct": 6.49,
-   "maxStopPct": 7,
-   "roomR": 0.06
-  }
- ]
+ "light": "yellow",
+ "newOrdersTonight": []
 }

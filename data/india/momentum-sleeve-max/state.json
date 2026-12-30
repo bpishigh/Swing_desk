@@ -276,23 +276,23 @@
    "LAURUSLABS": 2916,
    "ATHERENERG": 2205,
    "WELCORP": 2391.4,
-   "SONACOMS": 1010,
+   "SONACOMS": 1034,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1740.1,
-   "LENSKART": 730,
+   "LENSKART": 745,
    "NAVINFLUOR": 12090,
    "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
-   "SYRMA": 1708.5,
+   "SYRMA": 1709,
    "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
    "NYKAA": 385,
    "PAYTM": 1939.9,
    "PNB": 155.33,
-   "ETERNAL": 412.35,
-   "AEGISLOG": 1576.6,
+   "ETERNAL": 413.5,
+   "AEGISLOG": 1618.6,
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
    "HFCL": 215,
@@ -508,6 +508,10 @@
   {
    "d": "2026-12-29",
    "v": 101.1232
+  },
+  {
+   "d": "2026-12-30",
+   "v": 100.166
   }
  ],
  "monthly": {
@@ -516,8 +520,8 @@
    "v": 102.9456
   },
   "2026-12": {
-   "d": "2026-12-29",
-   "v": 101.1232
+   "d": "2026-12-30",
+   "v": 100.166
   }
  },
  "stops": [
@@ -538,7 +542,16 @@
    "ret": -0.9392
   }
  ],
- "stopQueue": [],
- "stopChecked": "2026-12-29",
+ "stopQueue": [
+  {
+   "sym": "TFCILTD",
+   "on": "2026-12-30"
+  },
+  {
+   "sym": "KARURVYSYA",
+   "on": "2026-12-30"
+  }
+ ],
+ "stopChecked": "2026-12-30",
  "gone": []
 }

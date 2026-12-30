@@ -1,18 +1,8 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "source": "NSE event calendar",
  "dates": {
-  "SONACOMS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
   "DHOOTTRANS": {
-   "date": null,
-   "sessions": null,
-   "inWindow": null
-  },
-  "INDGN": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -22,17 +12,17 @@
    "sessions": null,
    "inWindow": null
   },
-  "SYNCOMF": {
+  "SONACOMS": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SAILIFE": {
+  "GLENMARK": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "PGIL": {
+  "SANSERA": {
    "date": null,
    "sessions": null,
    "inWindow": null
@@ -42,22 +32,22 @@
    "sessions": null,
    "inWindow": null
   },
-  "RKFORGE": {
+  "SAILIFE": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
-  "SEDEMAC": {
+  "ICIL": {
    "date": null,
    "sessions": null,
    "inWindow": null
   },
   "SBC": {
    "date": "2029-05-29",
-   "sessions": 630,
+   "sessions": 629,
    "inWindow": false
   },
-  "ICIL": {
+  "PGIL": {
    "date": null,
    "sessions": null,
    "inWindow": null

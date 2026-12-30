@@ -258,20 +258,20 @@
    "WELSPUNLIV": 292.3,
    "WELCORP": 2391.4,
    "SAILIFE": 2250.6,
-   "SONACOMS": 1010,
+   "SONACOMS": 1034,
    "SKYGOLD": 1050.05,
    "PVRINOX": 1740.1,
    "NAVINFLUOR": 12090,
    "ACUTAAS": 4540,
    "AUROPHARMA": 1962.1,
    "INDHOTEL": 921,
-   "SYRMA": 1708.5,
-   "GLENMARK": 3330.8,
+   "SYRMA": 1709,
+   "GLENMARK": 3412.5,
    "FEDERALBNK": 377.6,
    "NYKAA": 385,
    "PNB": 155.33,
    "STYLEBAAZA": 719,
-   "AEGISLOG": 1576.6,
+   "AEGISLOG": 1618.6,
    "MAHABANK": 107.16,
    "RADICO": 4808.6,
    "TORNTPHARM": 5264,
@@ -496,6 +496,10 @@
   {
    "d": "2026-12-29",
    "v": 96.8752
+  },
+  {
+   "d": "2026-12-30",
+   "v": 96.4304
   }
  ],
  "monthly": {
@@ -504,8 +508,8 @@
    "v": 99.547
   },
   "2026-12": {
-   "d": "2026-12-29",
-   "v": 96.8752
+   "d": "2026-12-30",
+   "v": 96.4304
   }
  },
  "stops": [
@@ -526,7 +530,20 @@
    "ret": -0.9392
   }
  ],
- "stopQueue": [],
- "stopChecked": "2026-12-29",
+ "stopQueue": [
+  {
+   "sym": "TFCILTD",
+   "on": "2026-12-30"
+  },
+  {
+   "sym": "STYLEBAAZA",
+   "on": "2026-12-30"
+  },
+  {
+   "sym": "KARURVYSYA",
+   "on": "2026-12-30"
+  }
+ ],
+ "stopChecked": "2026-12-30",
  "gone": []
 }

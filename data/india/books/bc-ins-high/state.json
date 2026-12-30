@@ -1,7 +1,7 @@
 {
  "id": "bc-ins-high",
  "startAfter": "2026-12-01",
- "cash": 84.2662226387883,
+ "cash": 82.26781285772523,
  "pos": {
   "ARIS": {
    "sh": 0.009614457831325302,
@@ -42,7 +42,7 @@
    "sh": 0.0018034180144897143,
    "entry": 1110,
    "entryDate": "2026-12-15",
-   "high": 1110,
+   "high": 1115.4,
    "stop": 0.35
   },
   "ALEMBICLTD": {
@@ -58,6 +58,13 @@
    "entryDate": "2026-12-29",
    "high": 117,
    "stop": 0.35
+  },
+  "NRAIL": {
+   "sh": 0.0026258788152227156,
+   "entry": 758,
+   "entryDate": "2026-12-30",
+   "high": 762.4,
+   "stop": 0.35
   }
  },
  "lastValue": {
@@ -68,19 +75,10 @@
   "UDS": 33286839.496999998,
   "BAJFINANCE": 8505825212.0725,
   "ALEMBICLTD": 65776600.03899999,
-  "ARFIN": 313465933.71599996
+  "ARFIN": 313465933.71599996,
+  "NRAIL": 63033326.2025
  },
- "pending": {
-  "signalDate": "2026-12-29",
-  "buys": [
-   {
-    "sym": "NRAIL",
-    "value": 63033326.2025,
-    "stop": 0.35
-   }
-  ],
-  "sells": []
- },
+ "pending": null,
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -191,17 +189,23 @@
    "v": 99.8676,
    "vs": 99.8515,
    "x": 0.1562
+  },
+  {
+   "d": "2026-12-30",
+   "v": 99.7635,
+   "vs": 99.7455,
+   "x": 0.1754
   }
  ],
  "skipped": [],
- "slipCum": 0.016013796436109326,
+ "slipCum": 0.018012206217172397,
  "cashDays": {
   "credited": 10,
-  "missing": 8
+  "missing": 9
  },
  "started": "2026-12-03",
  "lastSignal": "2026-12-29",
- "lastStep": "2026-12-29",
+ "lastStep": "2026-12-30",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -750,9 +754,37 @@
    "ret126": 0.31,
    "taken": false,
    "why": "already held"
+  },
+  {
+   "date": "2026-12-30",
+   "sym": "NRAIL",
+   "ret126": 0.76,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-30",
+   "sym": "RKFORGE",
+   "ret126": 0.579,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-30",
+   "sym": "SANGAMIND",
+   "ret126": 0.332,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-30",
+   "sym": "BAJFINANCE",
+   "ret126": 0.136,
+   "taken": false,
+   "why": "already held"
   }
  ],
  "costs": {
-  "2026-12": 0.050544014618527734
+  "2026-12": 0.05853765374278001
  }
 }
