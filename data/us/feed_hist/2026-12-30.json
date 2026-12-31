@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-30",
+ "bench": {
+  "r1m": -0.45,
+  "r3m": -4.33
+ },
+ "sectors": {
+  "Technology (XLK)": {
+   "close": 165.25,
+   "sma50": 167.87,
+   "sma200": 174.12,
+   "r1m": 2.1,
+   "r3m": -15.58
+  },
+  "Financials (XLF)": {
+   "close": 55.43,
+   "sma50": 56.26,
+   "sma200": 54.55,
+   "r1m": -2.53,
+   "r3m": 3.8
+  },
+  "Energy (XLE)": {
+   "close": 62.67,
+   "sma50": 63.13,
+   "sma200": 60.47,
+   "r1m": 0.72,
+   "r3m": 1.9
+  },
+  "Health Care (XLV)": {
+   "close": 180.7,
+   "sma50": 182.31,
+   "sma200": 164.17,
+   "r1m": -1.42,
+   "r3m": 7.29
+  },
+  "Industrials (XLI)": {
+   "close": 167.89,
+   "sma50": 166.47,
+   "sma200": 172.4,
+   "r1m": 0.56,
+   "r3m": 0.54
+  },
+  "Consumer Discretionary (XLY)": {
+   "close": 117.68,
+   "sma50": 117.5,
+   "sma200": 115.6,
+   "r1m": -2.17,
+   "r3m": 8.12
+  },
+  "Consumer Staples (XLP)": {
+   "close": 88.1,
+   "sma50": 89.98,
+   "sma200": 85.37,
+   "r1m": -3.41,
+   "r3m": 9.31
+  },
+  "Utilities (XLU)": {
+   "close": 43,
+   "sma50": 43.26,
+   "sma200": 43.95,
+   "r1m": -1.29,
+   "r3m": 9.03
+  },
+  "Materials (XLB)": {
+   "close": 49.13,
+   "sma50": 51,
+   "sma200": 51.02,
+   "r1m": -5.23,
+   "r3m": 0.88
+  },
+  "Real Estate (XLRE)": {
+   "close": 44.29,
+   "sma50": 43.76,
+   "sma200": 43.66,
+   "r1m": 1.37,
+   "r3m": 8.26
+  },
+  "Communication (XLC)": {
+   "close": 114.5,
+   "sma50": 108.12,
+   "sma200": 111.31,
+   "r1m": 4.8,
+   "r3m": 3.18
+  },
+  "Semiconductors (SMH)": {
+   "close": 437.14,
+   "sma50": 470.72,
+   "sma200": 530.14,
+   "r1m": -2.69,
+   "r3m": -28.22
+  },
+  "Software (IGV)": {
+   "close": 105.59,
+   "sma50": 101.69,
+   "sma200": 96.64,
+   "r1m": 6.93,
+   "r3m": -0.84
+  },
+  "Aerospace & Defense (ITA)": {
+   "close": 74.83,
+   "sma50": 71.28,
+   "sma200": 74.79,
+   "r1m": 5.11,
+   "r3m": 8.36
+  }
+ }
+}
