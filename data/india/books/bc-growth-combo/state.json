@@ -182,7 +182,42 @@
   "TEXINFRA": 90267918.563,
   "AEROENTER": 86038374.48300001
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-31",
+  "buys": [
+   {
+    "sym": "ARFIN",
+    "value": 329197771.383,
+    "stop": 0.35
+   },
+   {
+    "sym": "GHCLTEXTIL",
+    "value": 89783409.3725,
+    "stop": 0.35
+   },
+   {
+    "sym": "TFCILTD",
+    "value": 1648170148.185,
+    "stop": 0.35
+   },
+   {
+    "sym": "AAREYDRUGS",
+    "value": 25292325.374499995,
+    "stop": 0.35
+   },
+   {
+    "sym": "REGAAL",
+    "value": 252570176.69150004,
+    "stop": 0.35
+   },
+   {
+    "sym": "DHANBANK",
+    "value": 329859227.97950006,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -311,17 +346,23 @@
    "v": 97.795,
    "vs": 97.751,
    "x": 0.4255
+  },
+  {
+   "d": "2026-12-31",
+   "v": 98.1706,
+   "vs": 98.1266,
+   "x": 0.4277
   }
  ],
  "skipped": [],
  "slipCum": 0.044000000000000025,
  "cashDays": {
   "credited": 11,
-  "missing": 10
+  "missing": 11
  },
  "started": "2026-12-01",
- "lastSignal": "2026-11-30",
- "lastStep": "2026-12-30",
+ "lastSignal": "2026-12-31",
+ "lastStep": "2026-12-31",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "gcCounts": [
@@ -332,6 +373,14 @@
    "mom": 249,
    "liq": 249,
    "all": 22
+  },
+  {
+   "date": "2026-12-31",
+   "universe": 1213,
+   "cheap": 243,
+   "mom": 242,
+   "liq": 242,
+   "all": 17
   }
  ],
  "signalLog": [
@@ -508,6 +557,142 @@
    "sym": "AEROENTER",
    "sessions": 0,
    "volRatio": 0.278,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SHALPAINTS",
+   "sessions": 0,
+   "volRatio": 1.278,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SYNCOMF",
+   "sessions": 0,
+   "volRatio": 1.026,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "FILATEX",
+   "sessions": 0,
+   "volRatio": 0.998,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "UNITEDPOLY",
+   "sessions": 0,
+   "volRatio": 0.799,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SALSTEEL",
+   "sessions": 0,
+   "volRatio": 0.624,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SUBEXLTD",
+   "sessions": 0,
+   "volRatio": 0.558,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "STLNETWORK",
+   "sessions": 0,
+   "volRatio": 0.528,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "HMAAGRO",
+   "sessions": 0,
+   "volRatio": 0.514,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SBC",
+   "sessions": 0,
+   "volRatio": 0.421,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "PCJEWELLER",
+   "sessions": 0,
+   "volRatio": 0.419,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "ARFIN",
+   "sessions": 0,
+   "volRatio": 0.374,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "AVTNPL",
+   "sessions": 0,
+   "volRatio": 0.333,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "GHCLTEXTIL",
+   "sessions": 0,
+   "volRatio": 0.306,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "TFCILTD",
+   "sessions": 0,
+   "volRatio": 0.296,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "AAREYDRUGS",
+   "sessions": 0,
+   "volRatio": 0.282,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "REGAAL",
+   "sessions": 0,
+   "volRatio": 0.238,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "DHANBANK",
+   "sessions": 0,
+   "volRatio": 0.178,
    "taken": true,
    "why": "bought next open"
   }

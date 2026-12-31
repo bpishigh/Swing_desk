@@ -2,10 +2,8 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 3.1971109606862647,
+  "cash": 9.44706949596648,
   "shares": {
-   "CUPID": 0.011879649330298987,
-   "TFCILTD": 0.022159186764462366,
    "LAURUSLABS": 0.0020372494719456983,
    "DIVISLAB": 0.0004246088606024947,
    "ATHERENERG": 0.002635398421765049,
@@ -557,8 +555,6 @@
    "ASAHIINDIA": 225570332.6
   },
   "entry": {
-   "CUPID": 360,
-   "TFCILTD": 166.5,
    "LAURUSLABS": 2427,
    "DIVISLAB": 11329,
    "ATHERENERG": 1871.4,
@@ -587,8 +583,6 @@
    "HFCL": 215
   },
   "high": {
-   "CUPID": 470.1,
-   "TFCILTD": 176.67,
    "LAURUSLABS": 2916,
    "DIVISLAB": 13290,
    "ATHERENERG": 2205,
@@ -603,7 +597,7 @@
    "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
-   "INDHOTEL": 921,
+   "INDHOTEL": 925.3,
    "SYRMA": 1709,
    "KALYANKJIL": 726,
    "GLENMARK": 3412.5,
@@ -611,9 +605,9 @@
    "FEDERALBNK": 377.6,
    "PNB": 153.52,
    "PAYTM": 1939.9,
-   "NYKAA": 385,
-   "ETERNAL": 413.5,
-   "AEGISLOG": 1618.6,
+   "NYKAA": 385.6,
+   "ETERNAL": 417,
+   "AEGISLOG": 1660.6,
    "HFCL": 215
   },
   "startedFill": "2026-11-12"
@@ -831,6 +825,10 @@
   {
    "d": "2026-12-30",
    "v": 100.3158
+  },
+  {
+   "d": "2026-12-31",
+   "v": 100.1036
   }
  ],
  "monthly": {
@@ -839,8 +837,8 @@
    "v": 102.3077
   },
   "2026-12": {
-   "d": "2026-12-30",
-   "v": 100.3158
+   "d": "2026-12-31",
+   "v": 100.1036
   }
  },
  "stops": [
@@ -859,18 +857,25 @@
    "entry": 50580,
    "price": 3075,
    "ret": -0.9392
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "CUPID",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 360,
+   "price": 292,
+   "ret": -0.1889
   },
   {
    "sym": "TFCILTD",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 166.5,
+   "price": 126,
+   "ret": -0.2432
   }
  ],
- "stopChecked": "2026-12-30",
+ "stopQueue": [],
+ "stopChecked": "2026-12-31",
  "gone": []
 }

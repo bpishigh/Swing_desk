@@ -1,0 +1,99 @@
+{
+ "signalDate": "2026-12-31",
+ "market": "india",
+ "lines": [
+  {
+   "sym": "DHOOTTRANS",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 1965.28,
+   "limit": 1984.93,
+   "stop": 1800.8,
+   "atrPct": 3.79
+  },
+  {
+   "sym": "MANIPALHOS",
+   "setup": "1ipo",
+   "stream": "ready",
+   "trigger": 845.1,
+   "limit": 853.56,
+   "stop": 762.05,
+   "atrPct": 3.31
+  },
+  {
+   "sym": "PPLPHARMA",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 271.87,
+   "limit": 274.59,
+   "stop": 257.01,
+   "atrPct": 3.16,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "PPLPHARMA",
+   "setup": "2",
+   "stream": "comparator",
+   "trigger": 270.42,
+   "limit": 273.12,
+   "stop": 257.01,
+   "atrPct": 3.16,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "RKFORGE",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 921.74,
+   "limit": 930.96,
+   "stop": 864.6,
+   "atrPct": 3.76,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "SANSERA",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 5555.09,
+   "limit": 5610.64,
+   "stop": 5240,
+   "atrPct": 3.34,
+   "tags": [
+    "room fail"
+   ]
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "capwaived",
+   "trigger": 1036.07,
+   "limit": 1046.43,
+   "stop": 968.6,
+   "atrPct": 2.62
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "official",
+   "trigger": 1036.07,
+   "limit": 1046.43,
+   "stop": 968.6,
+   "atrPct": 2.62
+  },
+  {
+   "sym": "SONACOMS",
+   "setup": "2",
+   "stream": "ready",
+   "trigger": 1036.07,
+   "limit": 1046.43,
+   "stop": 968.6,
+   "atrPct": 2.62
+  }
+ ]
+}

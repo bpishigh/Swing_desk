@@ -2,10 +2,8 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 0.10183391310993929,
+  "cash": 6.256212168385558,
   "shares": {
-   "CUPID": 0.011964438451832838,
-   "TFCILTD": 0.021202787858031844,
    "LAURUSLABS": 0.0020517900184104,
    "STLTECH": 0.005652495426906239,
    "DIVISLAB": 0.00042763943930772226,
@@ -566,8 +564,6 @@
    "ASAHIINDIA": 225570332.6
   },
   "entry": {
-   "CUPID": 344.9,
-   "TFCILTD": 158.16,
    "LAURUSLABS": 2350.1,
    "STLTECH": 655,
    "DIVISLAB": 9965,
@@ -597,8 +593,6 @@
    "COFORGE": 2104.9
   },
   "high": {
-   "CUPID": 470.1,
-   "TFCILTD": 176.67,
    "LAURUSLABS": 2916,
    "STLTECH": 674.65,
    "DIVISLAB": 13290,
@@ -614,7 +608,7 @@
    "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
-   "INDHOTEL": 921,
+   "INDHOTEL": 925.3,
    "SYRMA": 1709,
    "KALYANKJIL": 726,
    "GLENMARK": 3412.5,
@@ -622,8 +616,8 @@
    "FEDERALBNK": 377.6,
    "PNB": 153.52,
    "PAYTM": 1784,
-   "NYKAA": 385,
-   "ETERNAL": 413.5,
+   "NYKAA": 385.6,
+   "ETERNAL": 417,
    "MTARTECH": 7380,
    "COFORGE": 2330
   },
@@ -878,6 +872,10 @@
   {
    "d": "2026-12-30",
    "v": 101.7463
+  },
+  {
+   "d": "2026-12-31",
+   "v": 101.5877
   }
  ],
  "monthly": {
@@ -886,8 +884,8 @@
    "v": 102.5469
   },
   "2026-12": {
-   "d": "2026-12-30",
-   "v": 101.7463
+   "d": "2026-12-31",
+   "v": 101.5877
   }
  },
  "stops": [
@@ -914,18 +912,25 @@
    "entry": 48995,
    "price": 3075,
    "ret": -0.9372
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "CUPID",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 344.9,
+   "price": 292,
+   "ret": -0.1534
   },
   {
    "sym": "TFCILTD",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 158.16,
+   "price": 126,
+   "ret": -0.2033
   }
  ],
- "stopChecked": "2026-12-30",
+ "stopQueue": [],
+ "stopChecked": "2026-12-31",
  "gone": []
 }

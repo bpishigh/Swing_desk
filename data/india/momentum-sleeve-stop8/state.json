@@ -2,9 +2,8 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 33.53294408342039,
+  "cash": 44.03401754583785,
   "shares": {
-   "LAURUSLABS": 0.0020554195192874214,
    "DIVISLAB": 0.000428395909368542,
    "ATHERENERG": 0.0026589033065360043,
    "SAILIFE": 0.0009473907665336172,
@@ -12,7 +11,6 @@
    "LENSKART": 0.005129711581423264,
    "NAVINFLUOR": 0.00025453242386694975,
    "ACUTAAS": 0.0004973879506828542,
-   "MCX": 0.001302795981022027,
    "AUROPHARMA": 0.0014240892675522452,
    "INDHOTEL": 0.004964559393651793,
    "SYRMA": 0.0012079026222330622,
@@ -555,7 +553,6 @@
    "ASAHIINDIA": 225570332.6
   },
   "entry": {
-   "LAURUSLABS": 2529,
    "DIVISLAB": 9965,
    "ATHERENERG": 1774.6,
    "SAILIFE": 1860.4,
@@ -563,7 +560,6 @@
    "LENSKART": 730,
    "NAVINFLUOR": 10563,
    "ACUTAAS": 3892,
-   "MCX": 3990,
    "AUROPHARMA": 1689,
    "INDHOTEL": 915.45,
    "SYRMA": 1519.4,
@@ -575,7 +571,6 @@
    "COFORGE": 2104.9
   },
   "high": {
-   "LAURUSLABS": 2916,
    "DIVISLAB": 13290,
    "ATHERENERG": 2205,
    "SAILIFE": 2250.6,
@@ -583,15 +578,14 @@
    "LENSKART": 745,
    "NAVINFLUOR": 12090,
    "ACUTAAS": 4540,
-   "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
-   "INDHOTEL": 921,
+   "INDHOTEL": 925.3,
    "SYRMA": 1709,
    "KALYANKJIL": 726,
    "GLENMARK": 3412.5,
    "KOTAKBANK": 529.95,
-   "NYKAA": 385,
-   "ETERNAL": 413.5,
+   "NYKAA": 385.6,
+   "ETERNAL": 417,
    "COFORGE": 2330
   },
   "startedFill": "2026-11-03"
@@ -845,6 +839,10 @@
   {
    "d": "2026-12-30",
    "v": 103.8018
+  },
+  {
+   "d": "2026-12-31",
+   "v": 103.582
   }
  ],
  "monthly": {
@@ -853,8 +851,8 @@
    "v": 103.5355
   },
   "2026-12": {
-   "d": "2026-12-30",
-   "v": 103.8018
+   "d": "2026-12-31",
+   "v": 103.582
   }
  },
  "stops": [
@@ -1033,18 +1031,25 @@
    "entry": 1520,
    "price": 1585.9,
    "ret": 0.0434
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "LAURUSLABS",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 2529,
+   "price": 2684,
+   "ret": 0.0613
   },
   {
    "sym": "MCX",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 3990,
+   "price": 3840,
+   "ret": -0.0376
   }
  ],
- "stopChecked": "2026-12-30",
+ "stopQueue": [],
+ "stopChecked": "2026-12-31",
  "gone": []
 }

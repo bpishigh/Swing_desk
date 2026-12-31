@@ -1,34 +1,121 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "startDate": "2026-10-16",
  "version": "IND-PAPER-1",
  "official": {
-  "orders": 6,
-  "open": 3,
-  "pending": 0,
+  "orders": 7,
+  "open": 0,
+  "pending": 1,
   "notFilled": 2,
-  "closed": 1,
-  "meanR": 0.22833211951904409,
-  "winRate": 1
+  "closed": 4,
+  "meanR": -0.20451252331442,
+  "winRate": 0.25
  },
  "capwaived": {
-  "orders": 43,
-  "open": 8,
-  "pending": 0,
+  "orders": 47,
+  "open": 4,
+  "pending": 4,
   "notFilled": 14,
-  "closed": 21,
-  "meanR": 0.17642246654232452,
-  "winRate": 0.6190476190476191
+  "closed": 25,
+  "meanR": 0.22709464402590174,
+  "winRate": 0.6
  },
  "comparator": {
-  "orders": 12,
-  "open": 2,
-  "pending": 0,
+  "orders": 13,
+  "open": 1,
+  "pending": 1,
   "notFilled": 1,
-  "closed": 9,
-  "meanR": 0.13053424317810272,
-  "winRate": 0.7777777777777778
+  "closed": 10,
+  "meanR": 0.3994258330218313,
+  "winRate": 0.8
  },
- "light": "yellow",
- "newOrdersTonight": []
+ "light": "green",
+ "newOrdersTonight": [
+  {
+   "stream": "official",
+   "sym": "SONACOMS",
+   "setup": "2",
+   "trigger": 1036.07,
+   "stop": 968.6,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [],
+   "stopPct": 6.51,
+   "maxStopPct": 7,
+   "roomR": null
+  },
+  {
+   "stream": "capwaived",
+   "sym": "SONACOMS",
+   "setup": "2",
+   "trigger": 1036.07,
+   "stop": 968.6,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [],
+   "stopPct": 6.51,
+   "maxStopPct": 7,
+   "roomR": null
+  },
+  {
+   "stream": "capwaived",
+   "sym": "SANSERA",
+   "setup": "2",
+   "trigger": 5555.09,
+   "stop": 5240,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [
+    "room fail"
+   ],
+   "stopPct": 5.67,
+   "maxStopPct": 7,
+   "roomR": 0.18
+  },
+  {
+   "stream": "capwaived",
+   "sym": "RKFORGE",
+   "setup": "2",
+   "trigger": 921.74,
+   "stop": 864.6,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [
+    "room fail"
+   ],
+   "stopPct": 6.2,
+   "maxStopPct": 7,
+   "roomR": 0.16
+  },
+  {
+   "stream": "capwaived",
+   "sym": "PPLPHARMA",
+   "setup": "2",
+   "trigger": 271.87,
+   "stop": 257.01,
+   "status": "pending",
+   "kind": "trigger",
+   "tags": [
+    "room fail"
+   ],
+   "stopPct": 5.47,
+   "maxStopPct": 7,
+   "roomR": 0.3
+  },
+  {
+   "stream": "comparator",
+   "sym": "PPLPHARMA",
+   "setup": "2",
+   "trigger": 270.42,
+   "stop": 257.01,
+   "status": "pending",
+   "kind": "close",
+   "tags": [
+    "room fail"
+   ],
+   "stopPct": 4.96,
+   "maxStopPct": 7,
+   "roomR": 0.45
+  }
+ ]
 }

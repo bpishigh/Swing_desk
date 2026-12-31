@@ -2,9 +2,8 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 4.151465238736901,
+  "cash": 10.433689418241912,
   "shares": {
-   "TFCILTD": 0.028622193830417298,
    "WELSPUNLIV": 0.013898945016024218,
    "WELCORP": 0.0021043654309102493,
    "SAILIFE": 0.0014406656743606355,
@@ -20,7 +19,6 @@
    "FEDERALBNK": 0.009846295456151594,
    "NYKAA": 0.007257021717617794,
    "PNB": 0.033367753567500484,
-   "STYLEBAAZA": 0.0032213333230280356,
    "AEGISLOG": 0.0013483532070263388,
    "MAHABANK": 0.030235362282511877,
    "RADICO": 0.0005479300735159803,
@@ -28,7 +26,6 @@
    "UNIONBANK": 0.017335228499780607,
    "HFCL": 0.01343313956735681,
    "TVSMOTOR": 0.0009703513932980781,
-   "KARURVYSYA": 0.0040638898414205584,
    "MOTHERSON": 0.01978888357511453,
    "TITAN": 0.0010633446006214306,
    "ZYDUSLIFE": 0.001698379762601984
@@ -224,7 +221,6 @@
    "OIL": 1104322620.8
   },
   "entry": {
-   "TFCILTD": 166.5,
    "WELSPUNLIV": 283,
    "WELCORP": 2375,
    "SAILIFE": 1860.4,
@@ -240,7 +236,6 @@
    "FEDERALBNK": 362,
    "NYKAA": 354.6,
    "PNB": 138.7,
-   "STYLEBAAZA": 535,
    "AEGISLOG": 1230,
    "MAHABANK": 99.99,
    "RADICO": 4450,
@@ -248,13 +243,11 @@
    "UNIONBANK": 202.2,
    "HFCL": 215,
    "TVSMOTOR": 4550,
-   "KARURVYSYA": 384,
    "MOTHERSON": 168.75,
    "TITAN": 4970,
    "ZYDUSLIFE": 1199.4
   },
   "high": {
-   "TFCILTD": 176.67,
    "WELSPUNLIV": 292.3,
    "WELCORP": 2391.4,
    "SAILIFE": 2250.6,
@@ -264,21 +257,19 @@
    "NAVINFLUOR": 12090,
    "ACUTAAS": 4540,
    "AUROPHARMA": 1962.1,
-   "INDHOTEL": 921,
+   "INDHOTEL": 925.3,
    "SYRMA": 1709,
    "GLENMARK": 3412.5,
    "FEDERALBNK": 377.6,
-   "NYKAA": 385,
+   "NYKAA": 385.6,
    "PNB": 155.33,
-   "STYLEBAAZA": 719,
-   "AEGISLOG": 1618.6,
+   "AEGISLOG": 1660.6,
    "MAHABANK": 107.16,
    "RADICO": 4808.6,
    "TORNTPHARM": 5264,
    "UNIONBANK": 218.85,
    "HFCL": 215,
    "TVSMOTOR": 4613.9,
-   "KARURVYSYA": 393.5,
    "MOTHERSON": 172.93,
    "TITAN": 4970,
    "ZYDUSLIFE": 1339.3
@@ -500,6 +491,10 @@
   {
    "d": "2026-12-30",
    "v": 96.4304
+  },
+  {
+   "d": "2026-12-31",
+   "v": 95.6704
   }
  ],
  "monthly": {
@@ -508,8 +503,8 @@
    "v": 99.547
   },
   "2026-12": {
-   "d": "2026-12-30",
-   "v": 96.4304
+   "d": "2026-12-31",
+   "v": 95.6704
   }
  },
  "stops": [
@@ -528,22 +523,33 @@
    "entry": 50580,
    "price": 3075,
    "ret": -0.9392
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "TFCILTD",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 166.5,
+   "price": 126,
+   "ret": -0.2432
   },
   {
    "sym": "STYLEBAAZA",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 535,
+   "price": 459.9,
+   "ret": -0.1404
   },
   {
    "sym": "KARURVYSYA",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 384,
+   "price": 296.6,
+   "ret": -0.2276
   }
  ],
- "stopChecked": "2026-12-30",
+ "stopQueue": [],
+ "stopChecked": "2026-12-31",
  "gone": []
 }

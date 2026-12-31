@@ -1,15 +1,8 @@
 {
  "id": "bc-c1-delivery",
  "startAfter": "2026-11-15",
- "cash": 72.5449465441225,
+ "cash": 76.9541240929162,
  "pos": {
-  "DIXON": {
-   "sh": 0.0003841122824838856,
-   "entry": 12839,
-   "entryDate": "2026-12-21",
-   "high": 12839,
-   "stop": 0.10576031525266574
-  },
   "INDUSINDBK": {
    "sh": 0.004910257972629668,
    "entry": 1004.35,
@@ -60,12 +53,7 @@
   "STLNETWORK": 292185940.52
  },
  "pending": null,
- "stopQueue": [
-  {
-   "sym": "DIXON",
-   "on": "2026-12-30"
-  }
- ],
+ "stopQueue": [],
  "closed": [
   {
    "sym": "FEDERALBNK",
@@ -183,6 +171,15 @@
    "exit": 290.5,
    "ret": 0.0368,
    "why": "rule"
+  },
+  {
+   "sym": "DIXON",
+   "entryDate": "2026-12-21",
+   "exitDate": "2026-12-31",
+   "entry": 12839,
+   "exit": 11499,
+   "ret": -0.1044,
+   "why": "stop"
   }
  ],
  "daily": [
@@ -311,17 +308,23 @@
    "v": 95.8591,
    "vs": 95.7075,
    "x": 0.2432
+  },
+  {
+   "d": "2026-12-31",
+   "v": 95.6692,
+   "vs": 95.5132,
+   "x": 0.1956
   }
  ],
  "skipped": [],
- "slipCum": 0.15156337023384753,
+ "slipCum": 0.15598027737012973,
  "cashDays": {
   "credited": 11,
-  "missing": 10
+  "missing": 11
  },
  "started": "2026-12-01",
  "lastSignal": "2026-12-29",
- "lastStep": "2026-12-30",
+ "lastStep": "2026-12-31",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -561,9 +564,18 @@
    ],
    "taken": false,
    "why": "stop too wide"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "ACI",
+   "ratio": 1.71,
+   "reaction": 0.0318,
+   "tags": [],
+   "taken": false,
+   "why": "stop too wide"
   }
  ],
  "costs": {
-  "2026-12": 0.30908680226418206
+  "2026-12": 0.3168163897526759
  }
 }

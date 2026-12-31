@@ -2,7 +2,7 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 51.58184674835433,
+  "cash": 53.742511199353814,
   "shares": {
    "DIVISLAB": 0.0004142748415606278,
    "ATHERENERG": 0.002571258786443303,
@@ -10,7 +10,6 @@
    "SONACOMS": 0.0026843543252378023,
    "LENSKART": 0.005286094196275424,
    "NAVINFLUOR": 0.00026229201139485675,
-   "ACUTAAS": 0.0005125511478897741,
    "AUROPHARMA": 0.0014675035609111962,
    "INDHOTEL": 0.005115907235970973,
    "GLENMARK": 0.0008365991564312643,
@@ -557,7 +556,6 @@
    "SONACOMS": 939.55,
    "LENSKART": 730,
    "NAVINFLUOR": 10563,
-   "ACUTAAS": 4090,
    "AUROPHARMA": 1689,
    "INDHOTEL": 915.45,
    "GLENMARK": 2904.5,
@@ -573,14 +571,13 @@
    "SONACOMS": 1034,
    "LENSKART": 745,
    "NAVINFLUOR": 12090,
-   "ACUTAAS": 4540,
    "AUROPHARMA": 1962.1,
-   "INDHOTEL": 921,
+   "INDHOTEL": 925.3,
    "GLENMARK": 3412.5,
    "KOTAKBANK": 529.95,
-   "NYKAA": 385,
-   "ETERNAL": 413.5,
-   "AEGISLOG": 1618.6
+   "NYKAA": 385.6,
+   "ETERNAL": 417,
+   "AEGISLOG": 1660.6
   },
   "startedFill": "2026-11-03"
  },
@@ -835,6 +832,10 @@
   {
    "d": "2026-12-30",
    "v": 100.8452
+  },
+  {
+   "d": "2026-12-31",
+   "v": 100.7251
   }
  ],
  "monthly": {
@@ -843,8 +844,8 @@
    "v": 100.7333
   },
   "2026-12": {
-   "d": "2026-12-30",
-   "v": 100.8452
+   "d": "2026-12-31",
+   "v": 100.7251
   }
  },
  "stops": [
@@ -1151,14 +1152,22 @@
    "entry": 1624.5,
    "price": 1615.3,
    "ret": -0.0057
+  },
+  {
+   "sym": "ACUTAAS",
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 4090,
+   "price": 4222.9,
+   "ret": 0.0325
   }
  ],
  "stopQueue": [
   {
-   "sym": "ACUTAAS",
-   "on": "2026-12-30"
+   "sym": "NAVINFLUOR",
+   "on": "2026-12-31"
   }
  ],
- "stopChecked": "2026-12-30",
+ "stopChecked": "2026-12-31",
  "gone": []
 }

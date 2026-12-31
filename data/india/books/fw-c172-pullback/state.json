@@ -14,21 +14,21 @@
    "sh": 0.005574504947655862,
    "entry": 898,
    "entryDate": "2026-12-01",
-   "high": 921,
+   "high": 925.3,
    "stop": 0.07457229117745726
   },
   "NYKAA": {
    "sh": 0.013877581965808995,
    "entry": 361.05,
    "entryDate": "2026-12-03",
-   "high": 385,
+   "high": 385.6,
    "stop": 0.07978634850166477
   },
   "ETERNAL": {
    "sh": 0.013305077528930053,
    "entry": 378,
    "entryDate": "2026-12-08",
-   "high": 413.5,
+   "high": 417,
    "stop": 0.07689973614775725
   },
   "KOTAKBANK": {
@@ -337,6 +337,12 @@
    "v": 95.3513,
    "vs": 95.2427,
    "x": 0.58
+  },
+  {
+   "d": "2026-12-31",
+   "v": 95.4862,
+   "vs": 95.3776,
+   "x": 0.5806
   }
  ],
  "skipped": [
@@ -694,16 +700,51 @@
    "date": "2026-12-30",
    "sym": "PNB",
    "width": 0.0896
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "LAURUSLABS",
+   "width": 0.1046
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "ACUTAAS",
+   "width": 0.0983
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "GREAVESCOT",
+   "width": 0.1662
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "MCX",
+   "width": 0.093
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "CYIENT",
+   "width": 0.1295
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "BOSCHLTD",
+   "width": 0.1275
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "PARAS",
+   "width": 0.1715
   }
  ],
  "slipCum": 0.10858548678396159,
  "cashDays": {
   "credited": 20,
-  "missing": 10
+  "missing": 11
  },
  "started": "2026-11-17",
  "lastSignal": "2026-12-29",
- "lastStep": "2026-12-30",
+ "lastStep": "2026-12-31",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -1321,6 +1362,55 @@
    "dip": "average",
    "volRatio": 1.4562,
    "tight": 0.0518
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "LAURUSLABS",
+   "dip": "average",
+   "volRatio": 0.7343,
+   "tight": 0.106
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "ACUTAAS",
+   "dip": "run",
+   "volRatio": 0.6911,
+   "tight": 0.0799
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "GREAVESCOT",
+   "dip": "run",
+   "volRatio": 0.3352,
+   "tight": 0.0718
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "MCX",
+   "dip": "average",
+   "volRatio": 0.5318,
+   "tight": 0.0846
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "CYIENT",
+   "dip": "average",
+   "volRatio": 0.313,
+   "tight": 0.0912
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "BOSCHLTD",
+   "dip": "average",
+   "volRatio": 0.5297,
+   "tight": 0.1868
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "PARAS",
+   "dip": "average",
+   "volRatio": 0.2476,
+   "tight": 0.1161
   }
  ],
  "costs": {

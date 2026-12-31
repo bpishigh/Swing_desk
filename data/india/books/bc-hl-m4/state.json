@@ -35,7 +35,7 @@
    "sh": 0.0015420634385296594,
    "entry": 1297.5,
    "entryDate": "2026-12-14",
-   "high": 1325,
+   "high": 1352,
    "stop": 0.35
   },
   "ANURAS": {
@@ -97,7 +97,12 @@
   "KRISHANA": 223743448.37450004
  },
  "pending": null,
- "stopQueue": [],
+ "stopQueue": [
+  {
+   "sym": "TFCILTD",
+   "on": "2026-12-31"
+  }
+ ],
  "closed": [
   {
    "sym": "SHIVAUM",
@@ -274,17 +279,23 @@
    "v": 97.0448,
    "vs": 97.0165,
    "x": 0.208
+  },
+  {
+   "d": "2026-12-31",
+   "v": 96.8907,
+   "vs": 96.8625,
+   "x": 0.2067
   }
  ],
  "skipped": [],
  "slipCum": 0.028276504006689424,
  "cashDays": {
   "credited": 16,
-  "missing": 10
+  "missing": 11
  },
  "started": "2026-11-23",
  "lastSignal": "2026-12-29",
- "lastStep": "2026-12-30",
+ "lastStep": "2026-12-31",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [

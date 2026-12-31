@@ -2,9 +2,8 @@
  "version": "MOM-30 v1",
  "startAfter": "2026-11-01",
  "book": {
-  "cash": 3.584477363692624,
+  "cash": 7.580466807884649,
   "shares": {
-   "TFCILTD": 0.02453183984659426,
    "LAURUSLABS": 0.0020373880054490676,
    "ATHERENERG": 0.002635577629555341,
    "WELCORP": 0.0016015180827396904,
@@ -29,7 +28,6 @@
    "RADICO": 0.0004149935829339959,
    "HFCL": 0.010205304925499498,
    "TVSMOTOR": 0.0007343588028058306,
-   "KARURVYSYA": 0.0030747905064723775,
    "MOTHERSON": 0.014979839178309447,
    "TITAN": 0.0008957753893236781
   },
@@ -242,7 +240,6 @@
    "PFOCUS": 1089333225.875
   },
   "entry": {
-   "TFCILTD": 166.5,
    "LAURUSLABS": 2427,
    "ATHERENERG": 1955,
    "WELCORP": 2218.8,
@@ -267,12 +264,10 @@
    "RADICO": 4450,
    "HFCL": 215,
    "TVSMOTOR": 4550,
-   "KARURVYSYA": 384,
    "MOTHERSON": 168.75,
    "TITAN": 4970
   },
   "high": {
-   "TFCILTD": 176.67,
    "LAURUSLABS": 2916,
    "ATHERENERG": 2205,
    "WELCORP": 2391.4,
@@ -284,20 +279,19 @@
    "ACUTAAS": 4540,
    "MCX": 4146.9,
    "AUROPHARMA": 1962.1,
-   "INDHOTEL": 921,
+   "INDHOTEL": 925.3,
    "SYRMA": 1709,
    "KOTAKBANK": 529.95,
    "FEDERALBNK": 377.6,
-   "NYKAA": 385,
+   "NYKAA": 385.6,
    "PAYTM": 1939.9,
    "PNB": 155.33,
-   "ETERNAL": 413.5,
-   "AEGISLOG": 1618.6,
+   "ETERNAL": 417,
+   "AEGISLOG": 1660.6,
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
    "HFCL": 215,
    "TVSMOTOR": 4613.9,
-   "KARURVYSYA": 393.5,
    "MOTHERSON": 172.93,
    "TITAN": 4970
   },
@@ -512,6 +506,10 @@
   {
    "d": "2026-12-30",
    "v": 100.166
+  },
+  {
+   "d": "2026-12-31",
+   "v": 100.1805
   }
  ],
  "monthly": {
@@ -520,8 +518,8 @@
    "v": 102.9456
   },
   "2026-12": {
-   "d": "2026-12-30",
-   "v": 100.166
+   "d": "2026-12-31",
+   "v": 100.1805
   }
  },
  "stops": [
@@ -540,18 +538,25 @@
    "entry": 50580,
    "price": 3075,
    "ret": -0.9392
-  }
- ],
- "stopQueue": [
+  },
   {
    "sym": "TFCILTD",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 166.5,
+   "price": 126,
+   "ret": -0.2432
   },
   {
    "sym": "KARURVYSYA",
-   "on": "2026-12-30"
+   "signalDate": "2026-12-30",
+   "fillDate": "2026-12-31",
+   "entry": 384,
+   "price": 296.6,
+   "ret": -0.2276
   }
  ],
- "stopChecked": "2026-12-30",
+ "stopQueue": [],
+ "stopChecked": "2026-12-31",
  "gone": []
 }
