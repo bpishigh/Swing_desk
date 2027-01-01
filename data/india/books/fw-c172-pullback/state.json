@@ -21,14 +21,14 @@
    "sh": 0.013877581965808995,
    "entry": 361.05,
    "entryDate": "2026-12-03",
-   "high": 385.6,
+   "high": 388.25,
    "stop": 0.07978634850166477
   },
   "ETERNAL": {
    "sh": 0.013305077528930053,
    "entry": 378,
    "entryDate": "2026-12-08",
-   "high": 417,
+   "high": 417.95,
    "stop": 0.07689973614775725
   },
   "KOTAKBANK": {
@@ -99,7 +99,15 @@
   "MARICO": 1686322762,
   "SONACOMS": 1450720965
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2027-01-01",
+  "buys": [],
+  "sells": [
+   "ICICIBANK",
+   "TORNTPHARM",
+   "MARICO"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -342,6 +350,12 @@
    "d": "2026-12-31",
    "v": 95.4862,
    "vs": 95.3776,
+   "x": 0.5806
+  },
+  {
+   "d": "2027-01-01",
+   "v": 95.4739,
+   "vs": 95.3653,
    "x": 0.5806
   }
  ],
@@ -735,16 +749,51 @@
    "date": "2026-12-31",
    "sym": "PARAS",
    "width": 0.1715
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "LAURUSLABS",
+   "width": 0.1076
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "ATHERENERG",
+   "width": 0.1053
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "ACUTAAS",
+   "width": 0.0976
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "MCX",
+   "width": 0.092
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "KALYANKJIL",
+   "width": 0.1141
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "BOSCHLTD",
+   "width": 0.1289
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "BEML",
+   "width": 0.1164
   }
  ],
  "slipCum": 0.10858548678396159,
  "cashDays": {
   "credited": 20,
-  "missing": 11
+  "missing": 12
  },
  "started": "2026-11-17",
- "lastSignal": "2026-12-29",
- "lastStep": "2026-12-31",
+ "lastSignal": "2027-01-01",
+ "lastStep": "2027-01-01",
  "lastNavDate": "2026-12-16",
  "signalLog": [
   {
@@ -1411,6 +1460,55 @@
    "dip": "average",
    "volRatio": 0.2476,
    "tight": 0.1161
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "LAURUSLABS",
+   "dip": "average",
+   "volRatio": 0.4404,
+   "tight": 0.1054
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "ATHERENERG",
+   "dip": "average",
+   "volRatio": 0.5994,
+   "tight": 0.051
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "ACUTAAS",
+   "dip": "average",
+   "volRatio": 0.4123,
+   "tight": 0.0788
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "MCX",
+   "dip": "average",
+   "volRatio": 1.2196,
+   "tight": 0.0822
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "KALYANKJIL",
+   "dip": "average",
+   "volRatio": 0.3826,
+   "tight": 0.0599
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "BOSCHLTD",
+   "dip": "average",
+   "volRatio": 0.4427,
+   "tight": 0.1852
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "BEML",
+   "dip": "average",
+   "volRatio": 1.9223,
+   "tight": 0.0579
   }
  ],
  "costs": {

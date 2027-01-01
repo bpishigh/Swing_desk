@@ -142,9 +142,9 @@
    "INDHOTEL": 925.3,
    "KALYANKJIL": 726,
    "KOTAKBANK": 529.95,
-   "ETERNAL": 417,
+   "ETERNAL": 417.95,
    "PAYTM": 1939.9,
-   "NYKAA": 385.6,
+   "NYKAA": 388.25,
    "FEDERALBNK": 377.6,
    "ICICIBANK": 1685.1,
    "RADICO": 4808.6,
@@ -155,8 +155,206 @@
   },
   "startedFill": "2026-11-12"
  },
- "pending": null,
- "lastSignal": "2026-12-01",
+ "pending": {
+  "signalDate": "2027-01-01",
+  "resultsRule": {
+   "rule": "C-155",
+   "source": "calendar 2027-01-01",
+   "inWindow": 31,
+   "skipped": [
+    "TECHM"
+   ]
+  },
+  "target": [
+   {
+    "sym": "DIVISLAB",
+    "w": 0.05
+   },
+   {
+    "sym": "LAURUSLABS",
+    "w": 0.05
+   },
+   {
+    "sym": "SANSERA",
+    "w": 0.028057535925196532
+   },
+   {
+    "sym": "ATHERENERG",
+    "w": 0.05
+   },
+   {
+    "sym": "SONACOMS",
+    "w": 0.04081658094486144
+   },
+   {
+    "sym": "SAILIFE",
+    "w": 0.0469872973964941
+   },
+   {
+    "sym": "WELCORP",
+    "w": 0.022277905219689902
+   },
+   {
+    "sym": "GLENMARK",
+    "w": 0.05
+   },
+   {
+    "sym": "ETERNAL",
+    "w": 0.05
+   },
+   {
+    "sym": "NAVINFLUOR",
+    "w": 0.029528392071963054
+   },
+   {
+    "sym": "PPLPHARMA",
+    "w": 0.014895401475136955
+   },
+   {
+    "sym": "LENSKART",
+    "w": 0.03690807095522842
+   },
+   {
+    "sym": "ACUTAAS",
+    "w": 0.023502562250343608
+   },
+   {
+    "sym": "COFORGE",
+    "w": 0.05
+   },
+   {
+    "sym": "GREAVESCOT",
+    "w": 0.013533920054295196
+   },
+   {
+    "sym": "MEESHO",
+    "w": 0.03869550062280773
+   },
+   {
+    "sym": "AUROPHARMA",
+    "w": 0.02576490405929589
+   },
+   {
+    "sym": "URBANCO",
+    "w": 0.01642515517894803
+   },
+   {
+    "sym": "MCX",
+    "w": 0.05
+   },
+   {
+    "sym": "MOTILALOFS",
+    "w": 0.019008404927834947
+   },
+   {
+    "sym": "KALYANKJIL",
+    "w": 0.05
+   },
+   {
+    "sym": "NYKAA",
+    "w": 0.019591855766475444
+   },
+   {
+    "sym": "AEGISLOG",
+    "w": 0.01188900306525872
+   },
+   {
+    "sym": "KOTAKBANK",
+    "w": 0.05
+   },
+   {
+    "sym": "ENGINERSIN",
+    "w": 0.011837862410375315
+   },
+   {
+    "sym": "BOSCHLTD",
+    "w": 0.041209249353064824
+   },
+   {
+    "sym": "INDHOTEL",
+    "w": 0.02435024603389062
+   },
+   {
+    "sym": "ZYDUSLIFE",
+    "w": 0.010837733342551574
+   },
+   {
+    "sym": "TVSMOTOR",
+    "w": 0.023882418946287603
+   },
+   {
+    "sym": "ICICIBANK",
+    "w": 0.05
+   }
+  ],
+  "values": {
+   "ICICIBANK": 14688987368.2,
+   "BSE": 11352605439.75,
+   "MCX": 7861947682.799999,
+   "ETERNAL": 7728005521.875,
+   "KOTAKBANK": 7151002698.075001,
+   "DIVISLAB": 6364650609.5,
+   "KALYANKJIL": 5933000948.15,
+   "LAURUSLABS": 5484302125.049999,
+   "BAJFINANCE": 5031037062.95,
+   "GROWW": 4542896351.12,
+   "TECHM": 3995588839.5,
+   "BOSCHLTD": 3882378987.5,
+   "SUNPHARMA": 3828597218,
+   "HAL": 3818496681,
+   "COFORGE": 3585535866,
+   "BHEL": 3295184449.25,
+   "PNB": 3114272634.4700003,
+   "TVSMOTOR": 3021204520.8,
+   "MEESHO": 2816750612.1,
+   "ATHERENERG": 2763945910,
+   "EICHERMOT": 2752438710,
+   "GLENMARK": 2588221021.8500004,
+   "TRENT": 2535740044.1,
+   "INDHOTEL": 2506854513.775,
+   "ANGELONE": 2333917014.8500004,
+   "APOLLOHOSP": 2311373920,
+   "LENSKART": 2275379258.675,
+   "AUROPHARMA": 1885976579.55,
+   "SOLARINDS": 1809660630,
+   "PERSISTENT": 1756622137.5,
+   "WOCKPHARMA": 1739951526.9499998,
+   "PARAS": 1738224277,
+   "NAVINFLUOR": 1701035718,
+   "RBLBANK": 1681564495.45,
+   "SAILIFE": 1601994999.1,
+   "SYRMA": 1574320444.8,
+   "LODHA": 1570144557.8000002,
+   "NYKAA": 1552911573.6,
+   "ACUTAAS": 1513539180,
+   "BBOX": 1500322225.1,
+   "MOTILALOFS": 1494552534.5,
+   "TORNTPHARM": 1463602572.5,
+   "SONACOMS": 1391609268.4,
+   "ZYDUSLIFE": 1237663849.7,
+   "DLF": 1236582050.75,
+   "MARICO": 1226181172.8249998,
+   "URBANCO": 1212273007.5900002,
+   "BEML": 1113719801,
+   "PHOENIXLTD": 1107163835.5,
+   "ENGINERSIN": 1104818894.825,
+   "UNOMINDA": 1089823870.5,
+   "PRESTIGE": 990607630.5,
+   "AEGISLOG": 975422289.95,
+   "GREAVESCOT": 957119668.825,
+   "SANSERA": 956599649.9000001,
+   "MANKIND": 939441138,
+   "WELCORP": 937067800.4,
+   "360ONE": 935933150,
+   "PPLPHARMA": 910306267.53
+  },
+  "check": {
+   "sameNames": true,
+   "maxWeightDiffPp": 0,
+   "pass": true
+  }
+ },
+ "lastSignal": "2027-01-01",
  "reviews": [
   {
    "signalDate": "2026-11-11",
@@ -368,6 +566,10 @@
   {
    "d": "2026-12-31",
    "v": 101.2951
+  },
+  {
+   "d": "2027-01-01",
+   "v": 101.2959
   }
  ],
  "monthly": {
@@ -378,6 +580,10 @@
   "2026-12": {
    "d": "2026-12-31",
    "v": 101.2951
+  },
+  "2027-01": {
+   "d": "2027-01-01",
+   "v": 101.2959
   }
  },
  "stops": [
@@ -415,6 +621,6 @@
   }
  ],
  "stopQueue": [],
- "stopChecked": "2026-12-31",
+ "stopChecked": "2027-01-01",
  "gone": []
 }

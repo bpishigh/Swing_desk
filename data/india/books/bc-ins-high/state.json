@@ -21,7 +21,7 @@
    "sh": 0.002466007416563659,
    "entry": 809,
    "entryDate": "2026-12-03",
-   "high": 925.1,
+   "high": 939.15,
    "stop": 0.35
   },
   "SANGAMIND": {
@@ -56,7 +56,7 @@
    "sh": 0.017046955305905283,
    "entry": 117,
    "entryDate": "2026-12-29",
-   "high": 117.85,
+   "high": 119.83,
    "stop": 0.35
   },
   "NRAIL": {
@@ -78,7 +78,17 @@
   "ARFIN": 313465933.71599996,
   "NRAIL": 63033326.2025
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2027-01-01",
+  "buys": [
+   {
+    "sym": "INDOCO",
+    "value": 336274850.141,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [
@@ -201,17 +211,23 @@
    "v": 99.7806,
    "vs": 99.7626,
    "x": 0.1755
+  },
+  {
+   "d": "2027-01-01",
+   "v": 100.0129,
+   "vs": 99.9949,
+   "x": 0.1774
   }
  ],
  "skipped": [],
  "slipCum": 0.018012206217172397,
  "cashDays": {
   "credited": 10,
-  "missing": 10
+  "missing": 11
  },
  "started": "2026-12-03",
- "lastSignal": "2026-12-29",
- "lastStep": "2026-12-31",
+ "lastSignal": "2027-01-01",
+ "lastStep": "2027-01-01",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -814,6 +830,41 @@
    "date": "2026-12-31",
    "sym": "BAJFINANCE",
    "ret126": 0.099,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "RKFORGE",
+   "ret126": 0.668,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "ARFIN",
+   "ret126": 0.345,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "SANGAMIND",
+   "ret126": 0.308,
+   "taken": false,
+   "why": "already held"
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "INDOCO",
+   "ret126": 0.124,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "BAJFINANCE",
+   "ret126": 0.086,
    "taken": false,
    "why": "already held"
   }

@@ -1763,7 +1763,11 @@
    "limit": 254.48,
    "basis": 251.96,
    "width": 8.72,
-   "room": 0.09
+   "room": 0.09,
+   "exit": "2027-01-01",
+   "net": 0.0935,
+   "mkt": -0.031,
+   "done": true
   },
   "RAYMONDREL|2|2026-12-02": {
    "sym": "RAYMONDREL",
@@ -1776,7 +1780,11 @@
    "limit": 672.79,
    "basis": 666.13,
    "width": 9.33,
-   "room": 1.22
+   "room": 1.22,
+   "exit": "2027-01-01",
+   "net": -0.1681,
+   "mkt": -0.031,
+   "done": true
   },
   "SYRMA|2|2026-12-03": {
    "sym": "SYRMA",
@@ -3142,6 +3150,45 @@
    "basis": 914.43,
    "width": 5.88,
    "room": 1.16
+  },
+  "DIVISLAB|2|2027-01-01": {
+   "sym": "DIVISLAB",
+   "id": "2",
+   "cls": "lowRoom",
+   "mom": true,
+   "date": "2027-01-01",
+   "trigger": 13194.34,
+   "stop": 12736,
+   "limit": 13326.28,
+   "basis": 13194.34,
+   "width": 3.47,
+   "room": 0.23
+  },
+  "EMCURE|4|2027-01-01": {
+   "sym": "EMCURE",
+   "id": "4",
+   "cls": "lowRoom",
+   "mom": true,
+   "date": "2027-01-01",
+   "trigger": 2227.05,
+   "stop": 2110.37,
+   "limit": 2249.32,
+   "basis": 2227.05,
+   "width": 5.24,
+   "room": 1.51
+  },
+  "ORCHPHARMA|4|2027-01-01": {
+   "sym": "ORCHPHARMA",
+   "id": "4",
+   "cls": "tooWide",
+   "mom": false,
+   "date": "2027-01-01",
+   "trigger": 1025.95,
+   "stop": 943.89,
+   "limit": 1036.21,
+   "basis": 1025.95,
+   "width": 8,
+   "room": 1.91
   }
  },
  "lastLogged": {
@@ -3160,7 +3207,7 @@
   "ZYDUSLIFE|4": "2026-10-26",
   "ACUTAAS|2": "2026-12-23",
   "ACUTAAS|4": "2026-10-26",
-  "DIVISLAB|2": "2026-10-27",
+  "DIVISLAB|2": "2027-01-01",
   "DIVISLAB|4": "2026-10-27",
   "GLAND|2": "2026-12-24",
   "GLAND|4": "2026-12-23",
@@ -3316,16 +3363,18 @@
   "CORONA|2": "2026-12-30",
   "GOKEX|2": "2026-12-31",
   "SHILPAMED|4": "2026-12-31",
-  "MINDACORP|2": "2026-12-31"
+  "MINDACORP|2": "2026-12-31",
+  "EMCURE|4": "2027-01-01",
+  "ORCHPHARMA|4": "2027-01-01"
  },
  "summary": {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "groups": [
    {
     "group": "valid + room under 3R (reading rule)",
     "momentum": {
      "matured": 8,
-     "open": 8,
+     "open": 10,
      "meanNet": 0.0446,
      "win": 0.5,
      "excess": 0.0304
@@ -3365,7 +3414,7 @@
     "group": "room under 3R",
     "momentum": {
      "matured": 8,
-     "open": 8,
+     "open": 10,
      "meanNet": 0.0446,
      "win": 0.5,
      "excess": 0.0304
@@ -3391,14 +3440,14 @@
      "excess": 0.0785
     },
     "others": {
-     "matured": 50,
-     "open": 57,
-     "meanNet": 0.0225,
-     "win": 0.54,
-     "excess": 0.0193
+     "matured": 52,
+     "open": 56,
+     "meanNet": 0.0202,
+     "win": 0.538,
+     "excess": 0.0183
     },
-    "diffNet": 0.0756,
-    "diffWin": 0.31,
+    "diffNet": 0.0779,
+    "diffWin": 0.312,
     "t": null
    }
   ]

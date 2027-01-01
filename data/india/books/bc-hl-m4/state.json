@@ -1,15 +1,8 @@
 {
  "id": "bc-hl-m4",
  "startAfter": "2026-11-19",
- "cash": 76.86031362601886,
+ "cash": 77.89283699684383,
  "pos": {
-  "TFCILTD": {
-   "sh": 0.011504098035481115,
-   "entry": 173.66,
-   "entryDate": "2026-11-26",
-   "high": 176.67,
-   "stop": 0.35
-  },
   "SHREEJISPG": {
    "sh": 0.0021404389294786066,
    "entry": 933.3,
@@ -35,7 +28,7 @@
    "sh": 0.0015420634385296594,
    "entry": 1297.5,
    "entryDate": "2026-12-14",
-   "high": 1352,
+   "high": 1390,
    "stop": 0.35
   },
   "ANURAS": {
@@ -96,13 +89,18 @@
   "AEGISVOPAK": 329960709.52199996,
   "KRISHANA": 223743448.37450004
  },
- "pending": null,
- "stopQueue": [
-  {
-   "sym": "TFCILTD",
-   "on": "2026-12-31"
-  }
- ],
+ "pending": {
+  "signalDate": "2027-01-01",
+  "buys": [
+   {
+    "sym": "APOLLOHOSP",
+    "value": 2576520984.675,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
+ "stopQueue": [],
  "closed": [
   {
    "sym": "SHIVAUM",
@@ -120,6 +118,15 @@
    "entry": 854.7,
    "exit": 535,
    "ret": -0.374,
+   "why": "stop"
+  },
+  {
+   "sym": "TFCILTD",
+   "entryDate": "2026-11-26",
+   "exitDate": "2027-01-01",
+   "entry": 173.66,
+   "exit": 89.91,
+   "ret": -0.4823,
    "why": "stop"
   }
  ],
@@ -285,17 +292,23 @@
    "v": 96.8907,
    "vs": 96.8625,
    "x": 0.2067
+  },
+  {
+   "d": "2027-01-01",
+   "v": 96.836,
+   "vs": 96.8067,
+   "x": 0.1956
   }
  ],
  "skipped": [],
- "slipCum": 0.028276504006689424,
+ "slipCum": 0.02931083746105953,
  "cashDays": {
   "credited": 16,
-  "missing": 11
+  "missing": 12
  },
  "started": "2026-11-23",
- "lastSignal": "2026-12-29",
- "lastStep": "2026-12-31",
+ "lastSignal": "2027-01-01",
+ "lastStep": "2027-01-01",
  "weight": 0.02,
  "lastNavDate": "2026-12-16",
  "signalLog": [
@@ -529,10 +542,18 @@
    "ret126": 0.784,
    "taken": true,
    "why": "bought next open"
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "APOLLOHOSP",
+   "ret126": 0.117,
+   "taken": true,
+   "why": "bought next open"
   }
  ],
  "costs": {
   "2026-11": 0.016507497693803646,
-  "2026-12": 0.05728928401684842
+  "2026-12": 0.05728928401684842,
+  "2027-01": 0.0018100835451476873
  }
 }

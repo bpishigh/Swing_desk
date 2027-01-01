@@ -91,7 +91,7 @@
    "sh": 0.013864583333333333,
    "entry": 360,
    "entryDate": "2026-11-12",
-   "high": 417,
+   "high": 417.95,
    "stop": 0.25
   },
   "ACUTAAS": {
@@ -159,7 +159,89 @@
   "MAHABANK": 2040712059.1149998,
   "WOCKPHARMA": 1628741059.4
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2027-01-01",
+  "buys": [
+   {
+    "sym": "AEGISLOG",
+    "value": 975422289.95,
+    "stop": 0.25
+   },
+   {
+    "sym": "APOLLOHOSP",
+    "value": 2311373920,
+    "stop": 0.25
+   },
+   {
+    "sym": "BEML",
+    "value": 1113719801,
+    "stop": 0.25
+   },
+   {
+    "sym": "EICHERMOT",
+    "value": 2752438710,
+    "stop": 0.25
+   },
+   {
+    "sym": "FORCEMOT",
+    "value": 3189056970,
+    "stop": 0.25
+   },
+   {
+    "sym": "IVALUE",
+    "value": 1105633287.81,
+    "stop": 0.25
+   },
+   {
+    "sym": "MEESHO",
+    "value": 2816750612.1,
+    "stop": 0.25
+   },
+   {
+    "sym": "MOTILALOFS",
+    "value": 1494552534.5,
+    "stop": 0.25
+   },
+   {
+    "sym": "NYKAA",
+    "value": 1552911573.6,
+    "stop": 0.25
+   },
+   {
+    "sym": "PPLPHARMA",
+    "value": 910306267.53,
+    "stop": 0.25
+   },
+   {
+    "sym": "URBANCO",
+    "value": 1212273007.5900002,
+    "stop": 0.25
+   },
+   {
+    "sym": "360ONE",
+    "value": 935933150,
+    "stop": 0.25
+   },
+   {
+    "sym": "ENGINERSIN",
+    "value": 1104818894.825,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "ATHERENERG",
+   "GAIL",
+   "KALYANKJIL",
+   "NAVINFLUOR",
+   "UNIONBANK",
+   "JSWSTEEL",
+   "DRREDDY",
+   "ACUTAAS",
+   "HAL",
+   "MAHABANK",
+   "WOCKPHARMA"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -446,17 +528,23 @@
    "v": 96.9783,
    "vs": 96.8043,
    "x": 0.9616
+  },
+  {
+   "d": "2027-01-01",
+   "v": 96.6759,
+   "vs": 96.5019,
+   "x": 0.9615
   }
  ],
  "skipped": [],
  "slipCum": 0.17401948113010346,
  "cashDays": {
   "credited": 23,
-  "missing": 11
+  "missing": 12
  },
  "started": "2026-11-12",
- "lastSignal": "2026-12-01",
- "lastStep": "2026-12-31",
+ "lastSignal": "2027-01-01",
+ "lastStep": "2027-01-01",
  "lastNavDate": "2026-12-16",
  "costs": {
   "2026-11": 0.1750000000000001,

@@ -1,7 +1,7 @@
 {
  "id": "bd-m1-minervini",
  "startAfter": "2026-11-15",
- "cash": 5.55100524695143,
+ "cash": 7.830026062413751,
  "pos": {
   "ICICIBANK": {
    "sh": 0.0006298107255520505,
@@ -21,7 +21,7 @@
    "sh": 0.002687079407806191,
    "entry": 371.5,
    "entryDate": "2026-11-17",
-   "high": 417,
+   "high": 417.95,
    "stop": 0.25
   },
   "DIVISLAB": {
@@ -154,7 +154,7 @@
    "sh": 0.002765235457063712,
    "entry": 361,
    "entryDate": "2026-11-17",
-   "high": 385.6,
+   "high": 388.25,
    "stop": 0.25
   },
   "GLENMARK": {
@@ -203,7 +203,7 @@
    "sh": 0.000825,
    "entry": 1210,
    "entryDate": "2026-11-17",
-   "high": 1352,
+   "high": 1390,
    "stop": 0.25
   },
   "CPPLUS": {
@@ -217,21 +217,7 @@
    "sh": 0.004103249691484986,
    "entry": 243.1,
    "entryDate": "2026-11-17",
-   "high": 273.77,
-   "stop": 0.25
-  },
-  "SOUTHBANK": {
-   "sh": 0.016088709677419356,
-   "entry": 62,
-   "entryDate": "2026-11-17",
-   "high": 62,
-   "stop": 0.25
-  },
-  "SHREEJISPG": {
-   "sh": 0.001078669910786699,
-   "entry": 924.75,
-   "entryDate": "2026-11-17",
-   "high": 958.75,
+   "high": 277.05,
    "stop": 0.25
   },
   "SAILIFE": {
@@ -246,13 +232,6 @@
    "entry": 2202,
    "entryDate": "2026-11-17",
    "high": 2414.5,
-   "stop": 0.25
-  },
-  "SBC": {
-   "sh": 0.014150943396226417,
-   "entry": 70.49,
-   "entryDate": "2026-11-17",
-   "high": 83.54,
    "stop": 0.25
   },
   "ENGINERSIN": {
@@ -287,14 +266,14 @@
    "sh": 0.005796048808832075,
    "entry": 172.1,
    "entryDate": "2026-11-17",
-   "high": 206.8,
+   "high": 212.62,
    "stop": 0.25
   },
   "RKFORGE": {
    "sh": 0.0012620192307692308,
    "entry": 790.4,
    "entryDate": "2026-11-17",
-   "high": 925.1,
+   "high": 939.15,
    "stop": 0.25
   },
   "ANANDRATHI": {
@@ -371,7 +350,7 @@
    "sh": 0.0006092719276814073,
    "entry": 1637.2,
    "entryDate": "2026-11-17",
-   "high": 2150,
+   "high": 2150.5,
    "stop": 0.25
   },
   "AARTIPHARM": {
@@ -420,7 +399,7 @@
    "sh": 0.0019858650209038423,
    "entry": 502.3,
    "entryDate": "2026-11-17",
-   "high": 582,
+   "high": 604.8,
    "stop": 0.25
   },
   "TIPSMUSIC": {
@@ -637,7 +616,7 @@
    "sh": 0.00015172964298635467,
    "entry": 2376.5,
    "entryDate": "2026-12-02",
-   "high": 2467.5,
+   "high": 2528.5,
    "stop": 0.25
   }
  },
@@ -757,21 +736,212 @@
   "PARAS": 560190507.95,
   "BEML": 526918334.6
  },
- "pending": null,
- "stopQueue": [
-  {
-   "sym": "SOUTHBANK",
-   "on": "2026-12-31"
-  },
-  {
-   "sym": "SHREEJISPG",
-   "on": "2026-12-31"
-  },
-  {
-   "sym": "SBC",
-   "on": "2026-12-31"
-  }
- ],
+ "pending": {
+  "signalDate": "2027-01-01",
+  "buys": [
+   {
+    "sym": "BSE",
+    "value": 11352605439.75,
+    "stop": 0.25
+   },
+   {
+    "sym": "TECHM",
+    "value": 3995588839.5,
+    "stop": 0.25
+   },
+   {
+    "sym": "BOSCHLTD",
+    "value": 3882378987.5,
+    "stop": 0.25
+   },
+   {
+    "sym": "HAL",
+    "value": 3818496681,
+    "stop": 0.25
+   },
+   {
+    "sym": "PNB",
+    "value": 3114272634.4700003,
+    "stop": 0.25
+   },
+   {
+    "sym": "MEESHO",
+    "value": 2816750612.1,
+    "stop": 0.25
+   },
+   {
+    "sym": "EICHERMOT",
+    "value": 2752438710,
+    "stop": 0.25
+   },
+   {
+    "sym": "TRENT",
+    "value": 2535740044.1,
+    "stop": 0.25
+   },
+   {
+    "sym": "ANGELONE",
+    "value": 2333917014.8500004,
+    "stop": 0.25
+   },
+   {
+    "sym": "APOLLOHOSP",
+    "value": 2311373920,
+    "stop": 0.25
+   },
+   {
+    "sym": "LODHA",
+    "value": 1570144557.8000002,
+    "stop": 0.25
+   },
+   {
+    "sym": "BBOX",
+    "value": 1500322225.1,
+    "stop": 0.25
+   },
+   {
+    "sym": "ZYDUSLIFE",
+    "value": 1237663849.7,
+    "stop": 0.25
+   },
+   {
+    "sym": "AEGISLOG",
+    "value": 975422289.95,
+    "stop": 0.25
+   },
+   {
+    "sym": "WELCORP",
+    "value": 937067800.4,
+    "stop": 0.25
+   },
+   {
+    "sym": "360ONE",
+    "value": 935933150,
+    "stop": 0.25
+   },
+   {
+    "sym": "SYNCOMF",
+    "value": 857635383.72,
+    "stop": 0.25
+   },
+   {
+    "sym": "CYIENT",
+    "value": 849161795.6,
+    "stop": 0.25
+   },
+   {
+    "sym": "NEULANDLAB",
+    "value": 774791595,
+    "stop": 0.25
+   },
+   {
+    "sym": "ITCHOTELS",
+    "value": 722162722.78,
+    "stop": 0.25
+   },
+   {
+    "sym": "ZENTEC",
+    "value": 711634481.35,
+    "stop": 0.25
+   },
+   {
+    "sym": "GOKEX",
+    "value": 679618826.325,
+    "stop": 0.25
+   },
+   {
+    "sym": "DIACABS",
+    "value": 666862290.55,
+    "stop": 0.25
+   },
+   {
+    "sym": "SHILPAMED",
+    "value": 658463014.55,
+    "stop": 0.25
+   },
+   {
+    "sym": "PWL",
+    "value": 622018022.23,
+    "stop": 0.25
+   },
+   {
+    "sym": "COHANCE",
+    "value": 621066974.6,
+    "stop": 0.25
+   },
+   {
+    "sym": "CENTUM",
+    "value": 583115933.35,
+    "stop": 0.25
+   },
+   {
+    "sym": "PARAGMILK",
+    "value": 569234183.825,
+    "stop": 0.25
+   },
+   {
+    "sym": "AEROFLEX",
+    "value": 555234165.75,
+    "stop": 0.25
+   },
+   {
+    "sym": "AVALON",
+    "value": 491096833,
+    "stop": 0.25
+   },
+   {
+    "sym": "IGIL",
+    "value": 455959234.425,
+    "stop": 0.25
+   },
+   {
+    "sym": "INOXINDIA",
+    "value": 451001788.8,
+    "stop": 0.25
+   },
+   {
+    "sym": "MEDANTA",
+    "value": 422555794.85,
+    "stop": 0.25
+   },
+   {
+    "sym": "KPRMILL",
+    "value": 421462623.6,
+    "stop": 0.25
+   },
+   {
+    "sym": "SUDEEPPHRM",
+    "value": 410584591.54999995,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "PAYTM",
+   "ADANIPORTS",
+   "APOLLO",
+   "FEDERALBNK",
+   "RADICO",
+   "MOTHERSON",
+   "SKYGOLD",
+   "PVRINOX",
+   "MAHABANK",
+   "GESHIP",
+   "RAYMOND",
+   "KROSS",
+   "SHYAMMETL",
+   "GRAPHITE",
+   "GRWRHITECH",
+   "NEOGEN",
+   "KMEW",
+   "TIPSMUSIC",
+   "SAREGAMA",
+   "ROLEXRINGS",
+   "SMSPHARMA",
+   "PETRONET",
+   "JSWINFRA"
+  ]
+ },
+ "stopQueue": [],
  "closed": [
   {
    "sym": "TECHM",
@@ -979,6 +1149,33 @@
    "exit": 459.9,
    "ret": -0.0984,
    "why": "stop"
+  },
+  {
+   "sym": "SOUTHBANK",
+   "entryDate": "2026-11-17",
+   "exitDate": "2027-01-01",
+   "entry": 62,
+   "exit": 45.7,
+   "ret": -0.2629,
+   "why": "stop"
+  },
+  {
+   "sym": "SHREEJISPG",
+   "entryDate": "2026-11-17",
+   "exitDate": "2027-01-01",
+   "entry": 924.75,
+   "exit": 651.7,
+   "ret": -0.2953,
+   "why": "stop"
+  },
+  {
+   "sym": "SBC",
+   "entryDate": "2026-11-17",
+   "exitDate": "2027-01-01",
+   "entry": 70.49,
+   "exit": 59.82,
+   "ret": -0.1514,
+   "why": "stop"
   }
  ],
  "daily": [
@@ -1167,17 +1364,23 @@
    "v": 99.9214,
    "vs": 99.7888,
    "x": 0.9444
+  },
+  {
+   "d": "2027-01-01",
+   "v": 99.7553,
+   "vs": 99.6204,
+   "x": 0.9215
   }
  ],
  "skipped": [],
- "slipCum": 0.132640211491726,
+ "slipCum": 0.13492494413880604,
  "cashDays": {
   "credited": 20,
-  "missing": 11
+  "missing": 12
  },
  "started": "2026-11-17",
- "lastSignal": "2026-12-01",
- "lastStep": "2026-12-31",
+ "lastSignal": "2027-01-01",
+ "lastStep": "2027-01-01",
  "weight": 0.01,
  "lastNavDate": "2026-12-16",
  "mvFail": {},
@@ -1189,10 +1392,15 @@
   "2026-12": {
    "passing": 163,
    "ranked": 889
+  },
+  "2027-01": {
+   "passing": 160,
+   "ranked": 832
   }
  },
  "costs": {
   "2026-11": 0.23125000000000018,
-  "2026-12": 0.07395813474064597
+  "2026-12": 0.07395813474064597,
+  "2027-01": 0.005711831617700052
  }
 }

@@ -173,7 +173,55 @@
   "ADANIPOWER": 3186081623.6800003,
   "ADANIGREEN": 3214747557.5
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2027-01-01",
+  "buys": [
+   {
+    "sym": "WOCKPHARMA",
+    "value": 1739951526.9499998,
+    "stop": 0.25
+   },
+   {
+    "sym": "LENSKART",
+    "value": 2275379258.675,
+    "stop": 0.25
+   },
+   {
+    "sym": "URBANCO",
+    "value": 1212273007.5900002,
+    "stop": 0.25
+   },
+   {
+    "sym": "NYKAA",
+    "value": 1552911573.6,
+    "stop": 0.25
+   },
+   {
+    "sym": "MEESHO",
+    "value": 2816750612.1,
+    "stop": 0.25
+   },
+   {
+    "sym": "ETERNAL",
+    "value": 7728005521.875,
+    "stop": 0.25
+   },
+   {
+    "sym": "POWERINDIA",
+    "value": 2822141860,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "HINDCOPPER",
+   "VEDL",
+   "NATIONALUM",
+   "SAIL",
+   "HINDZINC",
+   "GRANULES",
+   "HINDALCO"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -432,17 +480,23 @@
    "v": 99.698,
    "vs": 99.5265,
    "x": 0.9965
+  },
+  {
+   "d": "2027-01-01",
+   "v": 99.294,
+   "vs": 99.1224,
+   "x": 0.9965
   }
  ],
  "skipped": [],
  "slipCum": 0.17155708595568295,
  "cashDays": {
   "credited": 21,
-  "missing": 11
+  "missing": 12
  },
  "started": "2026-11-16",
- "lastSignal": "2026-12-01",
- "lastStep": "2026-12-31",
+ "lastSignal": "2027-01-01",
+ "lastStep": "2027-01-01",
  "lastNavDate": "2026-12-16",
  "costs": {
   "2026-11": 0.1825000000000001,

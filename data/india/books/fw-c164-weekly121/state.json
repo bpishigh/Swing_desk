@@ -145,7 +145,39 @@
   "STYLEBAAZA": 1131618861.15,
   "APOLLO": 3134859565.9
  },
- "pending": null,
+ "pending": {
+  "signalDate": "2027-01-01",
+  "buys": [
+   {
+    "sym": "SHREEJISPG",
+    "value": 1152759612.6,
+    "stop": 0.25
+   },
+   {
+    "sym": "SANSERA",
+    "value": 956599649.9000001,
+    "stop": 0.25
+   },
+   {
+    "sym": "TFCILTD",
+    "value": 1551261620.625,
+    "stop": 0.25
+   },
+   {
+    "sym": "SBC",
+    "value": 1060541418.25,
+    "stop": 0.25
+   },
+   {
+    "sym": "PARAS",
+    "value": 1738224277,
+    "stop": 0.25
+   }
+  ],
+  "sells": [
+   "SGMART"
+  ]
+ },
  "stopQueue": [],
  "closed": [
   {
@@ -468,17 +500,23 @@
    "v": 95.9937,
    "vs": 95.7958,
    "x": 0.8563
+  },
+  {
+   "d": "2027-01-01",
+   "v": 95.553,
+   "vs": 95.3551,
+   "x": 0.8556
   }
  ],
  "skipped": [],
  "slipCum": 0.197891459434962,
  "cashDays": {
   "credited": 23,
-  "missing": 11
+  "missing": 12
  },
  "started": "2026-11-12",
- "lastSignal": "2026-12-18",
- "lastStep": "2026-12-31",
+ "lastSignal": "2027-01-01",
+ "lastStep": "2027-01-01",
  "lastNavDate": "2026-12-16",
  "costs": {
   "2026-11": 0.24366400263532312,
