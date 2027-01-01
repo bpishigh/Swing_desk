@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-31T14:08:21.265Z",
- "date": "2026-12-31",
+ "ts": "2027-01-01T14:08:00.317Z",
+ "date": "2027-01-01",
  "status": "written",
  "fetched": [
-  "2026-12-31"
+  "2027-01-01"
  ],
  "skipped": [],
  "notPublished": false,
- "sessionsStored": 297,
- "stocks": 2997,
+ "sessionsStored": 298,
+ "stocks": 2993,
  "flags": [
   "circular list not refreshed: fetch failed (using the stored circulars)",
-  "2466 of 2997 stocks have a 200 SMA; 2826 have a warm EMA",
-  "corporate actions: 102 breaks adjusted (4 approximate, 7 derived from a published average), 7 accepted as real moves, 1 unresolved (averages omitted), 1 older than the averages now reach",
-  "NSE circulars: 48 breaks explained, 6 where the circular alone does not match the price move (6 of them explained by the list, e.g. split plus bonus on one day)"
+  "2464 of 2993 stocks have a 200 SMA; 2826 have a warm EMA",
+  "corporate actions: 100 breaks adjusted (4 approximate, 7 derived from a published average), 4 accepted as real moves, 1 unresolved (averages omitted), 1 older than the averages now reach",
+  "NSE circulars: 47 breaks explained, 5 where the circular alone does not match the price move (5 of them explained by the list, e.g. split plus bonus on one day)"
  ],
  "circulars": {
   "checked": 0,
@@ -27,11 +27,9 @@
   "derived": [],
   "failed": [
    "DCMSRIND 2025-12-26: Dhan page not found",
-   "CUPID 2026-12-31: break is outside the 200-close window"
+   "CUPID 2026-12-31: derived factor 1.0052 leaves a 33% day change"
   ]
  },
  "circularProblems": [],
- "newUnresolved": [
-  "CUPID|2026-12-31"
- ]
+ "newUnresolved": []
 }
