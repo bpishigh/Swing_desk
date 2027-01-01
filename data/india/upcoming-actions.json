@@ -111,7 +111,23 @@
    "recDate": "2027-01-01",
    "subject": "Buy Back",
    "firstSeen": "2026-12-31"
+  },
+  "SCPL|split|2027-01-07": {
+   "symbol": "SCPL",
+   "type": "split",
+   "exDate": "2027-01-07",
+   "recDate": "2027-01-07",
+   "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
+   "firstSeen": "2027-01-01"
+  },
+  "MONARCH|split|2027-01-11": {
+   "symbol": "MONARCH",
+   "type": "split",
+   "exDate": "2027-01-11",
+   "recDate": "2027-01-11",
+   "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+   "firstSeen": "2027-01-01"
   }
  },
- "asOf": "2026-12-31"
+ "asOf": "2027-01-01"
 }
