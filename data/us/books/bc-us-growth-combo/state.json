@@ -4,7 +4,182 @@
  "cash": 100,
  "pos": {},
  "lastValue": {},
- "pending": null,
+ "pending": {
+  "signalDate": "2026-12-31",
+  "buys": [
+   {
+    "sym": "CYPH",
+    "value": 29652931.1235,
+    "stop": 0.35
+   },
+   {
+    "sym": "XERS",
+    "value": 43578199.661000006,
+    "stop": 0.35
+   },
+   {
+    "sym": "AMPL",
+    "value": 36219318.633250006,
+    "stop": 0.35
+   },
+   {
+    "sym": "RSKD",
+    "value": 18572357.233000003,
+    "stop": 0.35
+   },
+   {
+    "sym": "FIGS",
+    "value": 69484294.69700001,
+    "stop": 0.35
+   },
+   {
+    "sym": "PAYS",
+    "value": 14827159.866250003,
+    "stop": 0.35
+   },
+   {
+    "sym": "PD",
+    "value": 30889857.7505,
+    "stop": 0.35
+   },
+   {
+    "sym": "ARDT",
+    "value": 16247710.3835,
+    "stop": 0.35
+   },
+   {
+    "sym": "CARS",
+    "value": 22924499.815,
+    "stop": 0.35
+   },
+   {
+    "sym": "SG",
+    "value": 53881763.613,
+    "stop": 0.35
+   },
+   {
+    "sym": "STGW",
+    "value": 14462057.831,
+    "stop": 0.35
+   },
+   {
+    "sym": "DCTH",
+    "value": 10821689.845,
+    "stop": 0.35
+   },
+   {
+    "sym": "SONO",
+    "value": 36889464.08400001,
+    "stop": 0.35
+   },
+   {
+    "sym": "AVAH",
+    "value": 32168339.446499992,
+    "stop": 0.35
+   },
+   {
+    "sym": "HLF",
+    "value": 29974756.950999998,
+    "stop": 0.35
+   },
+   {
+    "sym": "LILAK",
+    "value": 13143083.219500002,
+    "stop": 0.35
+   },
+   {
+    "sym": "HAFN",
+    "value": 18920844.0515,
+    "stop": 0.35
+   },
+   {
+    "sym": "TAK",
+    "value": 67458956.04450001,
+    "stop": 0.35
+   },
+   {
+    "sym": "CHA",
+    "value": 14933505.634,
+    "stop": 0.35
+   },
+   {
+    "sym": "QNST",
+    "value": 19531077.644249998,
+    "stop": 0.35
+   },
+   {
+    "sym": "LFST",
+    "value": 84384504.3515,
+    "stop": 0.35
+   },
+   {
+    "sym": "BB",
+    "value": 255081562.71250004,
+    "stop": 0.35
+   },
+   {
+    "sym": "HELP",
+    "value": 9118905.843500001,
+    "stop": 0.35
+   },
+   {
+    "sym": "HGTY",
+    "value": 10902996.253,
+    "stop": 0.35
+   },
+   {
+    "sym": "KODK",
+    "value": 25875740.5375,
+    "stop": 0.35
+   },
+   {
+    "sym": "CYRX",
+    "value": 10796129.806499999,
+    "stop": 0.35
+   },
+   {
+    "sym": "MG",
+    "value": 6495581.299000001,
+    "stop": 0.35
+   },
+   {
+    "sym": "NEO",
+    "value": 28651547.021000005,
+    "stop": 0.35
+   },
+   {
+    "sym": "PERI",
+    "value": 12097481.10575,
+    "stop": 0.35
+   },
+   {
+    "sym": "SGMT",
+    "value": 10613688.802,
+    "stop": 0.35
+   },
+   {
+    "sym": "JBS",
+    "value": 110402363.9325,
+    "stop": 0.35
+   },
+   {
+    "sym": "SBGI",
+    "value": 11429941.774750002,
+    "stop": 0.35
+   },
+   {
+    "sym": "FLYW",
+    "value": 54205855.778999984,
+    "stop": 0.35
+   },
+   {
+    "sym": "DRH",
+    "value": 41388308.698999986,
+    "stop": 0.35
+   }
+  ],
+  "sells": []
+ },
  "stopQueue": [],
  "closed": [],
  "daily": [],
@@ -15,8 +190,8 @@
   "missing": 0
  },
  "started": null,
- "lastSignal": null,
- "lastStep": "2026-12-29",
+ "lastSignal": "2026-12-31",
+ "lastStep": "2026-12-31",
  "weight": 0.02,
  "blocks": {
   "AI": {
@@ -59,7 +234,16 @@
   }
  ],
  "cashCarried": 0,
- "gcCounts": [],
+ "gcCounts": [
+  {
+   "date": "2026-12-31",
+   "universe": 2234,
+   "cheap": 447,
+   "mom": 446,
+   "liq": 446,
+   "all": 34
+  }
+ ],
  "signalLog": [
   {
    "date": "2026-11-30",
@@ -68,6 +252,278 @@
    "volRatio": null,
    "taken": false,
    "why": "market light red"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "CYPH",
+   "sessions": 0,
+   "volRatio": 1.944,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "XERS",
+   "sessions": 0,
+   "volRatio": 1.53,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "AMPL",
+   "sessions": 0,
+   "volRatio": 1.207,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "RSKD",
+   "sessions": 0,
+   "volRatio": 1.099,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "FIGS",
+   "sessions": 0,
+   "volRatio": 1.071,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "PAYS",
+   "sessions": 0,
+   "volRatio": 0.714,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "PD",
+   "sessions": 0,
+   "volRatio": 0.713,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "ARDT",
+   "sessions": 0,
+   "volRatio": 0.654,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "CARS",
+   "sessions": 0,
+   "volRatio": 0.5,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SG",
+   "sessions": 0,
+   "volRatio": 0.47,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "STGW",
+   "sessions": 0,
+   "volRatio": 0.458,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "DCTH",
+   "sessions": 0,
+   "volRatio": 0.458,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SONO",
+   "sessions": 0,
+   "volRatio": 0.418,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "AVAH",
+   "sessions": 0,
+   "volRatio": 0.411,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "HLF",
+   "sessions": 0,
+   "volRatio": 0.356,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "LILAK",
+   "sessions": 0,
+   "volRatio": 0.324,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "HAFN",
+   "sessions": 0,
+   "volRatio": 0.312,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "TAK",
+   "sessions": 0,
+   "volRatio": 0.286,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "CHA",
+   "sessions": 0,
+   "volRatio": 0.267,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "QNST",
+   "sessions": 0,
+   "volRatio": 0.259,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "LFST",
+   "sessions": 0,
+   "volRatio": 0.249,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "BB",
+   "sessions": 0,
+   "volRatio": 0.246,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "HELP",
+   "sessions": 0,
+   "volRatio": 0.23,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "HGTY",
+   "sessions": 0,
+   "volRatio": 0.228,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "KODK",
+   "sessions": 0,
+   "volRatio": 0.228,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "CYRX",
+   "sessions": 0,
+   "volRatio": 0.222,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "MG",
+   "sessions": 0,
+   "volRatio": 0.216,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "NEO",
+   "sessions": 0,
+   "volRatio": 0.185,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "PERI",
+   "sessions": 0,
+   "volRatio": 0.181,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SGMT",
+   "sessions": 0,
+   "volRatio": 0.176,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "JBS",
+   "sessions": 0,
+   "volRatio": 0.166,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "SBGI",
+   "sessions": 0,
+   "volRatio": 0.165,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "FLYW",
+   "sessions": 0,
+   "volRatio": 0.162,
+   "taken": true,
+   "why": "bought next open"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "DRH",
+   "sessions": 0,
+   "volRatio": 0.149,
+   "taken": true,
+   "why": "bought next open"
   }
  ]
 }

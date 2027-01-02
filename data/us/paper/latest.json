@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-31",
  "startDate": "2026-10-15",
  "version": "PAPER-1",
  "official": {
@@ -22,12 +22,12 @@
  },
  "comparator": {
   "orders": 26,
-  "open": 2,
+  "open": 1,
   "pending": 0,
   "notFilled": 4,
-  "closed": 20,
-  "meanR": -0.6250216568779388,
-  "winRate": 0.3
+  "closed": 21,
+  "meanR": -0.6309842425054741,
+  "winRate": 0.2857142857142857
  },
  "light": "yellow",
  "newOrdersTonight": [],
@@ -37,7 +37,7 @@
    "sym": "ZIM",
    "setup": "4",
    "entry": 30.6,
-   "stop": 28.96
+   "stop": 30.6
   },
   {
    "stream": "comparator",
@@ -52,13 +52,6 @@
    "setup": "4",
    "entry": 196.66,
    "stop": 196.66
-  },
-  {
-   "stream": "comparator",
-   "sym": "SYNA",
-   "setup": "4",
-   "entry": 117.71,
-   "stop": 115.93
   }
  ]
 }
