@@ -1,11 +1,11 @@
 {
  "scan": {
   "target": "2027-01-01",
-  "attempts": 1
+  "attempts": 2
  },
  "breadth": {
   "target": "2027-01-01",
-  "attempts": 4,
+  "attempts": 5,
   "alertedFor": "2027-01-01"
  },
  "daily": {
