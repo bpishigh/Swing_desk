@@ -5,11 +5,13 @@
  },
  "breadth": {
   "target": "2027-01-01",
-  "attempts": 3
+  "attempts": 4,
+  "alertedFor": "2027-01-01"
  },
  "daily": {
   "target": "2027-01-01",
-  "attempts": 7
+  "attempts": 8,
+  "alertedFor": "2027-01-01"
  },
  "screen": {
   "target": "2027-01-01",
