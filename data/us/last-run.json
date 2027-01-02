@@ -1,77 +1,73 @@
 {
- "ts": "2027-01-01T00:08:18.490Z",
- "date": "2026-12-31",
- "status": "written",
+ "ts": "2027-01-02T00:07:53.759Z",
+ "date": "2027-01-01",
+ "status": "SPY bar for 2027-01-01 not published yet",
  "fetched": {
   "SPY": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "QQQ": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLK": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLF": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLE": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLV": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLI": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLY": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLP": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLU": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLB": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLRE": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "XLC": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "SMH": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "IGV": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   },
   "ITA": {
-   "rows": 6,
-   "added": 1
+   "rows": 5,
+   "added": 0
   }
  },
  "conflicts": [],
- "flags": [
-  "VIX: Cboe has no row for 2026-12-31 yet",
-  "14 of 14 sectors, SPY and QQQ written for 2026-12-31"
- ],
- "backfilled": 0
+ "flags": []
 }
