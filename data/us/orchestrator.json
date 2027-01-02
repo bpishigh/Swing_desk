@@ -1,20 +1,18 @@
 {
  "scan": {
-  "target": "2026-12-31",
-  "attempts": 5,
-  "alertedFor": "2026-12-31"
+  "target": "2027-01-01",
+  "attempts": 0
  },
  "breadth": {
-  "target": "2026-12-31",
-  "attempts": 8,
-  "alertedFor": "2026-12-31"
+  "target": "2027-01-01",
+  "attempts": 0
  },
  "daily": {
-  "target": "2026-12-31",
+  "target": "2027-01-01",
   "attempts": 1
  },
  "screen": {
-  "target": "2026-12-31",
+  "target": "2027-01-01",
   "attempts": 0
  }
 }
