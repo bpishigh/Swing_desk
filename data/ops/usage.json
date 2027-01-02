@@ -1,12 +1,22 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "month": "2027-01",
- "usedMinutesEstimate": 3,
+ "usedMinutesEstimate": 477,
  "budget": null,
- "projectedMonthEnd": 93,
+ "projectedMonthEnd": 7394,
  "byWorkflow": {
-  "us-nightly": 2,
-  "tick": 1
+  "us-hist-nightly": 276,
+  "us-breadth": 131,
+  "fund-scores": 31,
+  "tick": 14,
+  "india-stocks": 7,
+  "backfill-us-sic": 5,
+  "us-nightly": 3,
+  "exchange-log": 3,
+  "upcoming-actions": 3,
+  "pit-nightly": 2,
+  "india-nightly": 1,
+  "us-grouped-nightly": 1
  },
  "alerted": [],
  "note": "Estimate from run durations (each run rounded up to a minute, calendar month); GitHub billing page is the authority. No monthly cap: the repository is public, so \"budget\" is null and nothing is alerted."
