@@ -10,7 +10,7 @@
   "withRs": 1458,
   "rsGate": 305,
   "template": 153,
-  "qualified": 13,
+  "qualified": 12,
   "baseQuality": 1,
   "withSetup": 0
  },
@@ -40,6 +40,12 @@
    "passes": false
   },
   {
+   "group": "Restaurants",
+   "members": 18,
+   "medianRs": 76.49,
+   "passes": false
+  },
+  {
    "group": "Media and cable",
    "members": 14,
    "medianRs": 76.32,
@@ -49,12 +55,6 @@
    "group": "Logistics services",
    "members": 10,
    "medianRs": 73.23,
-   "passes": false
-  },
-  {
-   "group": "Restaurants",
-   "members": 17,
-   "medianRs": 72.13,
    "passes": false
   },
   {
@@ -130,6 +130,12 @@
    "passes": false
   },
   {
+   "group": "Software and IT services",
+   "members": 122,
+   "medianRs": 58.24,
+   "passes": false
+  },
+  {
    "group": "Textiles and apparel",
    "members": 12,
    "medianRs": 58.03,
@@ -139,12 +145,6 @@
    "group": "Waste and environmental",
    "members": 6,
    "medianRs": 58.03,
-   "passes": false
-  },
-  {
-   "group": "Software and IT services",
-   "members": 121,
-   "medianRs": 57.24,
    "passes": false
   },
   {
@@ -184,6 +184,12 @@
    "passes": false
   },
   {
+   "group": "Electric and gas utilities",
+   "members": 63,
+   "medianRs": 52.57,
+   "passes": false
+  },
+  {
    "group": "Semiconductors and components",
    "members": 64,
    "medianRs": 52.16,
@@ -193,12 +199,6 @@
    "group": "General merchandise retail",
    "members": 12,
    "medianRs": 51.99,
-   "passes": false
-  },
-  {
-   "group": "Electric and gas utilities",
-   "members": 62,
-   "medianRs": 51.27,
    "passes": false
   },
   {
@@ -600,12 +600,12 @@
   }
  ],
  "noGroup": {
-  "qualified": 2
+  "qualified": 0
  },
  "thinGroup": {
   "qualified": 0
  },
- "qualifiedTotal": 13,
+ "qualifiedTotal": 12,
  "notes": [
   "C-20a: no rule change. Results dates are not checked here; the weekly screen and the checklist still apply.",
   "Setup detection definitions are provisional (see us-scan-settings.ts).",
@@ -613,5 +613,5 @@
  ],
  "source": "massive",
  "regimeDate": "2026-12-30",
- "sicCovered": 2407
+ "sicCovered": 2427
 }
